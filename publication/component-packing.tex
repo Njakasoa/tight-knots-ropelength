@@ -479,6 +479,7 @@ python experiments/certify_focal_cylinder.py
 python experiments/certify_short_crossings.py
 python experiments/certify_sharp_tangent.py
 python experiments/certify_eventual_packing.py
+python experiments/certify_lattice_92.py
 \end{verbatim}
 For all $n$ the integral estimate also gives
 $L\ge\min\{T_n,\,2\pi(1+\sqrt n)+4\}$. Conversely, setting
@@ -490,7 +491,14 @@ cannot certify any count $n\ge424$ by comparison with a packing hull,
 as shown in \lab{proofs/THEOREM_019.md}{Theorem 019}. Theorem 016
 bounds the possible gain from a nonplanar component uniformly in $n$.
 Theorem 020 reduces the remaining unrestricted counts to a finite set
-in $[92,10^{200})$. Its least member is 92. The optimal total length
+in $[92,10^{200})$. Its least member is 92. For 92 sites on one triangular
+lattice of spacing two, the minimum center-hull perimeter is exactly
+$32+16\sqrt3$. An exhaustive enumeration of 127 containing hexagons and
+their admissible corner cuts verifies this value. At $R=97/5$ the
+criterion of Theorem 019 permits less than $59.65960$, so it cannot
+certify 92 using any single-lattice witness.
+\lab{proofs/TRIANGULAR_WITNESS_92.md}{Enumeration and directed comparison}.
+The optimal total length
 when all filaments are minimized is a separate open question.
 
 \enlargethispage{2\baselineskip}

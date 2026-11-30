@@ -35,7 +35,9 @@ A planar component realizes it even when all turns link the same other
 filament. In particular the minima for two and three turns are $4\pi+4$
 and $4\pi+6$. [Finite packing theorem](proofs/THEOREM_014.md) ·
 [Small counts](proofs/THEOREM_019.md) · [Large-count proof](proofs/THEOREM_020.md) · [Manuscript supplement](publication/build/component-packing.pdf).
-The first unresolved multiplicity is 92. The upper threshold is sufficient, and the intermediate range remains open apart from the listed counts.
+The first unresolved multiplicity is 92. Even the optimal set of 92 sites
+on a single triangular lattice misses the current cone criterion by more
+than $0.053$ in center-hull perimeter. [Exact lattice enumeration](proofs/TRIANGULAR_WITNESS_92.md).
 
 **Exact for every number of turns in a slab.** If the measured component
 fits between parallel planes at most $2\sqrt3$ apart, the minimum over

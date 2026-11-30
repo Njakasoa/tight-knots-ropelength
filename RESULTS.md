@@ -25,6 +25,14 @@ contains $j$ disks. At the stated threshold that cost fits inside the
 length saving. This leaves finitely many unresolved counts, starting at
 92. [Theorem 020](proofs/THEOREM_020.md) · [Arithmetic replay](experiments/certify_eventual_packing.py).
 
+At 92 turns the least **center-hull** perimeter of 92 sites on one
+triangular lattice of spacing two is $32+16\sqrt3$. Enumeration reduces
+all candidate hulls to 127 containing hexagons and their corner cuts.
+At radius $97/5$ the endpoint-tangent test of Theorem 019 requires a
+center perimeter below $59.65960$. Every such lattice witness misses
+the budget by more than $0.053$. The unrestricted count remains open.
+[Enumeration and cone comparison](proofs/TRIANGULAR_WITNESS_92.md).
+
 For every $n\ge1$, the minimum over components in a slab of total width
 at most $2\sqrt3$ equals the planar packing length. The lower bound
 allows a knotted measured component and a single other filament carrying

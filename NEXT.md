@@ -44,7 +44,11 @@ Useful next questions, not conclusions of the present results:
    [Theorem 019](proofs/THEOREM_019.md) adds 89, 91, 94, 95 and 102.
    [Theorem 020](proofs/THEOREM_020.md) proves the unrestricted law for
    every $n\ge10^{200}$. Thus only finitely many counts remain. The first
-   uncovered count is 92. From 424 on, even the exact angular
+   uncovered count is 92. For that count the best single triangular lattice
+   exceeds the current cone budget by more than $0.053$. Resolving it
+   requires a different geometry or, for this criterion, a sufficiently
+   short off-lattice hull. [Exact lattice obstruction](proofs/TRIANGULAR_WITNESS_92.md).
+   From 424 on, even the exact angular
    minimum for the current cone multiplier cannot certify the law against
    any planar hull, including an optimal one. Theorem 019 proves this
    limitation analytically.
