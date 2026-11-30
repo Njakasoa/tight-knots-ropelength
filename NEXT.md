@@ -66,6 +66,11 @@ Useful next questions, not conclusions of the present results:
    planar comparison perimeter. For counts from 326 onward, Oler's
    inequality excludes all witnesses for the original collar test
    $p\le2\pi\sqrt{n+1}$ on the center-hull perimeter.
+   [Theorem 029](proofs/THEOREM_029.md) subsequently lowers the large-count
+   endpoint to $2^{36}=68,719,476,736$ using interval Fourier root means,
+   mixed subdivisions, and signed chord repairs.
+   The remaining counts are 149, 150, and the integers from 152 to
+   $2^{36}-1$. [Arithmetic certificate](experiments/certify_multiscale_rows.py).
    The new angular collar overcomes the [former 92-site obstruction](proofs/TRIANGULAR_WITNESS_92.md).
    The [convex patch result](proofs/CONVEX_TUBE_PATCHES.md) reduces a
    further route to disk placement in nonconvex patches of higher charge.

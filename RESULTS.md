@@ -14,7 +14,8 @@ asymptotic fraction. Global optimality and publication priority remain open.
 
 ## Component length under repeated linking
 
-The exact unrestricted law holds at every count through **148** and at **151**.
+The exact unrestricted law holds at every count through **148**, at **151**,
+and for every integer $n\ge2^{36}=68,719,476,736$.
 At 147 and 151 the two sides of the developed offset share a single
 Fourier deficit. An estimate for their increments from a common point
 excludes a strict competitor with total area budget at most $1.295$.
@@ -69,16 +70,24 @@ by at least 0.00331893. Replacing the midpoint of a boundary row of the
 74.542. A separate packing of 140 rational points clears the same budget
 by at least 0.05885787. [Boundary insertion](proofs/EDGE_INSERTION_CENTERS.md) · [Rational certificate](proofs/FREE_CENTER_COLLAR_WITNESSES.md).
 
-For every integer $n\ge10^{12}$ the unrestricted minimum is exactly
-$I_n=2\pi+P_n$. The previous sufficient threshold was $10^{14}$.
+Theorem 029 lowers the sufficient threshold for $I_n=2\pi+P_n$ from
+$10^{12}$ to $2^{36}$. A Fourier estimate for the mean tangent on each
+initial arc allows two levels of ternary subdivision followed by five-way
+subdivision. Each discarded passage assigned to a costly chord contains a
+crossing of the original middle surface near the chord. The crossing sits
+at the midpoint of a length-two subarc, whose normal tube bounds how many
+such passages fit along the chord. With $k=n-m$ omitted centers, costly
+saving $S_*>0.107$, and $p=P_m-2\pi>6.26\sqrt n$, the estimate
+$k<54000S_*$ pays for the row insertion at cost at most
+$8\pi k/(p-2)+8\sqrt{2\pi/p}$.
 A weighted stability estimate localizes possible focal obstructions on
 an analytic least-area disk to intrinsic depths between one and
 $10\sqrt2$. It gives $A_{\min}(K)\ge2\sqrt3\,n-21L$, so the possible
 saving over the planar minimum is less than $46\pi$ at every count.
 Counting signed intersections on the ruled surfaces of a chord repair
 reduces the cost of restoring lost centers. The remaining unrestricted
-counts lie in $[149,10^{12})$, with 151 settled.
-[Theorem 025](proofs/THEOREM_025.md) · [Curvature estimate](proofs/WEIGHTED_STABLE_CURVATURE.md) · [Signed repair](proofs/SIGNED_REPAIR_FANS.md) · [Arithmetic replay](experiments/certify_weighted_repair.py).
+counts lie in $[149,2^{36})$, with 151 settled.
+[Theorem 029](proofs/THEOREM_029.md) · [Multiscale certificate](experiments/certify_multiscale_rows.py) · [Historical Theorem 025](proofs/THEOREM_025.md) · [Curvature estimate](proofs/WEIGHTED_STABLE_CURVATURE.md) · [Signed repair](proofs/SIGNED_REPAIR_FANS.md) · [Arithmetic replay](experiments/certify_weighted_repair.py).
 
 For 142 centers on one spacing-two triangular lattice the exact minimum
 hull perimeter is $44+18\sqrt3$. This packing supplies the comparison

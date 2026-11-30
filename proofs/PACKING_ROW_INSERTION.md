@@ -69,3 +69,68 @@ $$
 $$
 
 also for point and segment starting configurations. For any $p>0$, $d\ge p/\pi$ by the Cauchy width formula.
+
+## A complete row at arclength spacing two
+
+For any center hull of perimeter $p\ge4$ and every positive integer $k$,
+one can retain all its centers and insert $k$ more at a perimeter cost
+$$
+       \Delta p\le \frac{8\pi k}{p-2}+8\sqrt{\frac{2\pi}{p}}.       \tag{5}
+$$
+In particular a full batch of $b=\lfloor p/2\rfloor$ centers costs at
+most $4\pi$. Here and below arclength is measured on the original hull.
+
+Choose points $q_i$ in edge interiors in cyclic order, with every cyclic
+gap at least two, and let $x_i=q_i+2\nu_i$ for the outward unit normals.
+A support line gives distance at least two from each $x_i$ to the old
+centers. For two sites choose the boundary arc between them whose
+total exterior turn $\theta$ is at most $\pi$. Its length $d$ is at
+least two. Project its chord in the direction halfway between its
+initial and final tangents, oriented along the arc. The tangent
+integral has projection at least $d\cos(\theta/2)$ and twice the
+difference of outward normals has projection $4\sin(\theta/2)$. Thus
+$$
+ |x_j-x_i|\ge 2\cos(\theta/2)+4\sin(\theta/2)\ge2 .
+$$
+The last expression is concave in $\theta/2$ on $[0,\pi/2]$, with
+endpoint values two and four. A segment is traversed once on each side,
+with a turn of $\pi$ at each end and opposite normals on its two sides.
+The projection proof applies with this convention. The full batch fits
+in $C+2B$, whose perimeter exceeds $p$ by $4\pi$.
+
+For a partial batch $1\le j\le b$, use successive gaps of two, with
+the remaining cyclic gap at least two. For $j=1$ no separation check is
+needed. Put $s=\sqrt{p/(2\pi)}$ and $A=2(j-1)+2s$. Its cost is at most
+$$
+       \frac{8\pi(j-1)}p+8\sqrt{\frac{2\pi}p}.                    \tag{6}
+$$
+If $A\ge p$, the full parallel-body cost $4\pi$ is already bounded by
+$4\pi A/p$. Otherwise choose a window of length $A$ with turn
+$\alpha\le2\pi A/p$ by the averaging argument above. Put the first
+and last sites at distance $s$ from the window ends. Generic choice
+avoids all vertices at sample points, including on a doubled segment.
+
+The support gain on the window's interval $I$ of normal angles is
+at most two. Outside $I$ write $t$ for angular distance to $I$ on the
+circle. If a site increases the support in direction $u$, lift the
+angle of $u$ to within $\pi/2$ of that site's outward normal. It lies
+beyond one end of the lifted interval. In the buffer of length $s$
+on that side, the angles between $u$ and the normals range from at
+least $t$ to at most $\pi/2$. The signed projection towards the buffer
+endpoint therefore gains at least $s\sin t$, while the normal offset
+gains at most $2\cos t$. No site contributes when $t\ge\pi/2$.
+This argument also works when $I$ spans more than a half-circle.
+Integrating in the two directions outside $I$ bounds their total
+contribution by
+$$
+ 2\int_0^{\pi/2}(2\cos t-s\sin t)_+\,dt
+       =2(\sqrt{s^2+4}-s)\le4/s.
+$$
+The Cauchy perimeter formula gives $\Delta p\le2\alpha+4/s$.
+Substitution of $A$ and $s$ gives (6).
+
+Write $k=hb+j$ with $0\le j<b$. Insert $h$ full batches of the
+initial size $b$. At each stage the current perimeter is at least
+$p$, so these sites still fit and the cost per batch is at most
+$4\pi$. Apply (6) once if $j>0$, with the current perimeter. Since
+$b\ge(p-2)/2$, adding these costs proves (5).

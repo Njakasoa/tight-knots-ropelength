@@ -16,7 +16,7 @@ Consider a component linked a total of $n$ times with the rest of a link
 of unit tube radius. Several turns may come from one filament. We give
 a finite criterion under which its shortest length equals the planar
 packing value $2\pi+P_n$. We prove equality for $1\le n\le148$,
-for $n=151$, and for every $n\ge10^{12}$.
+for $n=151$, and for every $n\ge2^{36}=68\,719\,476\,736$.
 If the measured component lies in a slab
 or a spherical shell of thickness $2\sqrt3$, equality holds for every $n$, even with crossings
 in the projection. At every positive count the planar minimum exceeds
@@ -761,6 +761,36 @@ second by more than $0.00558$. The possible spatial savings are below
 $0.11827$ and $0.07666$ respectively.
 \lab{proofs/TRIANGULAR_WITNESSES_149_150.md}{Lattice optimization and witnesses}.
 
+\section{Multiscale chord repair (Theorem 029)}
+The new finite comparison lowers the sufficient threshold to
+$2^{36}$. On a root interval of phase length $x=2\pi\ell/L$, write the
+non-first Fourier tail of the normalized boundary as $g$. The endpoint
+identity and the weighted high-mode deficit give the interval mean estimate
+\[
+ \left|\frac{g(t+x)-g(t)}{x}\right|^2
+ \le \frac{2\delta}{x^2}K(x),\qquad
+ K(x)=4\sum_{j\ge2}\frac{\sin^2(jx/2)}{j(j-1)},
+\]
+with $K(x)\le\pi x+x^2[1-\log(2x/\pi)]$ for the root scales used here.
+This controls a mixed subdivision (three children at each of the first two
+levels and five thereafter) and the associated chord repairs. Set
+$r=1/4$ and $c=\sqrt{1+0.79^2}$. Each discarded
+passage charged to a costly chord has a selected zero of the original relative
+height within $(2+2r)c$ of that chord. The height change to the caps puts the
+centered subarc of length two inside that passage. Disjoint normal tubes
+around these subarcs bound how many passages are discarded. With $m$
+centers retained, put $k=n-m$ and let $p=P_m-2\pi$ be the optimal
+center-hull perimeter at $m$. For the total costly saving $S_*$ the estimates give
+$k<54000S_*$, $S_*>0.107$, and $p>6.26\sqrt n$. The row-insertion
+perimeter increment is bounded by
+\[
+       \frac{8\pi k}{p-2}+8\sqrt{\frac{2\pi}{p}},
+\]
+which is below the available saving for $n\ge2^{36}$. Thus
+$I_n=T_n=2\pi+P_n$ throughout that range.
+\lab{proofs/THEOREM_029.md}{Full proof} and
+\lab{experiments/certify_multiscale_rows.py}{exact arithmetic certificate}.
+
 \section{Reproduction and scope}
 Run each entry from the repository root with the prefix
 \texttt{python experiments/} to check the thresholds and planar witnesses.
@@ -778,9 +808,10 @@ certify_lattice_92.py              certify_three_passages.py
 certify_collar_counts.py           certify_fourier_phases.py
 certify_collar_off_lattice.py      certify_bilateral_windows.py
 certify_dyadic_packing.py          certify_lattice_149_150.py
+certify_multiscale_rows.py
 \end{verbatim}
 \endgroup
-The remaining unrestricted counts lie in $[149,10^{12})$, with 151 settled.
+The remaining unrestricted counts lie in $[149,2^{36})$, with 151 settled.
 At 140 a second, rational packing clears the budget by at least
 $0.05885787$; every single triangular lattice misses it by at least
 $0.00331893$. At each $n\ge326$, Oler's inequality excludes all planar
