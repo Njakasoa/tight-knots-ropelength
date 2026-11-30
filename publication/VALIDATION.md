@@ -72,3 +72,30 @@ plCurve and Ridgerunner checkouts. [September full run](../results/publication_r
 The radius and pitch conditions of Theorem 007 apply to the specified two circular tori in Hopf placement. Theorem 010 now supplies the unrestricted asymptotic lower coefficient \(\sqrt{8\pi\sqrt3}\), about 6.598, and the corresponding \(T(pQ,Q)\) liminf; it does not supply the exact finite \(2\pi+P_n\) law for arbitrary nonplanar components. Klotz's November preprint sharpens the finite lower bound and details an additional toroidal clearance assumption. Atkinson, Santangelo and Grason supply the continuous circular winding antecedent. The manuscript gives links to the full finite-tube proofs. Publication priority and external peer review remain open. [Klotz, §§5.2.3 and 5.4](https://arxiv.org/html/2611.14234v1#S5.SS2.SSS3) · [Atkinson et al., §V.B](https://arxiv.org/pdf/1902.06325#page=24).
 
 The T(4,4) control is independent of all coefficient proofs. In the publisher's supplement, summing the closed edges of each of the four 200-vertex components gives total length 38.98762776285629. Doubling this length at the nominal radius 0.5 gives 77.97525552571258. Using the measured polygonal thickness gives 77.9768728808478. The supplied table lists 77.47. The two arXiv versions discuss the optimization and display results graphically. The v2 acknowledgment describes changes to assumptions, transcription and a helical appendix. These records do not identify a coordinate file underlying 77.47. [Supplement provenance and independent plCurve check](../references/SOFTWARE_DATA.md) · [v1, §IV.3](https://arxiv.org/html/2603.02416v1#S4.SS3) · [v2, §VI](https://arxiv.org/html/2603.02416v2#S6).
+
+## Finite component-packing supplement
+
+The [supplementary manuscript](build/component-packing.pdf) adds Theorems
+013 and 014 to the November research draft. Its two checks run from the
+repository root with the existing Python environment (including python-flint).
+
+~~~sh
+python experiments/certify_whitney_packing.py
+python experiments/certify_visual_packing.py
+python -m pytest -q tests/test_whitney_packing.py tests/test_visual_packing.py
+tectonic -X compile --only-cached --untrusted --outdir publication/build publication/component-packing.tex
+~~~
+
+The radius certificate covers every real radius from four to infinity
+at each certified multiplicity. The original 21-stage archive
+documents the earlier main manuscript. [Supplement source](component-packing.tex) ·
+[Machine-readable witnesses](../results/visual_packing_014.json).
+
+The final full Linux run passed all 93 tests in 116.70 seconds, with
+one SciPy optimizer warning. Both new checkers also passed on Windows.
+The full Windows run during the Theorem 013 check encountered six
+failures in older tests involving native executables, path or hash
+conventions, and the missing SymPy installation. The Linux replay used
+the lab's plCurve, Ridgerunner and scientific Python dependencies.
+Tectonic compiled the three-page supplement, and all pages were
+rendered with Poppler and inspected for legibility.

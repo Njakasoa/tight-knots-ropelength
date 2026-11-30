@@ -1,0 +1,187 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,hyperref}
+\hypersetup{hidelinks}
+\newcommand{\lab}[2]{\href{https://github.com/Njakasoa/tight-knots-ropelength/blob/master/#1}{#2}}
+\newcommand{\lk}{\operatorname{lk}}
+\newcommand{\per}{\operatorname{per}}
+\title{Finite packing bounds for one component of a thick link}
+\author{Tight Knots Lab\\Supplement to the full-twist research draft}
+\date{30 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Consider a component linked a total of $n$ times with the rest of a link
+of unit tube radius. Several turns may come from one filament. We give
+a finite criterion under which its shortest length equals the planar
+packing value $2\pi+P_n$. We verify the criterion for every $1\le n\le75$
+and also for $n=79,85$. We obtain a logarithmic additive error in its
+sharp asymptotic length for all $n$. The other filaments have free length.
+\end{abstract}
+
+\section{One component and its planar model}
+Let $K$ have length $L$ and let $n=\sum_{J\ne K}|\lk(K,J)|\ge1$.
+Thickness is the reach of the union. Write $I_n$ for the infimum of $L$
+at reach at least one. The number $P_n$ is the minimum perimeter of a
+convex body containing $n$ unit disks with disjoint interiors.
+For planar $K$, $T_n=2\pi+P_n$ is attained: take separated centers of a
+minimizing packing, let $C$ be their hull, and set $K=\partial(C+2B)$,
+where $B$ is the planar unit disk. A single other filament can pass once
+through every center and close outside. The
+\lab{proofs/THEOREM_008.md}{construction and clearance proof} treats all $n$.
+For arbitrary shapes Cantarella, Kusner and Sullivan give
+$L\ge 2\pi(1+\sqrt n)$ and discuss the difficulty of isolating repeated
+passages of one filament~\cite{cks}.
+
+\paragraph{The exact finite criterion (Theorem 014).}
+Put
+\[
+ B_n=6\pi+\inf_{R\ge4}\left\{\frac{2\pi n}{R}
+ +2\int_2^R\sqrt{1-\left(\frac2r+\frac{r-2}{R}\right)^2}\,dr\right\}.
+\]
+Then $L\ge\min(T_n,B_n)$. Wherever $T_n\le B_n$ we get $I_n=T_n$,
+including the constraint that only one other filament carries the turns.
+In particular $I_n=4\pi+2n$ for $n=2,3,4,5$. For a two-component link
+of linking number two this gives a total length of at least $8\pi+8$;
+attainment for the single measured component leaves the sharp total
+length open.
+
+\section{The cone seen from a boundary point}
+We prove the criterion first for smooth links. Fix $q\in K$. Parametrize
+the circuit $x$ by arclength and write $x-q=r\omega$ with $|\omega|=1$.
+Put $v=|\omega'|$, $V_q=\int v\,ds$ and $R=\max r$.
+Tangent normal balls of radii tending to one miss the other points of
+$K$. Expanding their distance inequality gives
+$v=|\operatorname{proj}_{N_x}(q-x)|/r^2\le1/2$, where $N_x$ is the normal plane.
+Also $r'^2+r^2v^2=1$. The cone with vertex $q$ spans $K$ and meets
+some linked $J$. Both endpoints of the corresponding generator are at
+distance at least two from $J$, giving $R\ge4$.
+
+Orient the other filaments to make their linking numbers nonnegative.
+Their unit tubes carry a longitudinal flux of $\pi n$ through the cone.
+In parallel normal coordinates the closed form $f(u,w)\,du\wedge dw$,
+with radial cutoff increasing to the unit disk indicator, has comass at
+most one. Its meridional flux tends to $\pi$. This is the calibration
+in Theorem 11 of~\cite{cks}. A cone point $q+\rho\omega$ in another
+unit tube satisfies $1\le\rho\le r-1$. Integrating the area density
+$\rho v$ over this interval gives $\pi n\le\int r(r-2)_+v\,ds/2$.
+
+For $2\le r\le R$, put $a=2/r+(r-2)/R$. The identity
+$1-a=(r-2)(R-r)/(rR)$ gives $0\le a\le1$. Applying Cauchy--Schwarz to
+$(|r'|,rv)$ and $(\sqrt{1-a^2},a)$ yields
+\[
+ 1-2v-r(r-2)v/R\ \ge\ \sqrt{1-a^2}\,|r'|.
+\]
+On $r<2$ we use $1-2v\ge0$. The radius rises from zero to $R$ and
+returns to zero, so integration gives $L-2V_q\ge B_n-6\pi$.
+Consequently $L<B_n$ gives $V_q<3\pi$ at every boundary point.
+
+\paragraph{Counting the passages.}
+Extended monotonicity bounds the density of a Plateau disk at $q\in K$
+by $V_q/(2\pi)$. An interior sheet at a smooth boundary point would
+bring density at least $1+1/2$~\cite{eww}. Thus the interior misses
+$K$. A loop just inside the disk boundary is nullhomotopic in the knot
+complement and has longitudinal degree one. Its meridional degree is
+zero by nullhomology. Dehn's lemma gives a disk bounded by the preferred
+longitude, so $K$ is unknotted.
+
+Use the intrinsic CAT(0) Plateau disk $Z$ and its 1-Lipschitz map to
+space~\cite{lw}. For $m=|\lk(K,J)|>0$ the cyclic cover of $S^3$
+branched $m$ times over the unknot is $S^3$. Each of the $m$ lifts
+of $J$ links the branch circle once in absolute value. The interior
+of $Z$ lifts and the lift extends over the boundary. The resulting
+disk meets every lifted $J$. Select one preimage per lift. A path in
+$Z$ of length less than two between selections over the same $J$
+would lie, after mapping, inside its open unit tube. Retraction onto
+$J$ in that tube would join the two distinct lifts, an impossibility.
+Physical distances separate different filaments and the boundary.
+
+Majorize $\partial Z$ inside $Z$ by a convex planar disk of perimeter
+$L$~\cite{lw}. The contracting map is onto by boundary degree. The $n$
+preimages have pairwise distance and boundary clearance at least two.
+The planar disk contains their convex hull plus $2B$, proving $L\ge T_n$.
+Periodic convolution in arclength followed by a dilation tending to one
+extends the bound to positive-reach links. The
+\lab{proofs/THEOREM_014.md}{full proof} gives the uniform tangent-circle
+estimate for the smoothing.
+
+\paragraph{Finite verification.}
+For each of the 77 counts we exhibit $n$ triangular-lattice centers
+with hull perimeter $p$, and prove $B_n>4\pi+p$. Write $I(R)$ for the
+integral term including the factor two. Its integrand is nondecreasing
+in $R$ at fixed $r$. The factor in its square root can be written as
+$\sqrt{(r-2)(R-r)}\,g_R(r)/R$, where
+\[
+ g_R(r)=\sqrt{1+(R-2)/r+2R/r^2}.
+\]
+This function is convex, as the norm of nonnegative convex coordinates.
+Set $r=2+(R-2)(1-\cos t)/2$. Applying Jensen on each of 32 angular
+cells gives a lower bound on $I(R)$ with exact weight moments.
+On a whole radius interval $[A,D]$ use $2\pi n/D+I(A)$.
+Directed arithmetic covers 1,718 finite intervals and the tail
+$R\ge128$ for each count using $I(128)$ there.
+The witness perimeters bound the unknown planar optima from above.
+The certificate establishes equality to the optimal planar value.
+
+\section{The error at arbitrary multiplicity}
+Let $\kappa=\sqrt{8\pi\sqrt3}$. For an absolute $C$,
+\[
+  \kappa\sqrt n-C\log(2+n)\ \le\ I_n\ \le\ \kappa\sqrt n+8\pi .
+\]
+The upper construction uses a triangular lattice. For the lower bound,
+majorize $K$ in $\mathbb R^3$ by a contracting map from a convex
+planar domain $D$ of perimeter $L$. Extend the map by nearest projection
+onto $D$. Cover $D$ by balanced dyadic squares: split squares meeting
+$D$ if their side $s>1/2$ and their distance to $\partial D$ is at most
+$2s$. Discard squares missing $D$. Adjacent leaves differ by at most a
+factor two. Joining their centers to side endpoints and hanging midpoints
+gives a conforming subdivision into right triangles. Each spatial triangle
+has area at most its source area, by nonexpansion along its two legs.
+The oriented outer edges project to $\partial D$ with total degree one.
+On an exposed edge the affine trace stays within $1/4$ of its image on
+$K$, so translations of length less than one preserve linking.
+
+At scale $s$, the inner boundary strip of width $7s$ and the outer strip
+of the finest cells give at most $10L/s$ squares. With
+$H=2+\lceil\log_2 L\rceil$, the chains have area
+$A\le L^2/(4\pi)+L/\sqrt2+\pi/2$, total face perimeter $P\le240LH$,
+and $k\le320L$ faces. The prism estimate of the lab's
+\lab{proofs/THEOREM_010.md}{Theorem 010} is
+$n\le A/(2\sqrt3)+14P+43k$. Consequently
+\[
+ n\le L^2/\kappa^2+(L/\sqrt2+\pi/2)/(2\sqrt3)
+             +3360LH+13760L.
+\]
+Inversion gives the asserted logarithmic error. This improves the former
+$O(n^{1/4})$ lower error. The
+\lab{proofs/THEOREM_013.md}{full proof and rational thresholds} give
+$L>6.5974\sqrt n$ for every $n\ge10^{20}$.
+
+\section{Reproduction and scope}
+From the repository root the following commands replay the finite checks.
+The geometric arguments apply to all links satisfying their hypotheses;
+the computations verify the thresholds and planar packing witnesses.
+\begin{verbatim}
+python experiments/certify_whitney_packing.py
+python experiments/certify_visual_packing.py
+\end{verbatim}
+For all $n$ the integral estimate also gives
+$L\ge\min\{T_n,\,2\pi(1+\sqrt n)+4\}$. Conversely, setting
+$R=2\sqrt n$ gives $B_n\le6\pi+2\pi\sqrt n$ for $n\ge4$.
+Since $T_n/\sqrt n\to\kappa>2\pi$, the finite criterion cannot certify
+the exact law for all sufficiently large $n$. Optimal total link length and the priority of these
+results remain open to further study and independent review.
+
+\begin{thebibliography}{9}
+\bibitem{cks} J. Cantarella, R. Kusner and J. M. Sullivan,
+\href{https://arxiv.org/abs/math/0103224}{On the minimum ropelength of
+knots and links}, \emph{Invent. Math.} 150 (2002), 257--286.
+\bibitem{eww} T. Ekholm, B. White and D. Wienholtz,
+\href{https://arxiv.org/abs/math/0405483}{Embeddedness of minimal
+surfaces with total boundary curvature at most $4\pi$},
+\emph{Ann. of Math.} 155 (2002), 209--234.
+\bibitem{lw} A. Lytchak and S. Wenger,
+\href{https://arxiv.org/abs/1611.05261}{Isoperimetric characterization
+of upper curvature bounds}, \emph{Acta Math.} 221 (2018), 159--202.
+\end{thebibliography}
+\end{document}

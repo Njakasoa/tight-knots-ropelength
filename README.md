@@ -28,6 +28,13 @@ already gives a finite upper bound of **10.30**.
 [Underfilled stadium construction](proofs/STADIUM_RECOVERY.md) ·
 [Circular optimum](proofs/THEOREM_007.md) · [Finite thresholds](proofs/STADIUM_FINITE.md).
 
+For every multiplicity **1 through 75**, and also **79 and 85**, the
+minimum length of one component of arbitrary shape is exactly $2\pi+P_n$.
+A planar component realizes it even when all turns link the same other
+filament. In particular the minima for two and three turns are $4\pi+4$
+and $4\pi+6$. [Finite packing theorem](proofs/THEOREM_014.md) ·
+[Certificate](claims/CLAIM-0014.md) · [Manuscript supplement](publication/build/component-packing.pdf).
+
 For a planar component with total absolute linking multiplicity $n$, the
 minimum component length is $2\pi+P_n$, where $P_n$ is the least
 perimeter enclosing $n$ disjoint unit-disk interiors. The same bound
@@ -45,8 +52,8 @@ $n\to\infty$, even when all turns link a single other filament. Thus
 the lower coefficient for $T(pQ,Q)$ is at least
 $\sqrt{8\pi\sqrt3}\,p^{-1/4}$ without a shape assumption.
 The additive error in this single-component asymptotic is at most
-logarithmic. At every \(n\ge10^{20}\) the length already exceeds
-\(6.5974\sqrt n\). [Theorem 010](proofs/THEOREM_010.md) ·
+logarithmic. At every $n\ge10^{20}$ the length already exceeds
+$6.5974\sqrt n$. [Theorem 010](proofs/THEOREM_010.md) ·
 [Logarithmic estimate and finite thresholds](proofs/THEOREM_013.md).
 
 These individual minima cannot be approached simultaneously in

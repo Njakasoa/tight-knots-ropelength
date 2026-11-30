@@ -62,3 +62,23 @@ for the normalized total length at each fixed winding parameter. The optimal
 finite-multiplicity bound for unrestricted shapes and the exact leading total
 length of `T(Q,Q)` remain open. This comparison covers the two cited primary
 sources. Publication priority and external peer review remain unassessed.
+
+### Finite repeated linking
+
+CKS ask whether multiple passages by a single filament yield the same
+packing obstruction as separated punctures. Their Figure 7 discusses
+linking number two and their Figure 5 gives the small planar packing
+perimeters. [CKS, Theorem 11 and discussion](https://arxiv.org/pdf/math/0103224#page=12).
+The November preprint also distinguishes this problem from packing
+distinct neighbors. [Klotz, §5.4](https://arxiv.org/html/2611.14234v1#S5.SS4).
+
+[Theorem 014](proofs/THEOREM_014.md) proves the exact single-component
+law for multiplicities through 75 and two additional counts. The
+longitudinal flux is inherited from CKS, boundary-density comparison
+from Ekholm, White and Wienholtz, and intrinsic majorization from
+Lytchak and Wenger. The lab combines these with the angular estimate
+at a boundary point and the repeated-passage selection in a branched
+cover. [Theorem 013](proofs/THEOREM_013.md) separately improves the
+finite error at all multiplicities. These comparisons establish the
+scope relative to the cited sources. External review and priority
+remain open.

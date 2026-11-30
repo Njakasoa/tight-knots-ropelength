@@ -14,6 +14,17 @@ asymptotic fraction. Global optimality and publication priority remain open.
 
 ## Component length under repeated linking
 
+At unit tube radius the exact minimum for any component shape is
+$2\pi+P_n$ for each $1\le n\le75$ and for $n=79,85$. A bound on the
+angular length of the component as seen from each boundary point
+excludes interior contact of its Plateau disk with the boundary.
+The branched cover then counts the turns of a single other filament
+separately. This yields $4\pi+4$ for double linking and $4\pi+6$
+for triple linking. The largest covered count has the same sharp
+reduction to a planar packing problem. A lattice witness bounds the
+planar optimum from above during the proof. [Theorem 014](proofs/THEOREM_014.md) ·
+[Verified radii and witnesses](claims/CLAIM-0014.md) · [Supplement](publication/build/component-packing.pdf).
+
 At large multiplicity $n$ the infimum of the length of one component,
 over arbitrary shapes, is asymptotic to $\sqrt{8\pi\sqrt3}\sqrt n$.
 The constant is attained in the limit even if all $n$ turns link one
@@ -25,11 +36,11 @@ packing term. At $n\ge10^{16}$ it already proves $L>6.5\sqrt n$.
 [Theorem 010](proofs/THEOREM_010.md) · [Finite checks](claims/CLAIM-0010.md).
 
 Theorem 013 reduces the additive lower error in component length from
-\(O(n^{1/4})\) to \(O(\log(2+n))\). The upper construction stays within
-\(8\pi\) of the leading term. A convex planar filling is subdivided
+$O(n^{1/4})$ to $O(\log(2+n))$. The upper construction stays within
+$8\pi$ of the leading term. A convex planar filling is subdivided
 more finely near its boundary, so the total perimeter charged by the
-prism estimate grows only as \(O(L\log L)\). At every \(n\ge10^{20}\)
-this gives \(L>6.5974\sqrt n\).
+prism estimate grows only as $O(L\log L)$. At every $n\ge10^{20}$
+this gives $L>6.5974\sqrt n$.
 [Proof and thresholds](proofs/THEOREM_013.md) · [Verification](claims/CLAIM-0013.md).
 
 For total link length the coefficient is strictly higher. An
