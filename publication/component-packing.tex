@@ -15,8 +15,8 @@
 Consider a component linked a total of $n$ times with the rest of a link
 of unit tube radius. Several turns may come from one filament. We give
 a finite criterion under which its shortest length equals the planar
-packing value $2\pi+P_n$. We prove equality for every $1\le n\le141$
-and every $n\ge10^{12}$.
+packing value $2\pi+P_n$. We prove equality for $1\le n\le144$,
+for $n=146$, and for every $n\ge10^{12}$.
 If the measured component lies in a slab
 or a spherical shell of thickness $2\sqrt3$, equality holds for every $n$, even with crossings
 in the projection. At every positive count the planar minimum exceeds
@@ -604,6 +604,81 @@ for every $n\ge10^{12}$. Hence $I_n=T_n$ throughout this range.
 \lab{proofs/SIGNED_REPAIR_FANS.md}{Signed passage count} and
 \lab{proofs/THEOREM_025.md}{geometric and numerical inequalities}.
 
+\section{Counting passages on a capped cone (Theorem 026)}
+Let $E$ be the limiting remaining cone area minus the signed flux
+$\pi n$, at an apex of aperture $V\ge3\pi$. Let $Q$ be the integral
+of one minus the signed flux density inside the open linked tubes.
+Then $E-Q$ is the uncovered area. A preimage of a linked
+core has a flat unit disk on its sheet, outside the removed collar.
+At intrinsic separation $d<2$ the two radius-$s$ disks about such
+preimages belong to one tube for $d/2<s<1$. The meridional area
+primitive has norm at most $s/2$ on their union $U$. Stokes gives
+\[
+ Q\ge |U|-\tfrac{s}{2}\operatorname{per}(U)=d\sqrt{s^2-d^2/4}.
+\]
+Let $s$ increase to one. If $Q<0.49$, distances between preimages
+avoid $[0.51,1.93]$. For $Q<0.642$ they avoid $[0.69,1.87]$.
+In each case the upper endpoint exceeds twice the lower, so the nearby
+preimages form isolated classes.
+
+On a radius-$s$ disk about a representative, with $s<1$ close to one,
+rescale both the domain and the meridional coordinates to unit radius.
+The boundary loop has speed at most one and signed area at least
+$\pi-Q/s^2$. If its winding $k$ about zero were at least two, let
+$m,M$ be its minimum and maximum radii. Splitting the velocity into
+its radial and angular parts gives
+\[
+ \frac{A}{\pi}\le M+m-kMm-\frac{(M-m)^2}{4}.
+\]
+The last term uses the outward and return radial traversals. For
+$M\ge2/3$ the bound is at most $M-M^2/4\le3/4$. For smaller $M$,
+use $A/\pi\le M$. Thus if $Q<\pi/4$ each isolated class in such a
+disk has signed degree at most one. Excision gives at least $n$
+representatives with the indicated separation $\sigma$.
+
+Attach the radius-$t$ sector of angle $V-\pi$ along the fan arc of the
+remaining disk and identify its two radii. This produces a CAT(0) disk
+with boundary length $L-t(V+\pi)$. Every path from a representative
+to the added cap costs at least $2-t$ before it reaches the seam.
+Hence the representatives keep their separation and have boundary
+clearance at least $2-t$. Majorize the boundary by a convex planar
+disk and take preimages of the representatives. The center-hull
+perimeter is at most $L-t(V+\pi)-2\pi(2-t)$. At $t\uparrow1$,
+\[
+            L\ge6\pi+(\sigma/2)(P_n-2\pi).
+\]
+The feasible center hulls at 142 and 144 have perimeters
+$44+18\sqrt3$ and $48+16\sqrt3$. A component shorter than $T_n$
+would therefore satisfy $E<0.49$ and $E<0.642$, respectively.
+The displayed inequality excludes both possibilities.
+
+For $Q<\pi/4$ the representatives have separation $1.795$. If a pair
+is closer than $1.905$, it costs more than $0.58$ in lost flux.
+The representatives within distance two of that pair develop into a
+planar stadium. Oler's bound there permits at most twelve. Among the
+remaining representatives any pair closer than $1.985$ would consume
+another $0.24$ in a disjoint region, exceeding the budget. Oler on the
+majorizer excludes the resulting point count whenever $n\ge142$ and
+$B=(L-4\pi)^2/(4\pi)-\pi(n+1)\le0.86$. This proves $Q\ge\pi/4$
+in that range.
+
+Along a cone generator of length $r$, a point at radius $\rho$ has
+squared distance at least $4-\rho(r-\rho)$ from every linked core,
+by interpolation of the squared endpoint distances. Fourier comparison
+of the developed offset with a circle gives a lower bound on the area
+of these uncovered points. Together with the signed isoperimetric
+deficit it yields $B-Q>1/16$ uniformly in this range and $B-Q>7/80$
+at 143. The 143-site boundary insertion gives $B<0.853$ for a strict
+competitor, contradicting $B>\pi/4+7/80$. In general,
+\[
+ L\ge\min\bigl(T_n,\;4\pi+2\sqrt{\pi(\pi(n+5/4)+1/16)}\bigr)
+ \qquad(n\ge142).
+\]
+The 146-site hull of perimeter $52+14\sqrt3$ satisfies this stronger
+test. At 145 the possible spatial saving is below $0.0150$.
+\lab{proofs/THEOREM_026.md}{Proof and finite comparisons} and
+\lab{proofs/SHORT_GENERATOR_STABILITY.md}{uncovered-area estimate}.
+
 \section{Reproduction and scope}
 From the repository root the following commands replay the finite checks.
 The geometric arguments apply to all links satisfying their hypotheses;
@@ -626,9 +701,13 @@ python experiments/certify_signed_collar_packing.py
 python experiments/certify_patch_degree.py 142
 python experiments/certify_lattice_142.py
 python experiments/certify_weighted_repair.py
+python experiments/certify_passage_clusters.py
+python experiments/certify_144_clusters.py
+python experiments/certify_cluster_localization.py
+python experiments/certify_short_generators.py
 \end{verbatim}
 \endgroup
-The remaining unrestricted counts form a finite set in $[142,10^{12})$.
+The remaining unrestricted counts lie in $[145,10^{12})$, with 146 settled.
 At 140 a second, rational packing clears the budget by at least
 $0.05885787$; every single triangular lattice misses it by at least
 $0.00331893$. At each $n\ge326$, Oler's inequality excludes all planar

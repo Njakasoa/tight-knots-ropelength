@@ -14,7 +14,21 @@ asymptotic fraction. Global optimality and publication priority remain open.
 
 ## Component length under repeated linking
 
-The exact unrestricted law holds at every count through **141**.
+The exact unrestricted law holds at every count through **144** and at **146**.
+At 142 and 144, a pair of nearby passages forces a calculable loss
+of tube flux. Below the applicable loss budget each cluster carries signed
+degree at most one. Closing the fan of the remaining cone disk preserves
+the distances needed to transfer its passages to a planar packing.
+[Theorem 026](proofs/THEOREM_026.md).
+
+At 143, inserting two centers in place of one on the 142-site hull
+leaves a deficit budget below $0.853$. At least $\pi/4$ is required
+inside the linked tubes, and the uncovered short rays plus the signed
+isoperimetric deficit cost more than $7/80$ outside that charge.
+Their sum excludes any saving. For all $n\ge142$ the alternative
+length bound is $4\pi+2\sqrt{\pi(\pi(n+5/4)+1/16)}$.
+At 145 a possible saving is below $0.0150$.
+
 At a boundary point with angular variation at least
 $3\pi$, develop its spanning cone and remove the inner collar of width
 one, understood as a limit from below. The linked tubes clear that
@@ -39,13 +53,13 @@ $10\sqrt2$. It gives $A_{\min}(K)\ge2\sqrt3\,n-21L$, so the possible
 saving over the planar minimum is less than $46\pi$ at every count.
 Counting signed intersections on the ruled surfaces of a chord repair
 reduces the cost of restoring lost centers. The remaining unrestricted
-counts lie in $[142,10^{12})$.
+counts lie in $[145,10^{12})$, with 146 settled.
 [Theorem 025](proofs/THEOREM_025.md) · [Curvature estimate](proofs/WEIGHTED_STABLE_CURVATURE.md) · [Signed repair](proofs/SIGNED_REPAIR_FANS.md) · [Arithmetic replay](experiments/certify_weighted_repair.py).
 
 For 142 centers on one spacing-two triangular lattice the exact minimum
-hull perimeter is $44+18\sqrt3$. The collar bound then puts the possible
-spatial saving below $0.04095$ without a lattice restriction on the link
-or on the planar optimum. [Construction and exhaustive lower bound](proofs/TRIANGULAR_WITNESS_142.md).
+hull perimeter is $44+18\sqrt3$. This packing supplies the comparison
+perimeter in the proof at 142. At 144 a different cut of the same initial
+hexagon gives $48+16\sqrt3$. [Construction and exhaustive lattice lower bound at 142](proofs/TRIANGULAR_WITNESS_142.md).
 
 A strictly shorter analytic component at 142 would leave less than
 $0.48979$ units of area beyond the required tube flux on every visual

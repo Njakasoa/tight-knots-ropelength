@@ -53,7 +53,12 @@ Useful next questions, not conclusions of the present results:
    [Theorem 025](proofs/THEOREM_025.md) lowers it to $10^{12}$ by
    localizing the possible focal obstruction and counting signed intersections
    on the ruled surfaces used to repair the boundary.
-   The first uncovered count is 142. For counts from 326 onward, Oler's
+   [Theorem 026](proofs/THEOREM_026.md) settles 142 through 144 and 146 by counting
+   signed passages on a capped cone disk and bounding the uncovered area.
+   The first uncovered count is 145, where the remaining length gap is
+   below $0.0150$. Extending the count to larger excess area requires
+   stronger control of interacting clusters, uncovered rays, or the
+   planar comparison perimeter. For counts from 326 onward, Oler's
    inequality rules out certifying the law by this planar perimeter test alone.
    The new angular collar overcomes the [former 92-site obstruction](proofs/TRIANGULAR_WITNESS_92.md).
    The [convex patch result](proofs/CONVEX_TUBE_PATCHES.md) reduces a
@@ -69,7 +74,7 @@ Useful next questions, not conclusions of the present results:
    $0.04094634$. [Width-by-width proof](proofs/TRIANGULAR_WITNESS_142.md).
    A fixed developed boundary saturates the scalar collar inequalities
    across all offset widths. Improving this budget requires additional
-   information about the spatial link or its tube flux.
+   information about the spatial link or its tube flux, as used in Theorem 026.
    [Sharpness example](proofs/SHARPNESS_DEVELOPED_COLLAR.md).
    For a strictly shorter analytic component at 142, the limiting cone
    area left over after subtracting the signed tube flux would have

@@ -202,3 +202,16 @@ loss coefficient from 40 to 21. Using the signed normal-disk form on the
 interpolating surfaces of the boundary repair reduces the sufficient
 threshold for unrestricted equality from $10^{14}$ to $10^{12}$.
 [Ricci identity](https://arxiv.org/abs/1206.1620) · [Derivation of the constant](proofs/WEIGHTED_STABLE_CURVATURE.md) · [Theorem 025](proofs/THEOREM_025.md).
+
+### Signed degree of nearby passages on the visual cone
+
+The difference between the area of a two-disk union and half its
+perimeter bounds the meridional flux lost when two core preimages are
+close. An area estimate for a short loop winding twice limits the signed
+degree of each isolated class. Closing the cone's apex fan gives a
+shorter intrinsic boundary for the planar majorization. Coupling the
+deficit inside the tubes with the area unavailable outside them settles
+every count from 142 through 144 and also 146. The calibration, comparison geometry, and
+planar packing inequalities have published antecedents. Publication
+priority and external review remain open. [Theorem 026](proofs/THEOREM_026.md)
+· [Claim record and primary sources](claims/CLAIM-0026.md).
