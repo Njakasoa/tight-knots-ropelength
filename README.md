@@ -11,14 +11,20 @@ M2 also passed for the bounded shell-discovery grammar. The expanded suite has
 65 passing tests, with separate independent endpoint-isotopy certificates for
 the three free-vertex refinements. See [reviewed results](RESULTS.md).
 
-The lab's strongest asymptotic upper bound for full-twist torus links comes
-from varying the winding speed around each shell. At unit tube radius,
+The lab's strongest asymptotic upper bound for full-twist torus links
+uses bundles with stadium-shaped cross-sections. At unit tube radius,
 
 ```
-limsup_{M→∞} Rop(T(M,M)) / [M(M−1)]^(3/4) < 10.445.
+limsup_{M→∞} Rop(T(M,M)) / [M(M−1)]^(3/4) < 10.26817.
 ```
 
-The new construction has leading coefficient approximately 10.44450.
+Theorem 006 also proves a lower bound above 10.31 for regular circular-shell
+families with the same normalized major radius and filling range as Theorem 005.
+These families can vary shell populations, radial spacing, phases and winding
+speeds. [Theorem 006](proofs/THEOREM_006.md) ·
+[Geometric hypotheses of the obstruction](proofs/CIRCULAR_SHELL_OBSTRUCTION.md).
+
+The preceding variable-pitch circular construction has coefficient approximately 10.44450.
 It also gives an explicit finite link below 10.5 in the same normalization.
 [Theorem 005](proofs/THEOREM_005.md) · [Verification](claims/CLAIM-0005.md).
 

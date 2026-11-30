@@ -3,11 +3,29 @@
 The initial laboratory objective produced three independently reviewed
 mathematical results and a local publication candidate. The fourth result
 compares two constructions at equal component count. The fifth improves
-the leading asymptotic coefficient. The broader research
+the leading asymptotic coefficient. The sixth separates circular and
+noncircular meridian geometries. The broader research
 programme remains a source of follow-up questions; global optimality and
 publication priority have not been established.
 
-## A smaller leading coefficient for torus links
+## Noncircular bundles beat the regular circular-shell class
+
+In total length divided by $[M(M-1)]^{3/4}$ at unit tube radius, the
+stadium limiting construction gives an all-integer asymptotic upper bound
+below **10.26817**. A fixed smooth cross-section gives a bound below
+**10.26820**. The two bundles retain positive clearance and the full-twist
+link type. [Construction and certificates](proofs/THEOREM_006.md).
+
+Every regular circular-shell family in the double-torus geometry of
+Theorem 005 has a normalized liminf above **10.31**. The proof allows
+arbitrary phases, populations and radial placements with one continuous
+limiting slope field per bundle. Planar disk packing bounds the possible
+number of strands crossing a slice. Exact inequalities then bound how
+much length those strands require. The minimum over general embeddings
+remains open. [Obstruction](proofs/CIRCULAR_SHELL_OBSTRUCTION.md) ·
+[Reproduction instructions](claims/CLAIM-0006.md).
+
+## Variable pitch on circular shells
 
 Theorem 005 gives unit-thickness representatives of $T(M,M)$ with
 normalized length bounded asymptotically by $C$, where $10.44417<C<10.44483$.
