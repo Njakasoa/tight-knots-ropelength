@@ -71,6 +71,13 @@ Useful next questions, not conclusions of the present results:
    mixed subdivisions, and signed chord repairs.
    The remaining counts are 149, 150, and the integers from 152 to
    $2^{36}-1$. [Arithmetic certificate](experiments/certify_multiscale_rows.py).
+   [Theorem 030](proofs/THEOREM_030.md) shows that a strict competitor
+   would require a nonconvex patch of absolute charge at least two and
+   minimum width greater than two in every planar majorizer. In a full
+   unit neighborhood of a planar curve of reach greater than one, the
+   required disks fit along the curve. [Strip examples](experiments/certify_strip_patch.py).
+   The same majorizer must have inradius greater than 9.0447 at 149
+   and greater than 9.0877 at 150. [Inradius test](proofs/THEOREM_030.md#an-inradius-test-without-a-strip-assumption).
    The new angular collar overcomes the [former 92-site obstruction](proofs/TRIANGULAR_WITNESS_92.md).
    The [convex patch result](proofs/CONVEX_TUBE_PATCHES.md) reduces a
    further route to disk placement in nonconvex patches of higher charge.

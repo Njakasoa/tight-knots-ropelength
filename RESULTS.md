@@ -89,6 +89,33 @@ reduces the cost of restoring lost centers. The remaining unrestricted
 counts lie in $[149,2^{36})$, with 151 settled.
 [Theorem 029](proofs/THEOREM_029.md) · [Multiscale certificate](experiments/certify_multiscale_rows.py) · [Historical Theorem 025](proofs/THEOREM_025.md) · [Curvature estimate](proofs/WEIGHTED_STABLE_CURVATURE.md) · [Signed repair](proofs/SIGNED_REPAIR_FANS.md) · [Arithmetic replay](experiments/certify_weighted_repair.py).
 
+For every $n\ge1$, a unit-reach component that admits a convex planar
+spanning majorizer of width at most four, a contracting filling, and an
+arclength-preserving boundary has exact minimum
+$4\pi+4(n-1)$. A planar radius-two stadium with one repeatedly linked
+filament attains the value. Equality forces the parameter majorizer to be
+that stadium up to rigid motion. The proof uses the strip-patch statement
+below and a convex minorant of each upper first-exit path.
+[Theorem 030](proofs/THEOREM_030.md).
+
+For any convex planar majorizer in the same unit-reach problem, its
+inradius $R$ gives $L\ge2\pi+\pi(R-1+n/(R-1))$. The signed tube
+flux fits in the parameter disk after its width-one boundary collar is
+removed. At 149 and 150 any component shorter than the planar minimum
+must therefore have $R>9.0447$ and $R>9.0877$, respectively, in
+every such majorizer. [Inradius bound](proofs/THEOREM_030.md#an-inradius-test-without-a-strip-assumption).
+
+The local strip-patch statement is independent of convexity. For an
+arbitrary nonconvex planar patch in a width-$2r$ parameter strip, a
+contracting meridional map with boundary norm $r$ and degree $q$ has
+$|q|$ pairwise $2r$-separated zero centers, even when the zero set contains
+intervals. Different patches may use different strip directions.
+A full radius-$r$ neighborhood of a planar arc or closed curve of
+reach greater than $r$ also supplies $|q|$ disjoint-interior disks.
+There the centers can be chosen by arclength along the curve.
+[Proof for both geometries](proofs/THEOREM_030.md) ·
+[Finite example checks](experiments/certify_strip_patch.py).
+
 For 142 centers on one spacing-two triangular lattice the exact minimum
 hull perimeter is $44+18\sqrt3$. This packing supplies the comparison
 perimeter in the proof at 142. At 144 a different cut of the same initial

@@ -791,6 +791,60 @@ $I_n=T_n=2\pi+P_n$ throughout that range.
 \lab{proofs/THEOREM_029.md}{Full proof} and
 \lab{experiments/certify_multiscale_rows.py}{exact arithmetic certificate}.
 
+\clearpage
+\section{Width-four majorizers and strip patches (Theorem 030)}
+Let $U$ be a bounded planar patch in a strip of width $2r$. A
+length-nonincreasing meridional map to the radius-$r$ disk, with boundary
+norm $r$ and degree $q$, has at least $|q|$ zeros at pairwise distances
+$\ge2r$. Each zero is the center of a radius-$r$ disk in $U$, so all
+zeros lie on the strip midline. The strip direction may vary between
+patches. Scale to $r=1$. Between two zeros at distance $d<2$, take the
+greatest convex minorant of the first upper boundary height. Its graph
+lies between the horizontal chord joining the upper contacts and the
+lower minor arc of the unit circle through them and the point of height
+$\sqrt{1-d^2/4}$ at their midpoint abscissa.
+On contact portions the image argument changes by at most source arclength.
+On affine gaps of length $l<2$, the endpoint images on the unit circle give
+the net bound $\phi(l)=2\arcsin(l/2)$. The convex-chain inequality
+\[
+                 \sum_i\phi(l_i)\le\phi(d)<\pi
+\]
+holds for the minor circular segment. The same estimate applies below.
+Partition the zero abscissas greedily at a separation threshold just
+below two. Compactness preserves their maximum packing count. At a
+shared endpoint, insert the same target-circle path in opposite
+directions. The two increments cancel. Each group's absolute net change
+is less than $4\pi$, so its winding has magnitude at most one. This
+argument permits a whole interval of zeros.
+
+Now let a unit-reach component admit a convex planar spanning majorizer
+of width at most four, with a contracting filling and an arclength-preserving
+boundary. Every point mapped inside a linked unit tube has boundary
+clearance greater than one, since $K$ clears the core by two. All
+relevant patches therefore lie in the same central strip of width two.
+The strip result gives $n$ centers on its
+midline with separation two. Their span is at least $2(n-1)$ and the convex
+majorizer contains the radius-two parallel body of that span. Consequently
+\[
+                         L\ge4\pi+4(n-1).
+\]
+The planar radius-two stadium around $[0,2(n-1)]$, with one repeatedly
+linked filament, attains equality for every $n\ge1$. Equality in the
+parallel-body comparison forces the parameter domain itself to be that
+stadium up to rigid motion. \lab{proofs/THEOREM_030.md}{Full proof} and
+\lab{experiments/certify_strip_patch.py}{strip-patch certificate}.
+
+For a convex planar majorizer of arbitrary width, let $R$ be its
+inradius and $\Omega_t$ its inner parallel set at distance $t$.
+Signed unit-tube flux gives $|\Omega_1|\ge\pi n$. Integrating
+$\operatorname{per}(\Omega_t)\le L-2\pi t$ from $1$ to $R$ yields
+\[
+                    L\ge2\pi+\pi\bigl(R-1+n/(R-1)\bigr).
+\]
+A shorter-than-planar competitor at 149 or 150 must therefore have
+$R>9.0447$ or $R>9.0877$, respectively, in every such majorizer.
+
+\clearpage
 \section{Reproduction and scope}
 Run each entry from the repository root with the prefix
 \texttt{python experiments/} to check the thresholds and planar witnesses.
@@ -808,7 +862,7 @@ certify_lattice_92.py              certify_three_passages.py
 certify_collar_counts.py           certify_fourier_phases.py
 certify_collar_off_lattice.py      certify_bilateral_windows.py
 certify_dyadic_packing.py          certify_lattice_149_150.py
-certify_multiscale_rows.py
+certify_multiscale_rows.py         certify_strip_patch.py
 \end{verbatim}
 \endgroup
 The remaining unrestricted counts lie in $[149,2^{36})$, with 151 settled.
@@ -821,7 +875,6 @@ remains open.
 \lab{proofs/TRIANGULAR_WITNESS_92.md}{The 92-site enumeration} and
 \lab{proofs/THEOREM_021.md}{classification for the collar criterion}.
 
-\enlargethispage{2\baselineskip}
 \small
 \begin{thebibliography}{9}\setlength{\itemsep}{1pt}
 \bibitem{blw} J.-D. Boissonnat, A. Lieutier and M. Wintraecken,

@@ -35,6 +35,15 @@ A planar component realizes it even when all turns link the same other
 filament. In particular the minima for two and three turns are $4\pi+4$
 and $4\pi+6$. [Finite packing theorem](proofs/THEOREM_014.md) ·
 [Boundary collar](proofs/THEOREM_021.md) · [Passage disks](proofs/THEOREM_027.md) · [Exactness at 147 and 151](proofs/THEOREM_028.md) · [Theorem 029 threshold reduction](proofs/THEOREM_029.md) · [Multiscale certificate](experiments/certify_multiscale_rows.py) · [Manuscript supplement](publication/build/component-packing.pdf).
+
+For unit-reach components admitting a convex planar
+spanning majorizer of width at most four, with a contracting filling and
+arclength-preserving boundary, the exact minimum is
+$4\pi+4(n-1)$ for every $n\ge1$. A planar radius-two stadium with one other
+filament attains it, and equality forces the parameter domain to be that
+stadium up to rigid motion. [Theorem 030](proofs/THEOREM_030.md) ·
+[Strip-patch certificate](experiments/certify_strip_patch.py).
+
 For every positive count, allowing a spatial component can save less
 than $46\pi$ in length compared with the planar minimum. [Weighted curvature and area bound](proofs/WEIGHTED_STABLE_CURVATURE.md).
 The first unresolved multiplicity is **149**. The possible spatial saving
