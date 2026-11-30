@@ -139,3 +139,8 @@ Finally $M=A T^2(1+O_c(T^{-1/2}))$ gives
 $T^{-1/2}=A^{1/4}M^{-1/4}+O_c(M^{-1/2})$ and $T^{-1}=O_c(M^{-1/2})$.
 This proves (1). Minimizing $a/c+dc$ gives (2), and subtracting (1)
 at $c_*$ from (1) at $1$ gives (3).
+
+## Effective version
+
+An explicit comparison of the finite remainders gives strict dominance
+at every integer $M\ge10^{40}$. [Proof and checker](EFFECTIVE_EQUAL_COUNT.md).

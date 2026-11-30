@@ -8,9 +8,9 @@ of priority and authorship remain open.
 
 Useful next questions, not conclusions of the present results:
 
-1. Find an explicit threshold above which the optimized blocks win at every
-   component count. [Theorem 004](proofs/THEOREM_004.md) proves eventual
-   strict improvement at equal count and bounds the cost of deleting components.
+1. Lower the sufficient threshold $10^{40}$ for optimized uniform blocks
+   to beat the original at every equal component count. The least such
+   threshold is unknown. [Effective comparison](proofs/EFFECTIVE_EQUAL_COUNT.md).
 2. Determine how close each finite minimizing partition must be to the
    continuous optimal profile, especially near its two endpoints.
    [Theorem 009](proofs/NONUNIFORM_BLOCKS.md) determines the minimum's

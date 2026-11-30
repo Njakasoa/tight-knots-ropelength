@@ -129,8 +129,9 @@ retain a touching pair of tubes and delete excess components. Deletion
 changes the normalized length by at most order $M^{-1/2}$.
 
 The optimized expansion gives an upper bound for the ropelength infimum.
-The threshold for eventual strict improvement and the sharp value of the
-infimum remain open. [Proof](proofs/THEOREM_004.md) ·
+A rational remainder estimate proves strict improvement for every
+$M\ge10^{40}$. The least threshold and the sharp value of the
+infimum remain open. [Effective bound](proofs/EFFECTIVE_EQUAL_COUNT.md) · [Proof](proofs/THEOREM_004.md) ·
 [Certified finite examples and replay command](claims/CLAIM-0004.md).
 
 ## Laboratory and discovery validation
