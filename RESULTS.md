@@ -14,6 +14,17 @@ asymptotic fraction. Global optimality and publication priority remain open.
 
 ## Component length under repeated linking
 
+For every integer $n\ge10^{200}$ the unrestricted minimum is exactly
+$I_n=2\pi+P_n$. A sufficiently long competitor below the planar value
+has a uniformly bounded tangent error integral relative to one circle.
+Replacing the arcs where this error is large saves a fixed length if
+the original azimuth fails to increase. The replacement loses only a
+bounded number of separated passages. The cost of adding each missing
+unit disk to a planar packing is at most $9j^{-1/4}$ when it already
+contains $j$ disks. At the stated threshold that cost fits inside the
+length saving. This leaves finitely many unresolved counts, starting at
+92. [Theorem 020](proofs/THEOREM_020.md) · [Arithmetic replay](experiments/certify_eventual_packing.py).
+
 For every $n\ge1$, the minimum over components in a slab of total width
 at most $2\sqrt3$ equals the planar packing length. The lower bound
 allows a knotted measured component and a single other filament carrying
@@ -31,8 +42,7 @@ angular length of the component as seen from each boundary point
 excludes interior contact of its Plateau disk with the boundary.
 The branched cover then counts the turns of a single other filament
 separately. This yields $4\pi+4$ for double linking and $4\pi+6$
-for triple linking. The largest covered count has the same sharp
-reduction to a planar packing problem. A lattice witness bounds the
+for triple linking. A lattice witness bounds the
 planar optimum from above during the proof. Using the tangent at the far
 end of each cone segment reduces its area available to other tubes and
 extends the range from Theorem 014. [Theorem 014](proofs/THEOREM_014.md) ·

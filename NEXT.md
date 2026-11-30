@@ -42,7 +42,9 @@ Useful next questions, not conclusions of the present results:
    [Theorem 015](proofs/THEOREM_015.md) proves equality of the unrestricted
    minimum to the planar value for every count through 88 and also 90 and 96.
    [Theorem 019](proofs/THEOREM_019.md) adds 89, 91, 94, 95 and 102.
-   The first uncovered count is 92. From 424 on, even the exact angular
+   [Theorem 020](proofs/THEOREM_020.md) proves the unrestricted law for
+   every $n\ge10^{200}$. Thus only finitely many counts remain. The first
+   uncovered count is 92. From 424 on, even the exact angular
    minimum for the current cone multiplier cannot certify the law against
    any planar hull, including an optimal one. Theorem 019 proves this
    limitation analytically.

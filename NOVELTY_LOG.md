@@ -134,3 +134,13 @@ bound at every angle. It closes five previously uncovered counts. The
 certificate supplies upper bounds on planar packing perimeters, and
 the unrestricted equality does not require the lattice witnesses to
 minimize those perimeters.
+
+### Eventual equality for arbitrary component shapes
+
+[Theorem 020](proofs/THEOREM_020.md) replaces Theorem 016's bounded
+additive error by equality at each integer above an explicit sufficient
+threshold. The proof uses the shape stability estimate, a localized count
+of passages lost when arcs are replaced by chords, and a planar estimate
+for inserting one disk. The finite interval of unresolved counts begins
+at 92. This comparison records progress within the lab. Independent
+expert review and an assessment of priority remain open.

@@ -15,8 +15,9 @@
 Consider a component linked a total of $n$ times with the rest of a link
 of unit tube radius. Several turns may come from one filament. We give
 a finite criterion under which its shortest length equals the planar
-packing value $2\pi+P_n$. We prove equality for every $1\le n\le91$
-and also for $n=94,95,96,102$. If the measured component lies in a slab
+packing value $2\pi+P_n$. We prove equality for every $n\ge10^{200}$,
+every $1\le n\le91$, and $n=94,95,96,102$.
+If the measured component lies in a slab
 or a spherical shell of thickness $2\sqrt3$, equality holds for every $n$, even with crossings
 in the projection. For all $n$, the difference between the unrestricted minimum
 length and $\sqrt{8\pi\sqrt3\,n}$ is bounded by an explicit constant
@@ -434,6 +435,37 @@ Inversion gives a logarithmic additive lower error. The
 \lab{proofs/THEOREM_013.md}{full proof and rational thresholds} give
 $L>6.5974\sqrt n$ for every $n\ge10^{20}$.
 
+\section{Exactness at every sufficiently large count (Theorem 020)}
+Let $n\ge10^{200}$. If a link has $L<T_n$, analytic approximation
+preserves the strict inequality. The upper bound $T_n\le\kappa\sqrt n+4\pi$
+and the Fourier estimate of Theorem 017 give
+$\int_0^L|T-\tau|^2\,ds<10^{11}$, where $\tau$ is the unit tangent of
+one reference circle at physical arclength $s$. Unit reach bounds the
+rate of change of $T$. Only a bounded number of disjoint fixed-length
+blocks can contain a tangent departing from $\tau$ by a fixed tolerance.
+Replace those arcs by chords. The replacement has strictly increasing
+azimuth and spans an embedded radial graph of slope at most $1/2$.
+If the original azimuth was already strictly increasing, its simple
+shadow gives $L\ge T_n$. Otherwise the $M$ chords save at least
+$1/100+10^{-6}M$ of length. \lab{proofs/STRAIGHTENING_NEAR_CIRCLES.md}{Straightening lemma}.
+
+Add fans across the removed arcs to recover a spanning chain for the
+original component. In a vertical prism about the graph, signed
+crossings select arcs between opposite caps. Averaging small common
+translations bounds intersections with the fans, walls over chords and
+parts of the graph near those chords by $2\cdot10^{42}M$ in total.
+The remaining $m\ge n-2\cdot10^{42}M$ passages are two-separated on the
+intrinsic cone. Majorization gives $L'\ge P_m+2\pi-2\pi\,10^{-3}$
+for the replacement length $L'$.
+\lab{proofs/LOCALIZED_PASSAGE_COUNT.md}{Passage count}.
+In a planar packing, inserting one center over a boundary arc of small
+total turning gives $P_{j+1}-P_j\le9j^{-1/4}$.
+The cost of the missing centers is therefore at most
+$36\cdot 10^{-8}M$. Together with the boundary error it is less
+than the saved length, contradicting $L<T_n$.
+\lab{proofs/THEOREM_020.md}{Full proof and constants}.
+
+\clearpage
 \section{Reproduction and scope}
 From the repository root the following commands replay the finite checks.
 The geometric arguments apply to all links satisfying their hypotheses;
@@ -446,6 +478,7 @@ python experiments/certify_bounded_packing.py
 python experiments/certify_focal_cylinder.py
 python experiments/certify_short_crossings.py
 python experiments/certify_sharp_tangent.py
+python experiments/certify_eventual_packing.py
 \end{verbatim}
 For all $n$ the integral estimate also gives
 $L\ge\min\{T_n,\,2\pi(1+\sqrt n)+4\}$. Conversely, setting
@@ -456,8 +489,9 @@ exact angular minimum with the tangent correction and multiplier $2/R$
 cannot certify any count $n\ge424$ by comparison with a packing hull,
 as shown in \lab{proofs/THEOREM_019.md}{Theorem 019}. Theorem 016
 bounds the possible gain from a nonplanar component uniformly in $n$.
-The exact value at every multiplicity and the optimal total length when
-all filaments are minimized remain open.
+Theorem 020 reduces the remaining unrestricted counts to a finite set
+in $[92,10^{200})$. Its least member is 92. The optimal total length
+when all filaments are minimized is a separate open question.
 
 \enlargethispage{2\baselineskip}
 \small

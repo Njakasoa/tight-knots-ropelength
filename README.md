@@ -28,12 +28,14 @@ already gives a finite upper bound of **10.30**.
 [Underfilled stadium construction](proofs/STADIUM_RECOVERY.md) ·
 [Circular optimum](proofs/THEOREM_007.md) · [Finite thresholds](proofs/STADIUM_FINITE.md).
 
-For every multiplicity **1 through 91**, and also **94, 95, 96 and 102**, the
+For every multiplicity **1 through 91**, for **94, 95, 96 and 102**,
+and for **every integer $n\ge10^{200}$**, the
 minimum length of one component of arbitrary shape is exactly $2\pi+P_n$.
 A planar component realizes it even when all turns link the same other
 filament. In particular the minima for two and three turns are $4\pi+4$
 and $4\pi+6$. [Finite packing theorem](proofs/THEOREM_014.md) ·
-[Hyperbolic estimate and latest finite range](proofs/THEOREM_019.md) · [Manuscript supplement](publication/build/component-packing.pdf).
+[Small counts](proofs/THEOREM_019.md) · [Large-count proof](proofs/THEOREM_020.md) · [Manuscript supplement](publication/build/component-packing.pdf).
+The first unresolved multiplicity is 92. The upper threshold is sufficient, and the intermediate range remains open apart from the listed counts.
 
 **Exact for every number of turns in a slab.** If the measured component
 fits between parallel planes at most $2\sqrt3$ apart, the minimum over
