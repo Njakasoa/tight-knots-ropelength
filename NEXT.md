@@ -15,9 +15,11 @@ Useful next questions, not conclusions of the present results:
    minimizing partitions. The [interior convergence theorem](proofs/NONUNIFORM_BLOCKS.md)
    identifies their bulk profile, and the [equal-count theorem](proofs/NONUNIFORM_EQUAL_COUNT.md)
    determines the sharp first correction after deletions.
-3. Extend continuous reach certificates to the full variable-pitch search
-   path. Its three archived endpoints now have explicit thick rounded
-   representatives. [Fillet construction and certified lengths](proofs/SMOOTH_ENDPOINTS.md).
+3. Determine the largest common radius supported by smoothings of the three
+   refinement paths. [The full-trajectory certificate](proofs/SOLVER_TRAJECTORY_TUBES.md)
+   gives reach at least $371/800$ and closed tubes of radius $23/50$. The
+   [endpoint certificate](proofs/SMOOTH_ENDPOINTS.md) gives radius 0.497
+   for the three rounded terminal polygons.
 4. Resolve what changes when strands may migrate between shells or when
    the meridional shape itself is optimized. [Theorem 007](proofs/THEOREM_007.md)
    determines the circular variational problem including angular reversals.

@@ -12,6 +12,16 @@ available with a noncircular cross-section.
 
 ## Supplemental internal reread (30 November 2026)
 
+A further internal review of experiment D inspected the accepted-move hooks
+in the pinned Ridgerunner source, the exact trace reconstruction, the convex
+separation tests, and the tangent-cone and curvature bounds for moving fillets.
+The reviewer independently replayed all three captures and attacked the
+checker with configurations that collide between embedded snapshots. Closed
+tubes of radius $23/50$ remain disjoint throughout the instrumented runs.
+The original September exports and scalar logs provide the historical
+comparison. [Trajectory proof](../proofs/SOLVER_TRAJECTORY.md) ·
+[Moving-tube certificate](../proofs/SOLVER_TRAJECTORY_TUBES.md).
+
 A delegated independent internal reviewer reread the new Theorems 008--011,
 the nonuniform and equal-count schedule proofs, the underfilled-stadium
 recovery proof and their manuscript links. The reread found the stated

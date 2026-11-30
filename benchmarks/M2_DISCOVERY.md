@@ -20,7 +20,10 @@ M2 review; it does not substitute for that review.
 Implementation: src/discovery/grammar.py. The topology proof and independent
 review are proofs/VARIABLE_PITCH_TOPOLOGY.md and its REVIEW. The smooth isotopy
 proof is separate from reach certification. The three final polygons now have separate endpoint topology certificates.
-Ridgerunner's actual trajectory and thickness values remain numerical.
+The original Ridgerunner data preserve endpoint geometry and scalar progress
+logs. A [separate trajectory certificate](../proofs/SOLVER_TRAJECTORY.md)
+covers every accepted motion in three November executions reproducing the
+September observations.
 
 ## Required initial experiments
 

@@ -7,9 +7,10 @@ The full programme is [RESEARCH_MISSION.md](RESEARCH_MISSION.md).
 
 M1 passed the independent [review](benchmarks/M1_REVIEW.md):27 tests, including
 12 independent tests, with actual solver runs and audited proof/certificate paths.
-M2 also passed for the bounded shell-discovery grammar. The expanded suite has
-77 passing tests on Linux, with separate endpoint-isotopy and rounded
-tube-radius certificates for the three free-vertex refinements. See [reviewed results](RESULTS.md).
+M2 also passed for the bounded shell-discovery grammar. Three instrumented
+Ridgerunner runs preserve the full-twist link type throughout 300 accepted
+descent steps each. After rounding each moving polygon, all twelve closed tubes
+of radius $23/50$ remain disjoint throughout each run. [Trajectory proof and replays](proofs/SOLVER_TRAJECTORY.md) · [Uniform radius bound](proofs/SOLVER_TRAJECTORY_TUBES.md) · [Reviewed results](RESULTS.md).
 
 The lab's strongest asymptotic upper bound for full-twist torus links
 uses bundles with stadium-shaped cross-sections. At unit tube radius,

@@ -14,9 +14,9 @@
   ],
   "compiler": "Tectonic 0.17.0+20260731 (Windows x86_64)",
   "returncode": 0,
-  "source_sha256_lf": "bcf56424595ade82127108da148d5bbe7b64269cda7a9e629230e704a537d7f9",
-  "pdf_sha256": "938135a4ef5bdd25e1fabe260da6749de6acba6cc3eb32260ead7a342f808432",
-  "pdf_bytes": 153817,
+  "source_sha256_lf": "bfde54772486375c2ebe8bf859aeacfa355eb583b37b1533d4aae216dca19628",
+  "pdf_sha256": "87551ac0d9f261d3eb64f7443441de8e2d16ef12b86e37e7d309f29ebf9d7abb",
+  "pdf_bytes": 155401,
   "pages": 12,
   "page_size_points": [
     612,
@@ -68,31 +68,31 @@
     ],
     [
       144,
+      145,
+      1081,
+      1500
+    ],
+    [
+      144,
       149,
       1081,
       1500
     ],
     [
       144,
-      145,
-      1081,
+      149,
+      1080,
       1500
     ],
     [
       144,
       148,
       1080,
-      1500
+      1499
     ],
     [
       144,
       149,
-      1080,
-      1499
-    ],
-    [
-      145,
-      145,
       1081,
       1499
     ]

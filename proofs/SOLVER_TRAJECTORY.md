@@ -102,6 +102,11 @@ historically logged progress rows. The complete hexadecimal coordinates were
 observed in the instrumented replays. The original archives do not contain
 full internal coordinates at every step.
 
+The [moving-tube certificate](SOLVER_TRAJECTORY_TUBES.md) rounds the entire
+motion and establishes a common closed tube radius of $23/50$ for all twelve
+filaments. It uses direction and separation inequalities beyond the ones
+needed to prove polygonal embeddedness.
+
 From the repository root, the following command rechecks the first seed.
 Replace `seed1729` by `seed2718` or `seed3141` to replay either other seed.
 

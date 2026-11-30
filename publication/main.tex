@@ -425,6 +425,24 @@ $T(12,12)$ up to a common mirror; the fillet is an explicit positive-radius
 isotopy and does not certify the numerical optimization path or a global
 optimum. \href{https://github.com/Njakasoa/tight-knots-ropelength/blob/master/proofs/SMOOTH_ENDPOINTS.md}{Rounded endpoint proof and certificate}.
 
+A separate instrumented Ridgerunner audit checks each accepted-state
+transition of the three endpoint descents by linear interpolation between
+successive polygonal vertex states. It comprises $3\times300$ descents,
+$3\times602$ recorded frames and $1803$ certified transitions; a second wave
+repeats the binary coordinates. The directly comparable outputs are $900$
+scalar observations and three terminal VECT exports, which agree with the
+September history. The new-state topology is certified by the trajectory
+proof, up to the same mirror convention. The path remains piecewise linear,
+and the radius $497/1000$ is asserted only for the explicit rounded endpoint
+representatives above.
+
+An independent uniform-tube audit uses fillets of radius $1/2$ and proves
+reach at least $371/800$ along all three paths. Thus closed ambient tubes of
+radius $23/50<371/800$ are certified throughout, including before autoscale;
+the check covers $163296$ nonlocal edge pairs and $576$ corners per block.
+This trajectory radius is separate from the $497/1000$ endpoint-filleting
+bound. \href{https://github.com/Njakasoa/tight-knots-ropelength/blob/master/proofs/SOLVER_TRAJECTORY_TUBES.md}{Uniform trajectory-tube proof and certificate}.
+
 \paragraph{Changing the section of a whole bundle.}
 In a meridional plane take parallel curves at distances $0\le y\le a_s$
 from a vertical segment of half-length $h=0.3$, with $a_s=0.849$. Each

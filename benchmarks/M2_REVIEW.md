@@ -197,3 +197,13 @@ Thus the stored initial and final polygons have type T(12,12), up to a common
 mirror. This is an endpoint topology certificate through an alternative path;
 it does not certify the actual ridgerunner history, polygon-to-smooth
 ropelength conversion, optimality or contact criticality.
+
+## November trajectory review
+
+Three new instrumented runs record the initial scaling and both sides of all
+900 accepted descents. Independent inspection and replay covered the solver's
+control flow, the captured phases and the integer separation proof. The
+verification establishes full-twist topology under linear interpolation of
+the recorded movements. A second batch of executions reproduced all three
+binary traces. The September files agree on all 900 observable rows and the
+three terminal polygons. [Proof and archived traces](../proofs/SOLVER_TRAJECTORY.md).

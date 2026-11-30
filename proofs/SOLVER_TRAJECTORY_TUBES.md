@@ -144,3 +144,19 @@ The uniform reach bound excludes that chord. All sufficiently small fixed
 smoothing scales therefore give a continuous family of spatially smooth
 links supporting the same closed tube radius. The explicit numerical
 certificate concerns the circular fillets.
+
+## Bending energy of the explicit filaments
+
+Let $s>0$ be the physical length of one solver unit and $A>0$ the filament's
+bending stiffness. The rounded configuration then supports closed tubes of
+physical radius $23s/50$. A turn of angle $\alpha_i$ contributes an arc of
+length $s\alpha_i/2$ and curvature $2/s$. Straight segments have zero curvature
+and the tangents agree at each join. Summing over all twelve filaments gives,
+at every time,
+$$
+ E_{\rm bend}=\frac A2\int\kappa^2\,d\ell
+ =\frac As\sum_{i=1}^{576}\alpha_i
+ <\frac{1152A}{s}\arccos(99/100).
+$$
+This is the bending energy of the specified motion. A physical equilibrium
+model would also need its loads, contact laws and boundary conditions.

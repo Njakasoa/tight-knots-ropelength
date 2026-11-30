@@ -192,6 +192,21 @@ isotopy proof is distinct from its numerical thickness objectives. Three
 multistart final polygons also have dedicated exact-input topology certificates:
 rigorous analytic sampling bounds followed by explicit alternative PL isotopies
 cover all165024 nonadjacent edge pairs and576 corners per configuration.
+
+Three fresh Ridgerunner captures certify the optimization paths under linear
+interpolation of each accepted vertex move. Each seed contributes 602 states,
+including the initial rescaling and both sides of every accepted descent.
+All 1,803 transitions preserve the initial full-twist link type. The 900
+progression rows and all three terminal coordinate files match the September
+archives. The binary intermediate coordinates come from the new instrumented
+runs. [Trajectory proof and captures](proofs/SOLVER_TRAJECTORY.md).
+
+Rounding each polygon along these paths with tangent circular arcs of radius
+$1/2$ gives a continuous deformation through $C^{1,1}$ links of reach at least
+$371/800$. The twelve closed tubes of radius $23/50$ therefore stay embedded
+and mutually disjoint throughout every replay, including the initial rescaling.
+[Uniform tube certificate](proofs/SOLVER_TRAJECTORY_TUBES.md).
+
 Rounding the three certified endpoints by tangent circular arcs gives
 $C^{1,1}$ representatives with tube radius at least 0.497. Their respective
 ropelength upper bounds are 706.901, 720.297 and 751.255. For each endpoint

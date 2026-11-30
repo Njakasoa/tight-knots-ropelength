@@ -91,3 +91,14 @@ publication reproduction bundle. Effective delegated settings remain those
 recorded at agentcreation; root exactmodel is not independentlyasserted here.
 No additional user-owned tasks, external contacts, payments or paid compute were
 used. Portable publication compilation is a separate local build task.
+
+## Instrumented refinement and tube review, 30 November 2026
+
+The capture worker traced accepted motions in the pinned Ridgerunner source.
+A separate geometry worker implemented the dyadic separation and moving-fillet
+checks. The adversarial reviewer (GPT-6.2 Astra, low reasoning) inspected the
+solver branches, tested the integer bounds and replayed the three archived
+paths. Other workers checked the mission records and rebuilt the paper. Workers
+for which the runtime inherited the parent settings are recorded by role here.
+[Build and repeated execution](scripts/software/TRAJECTORY_REPLAY.md) ·
+[Proof, bounds and scope](proofs/SOLVER_TRAJECTORY_TUBES.md).

@@ -22,6 +22,7 @@ later claims retain their narrower construction and hypothesis boundaries.
 | The sharp first correction over all ordered staggered block partitions is \(\mathcal C_*\), with the equal-count rescaling and the stated endpoint behavior | [All-partition proof](../proofs/NONUNIFORM_BLOCKS.md) and [equal-count proof](../proofs/NONUNIFORM_EQUAL_COUNT.md) |
 | The interval correction certificate encloses \(\mathcal C_*\) in (0.31537, 0.31698), and the (T=12) partition winner is certified | [Arb certificate](../results/nonuniform_009.json), [checker](../experiments/certify_nonuniform_correction.py) |
 | The three archived variable-pitch endpoints admit explicit (C^{1,1}) fillet representatives with radius at least (497/1000) | [Rounded endpoint proof](../proofs/SMOOTH_ENDPOINTS.md), [certificate](../results/smooth_endpoints.json), and [checker](../experiments/certify_smooth_endpoints.py) |
+| Each of three 300-step refinements admits twelve disjoint closed tubes of radius $23/50$ along the entire rounded motion | [Proof of the $371/800$ reach bound](../proofs/SOLVER_TRAJECTORY_TUBES.md), [binary trajectories and logs](../results/ridgerunner_trajectories), and [checker](../experiments/certify_trajectory_tubes.py) |
 | The two fixed uniform schedules have a fully explicit equal-count comparison for every (M\ge10^{40}) | [Effective proof](../proofs/EFFECTIVE_EQUAL_COUNT.md) and [rational checker](../experiments/certify_equal_count_threshold.py) |
 | Arbitrary unit-reach embeddings satisfy the sharp asymptotic multiplicity constant and the corresponding unrestricted (T(pQ,Q)) liminf | [Unrestricted multiplicity proof](../proofs/THEOREM_010.md) and [rational threshold checker](../experiments/certify_multiplicity.py) |
 | The total unrestricted (T(pQ,Q)) liminf has a strict gap above the individual-component constant, with no finite threshold claimed | [Circle-rigidity and angle-volume proof](../proofs/THEOREM_011.md) and [rigidity details](../proofs/MULTIPLICITY_RIGIDITY.md) |
@@ -43,17 +44,25 @@ original seven stages, then the nonuniform correction and finite-partition
 certificate, the effective equal-count ledger, the explicit two-pass bridge
 check, the unrestricted multiplicity thresholds, the underfilled stadium
 recovery, the collective strict-gap arithmetic, and the rounded-endpoint checker. The latter receives an output path
-inside the fresh replay directory, so it never overwrites the archived
-certificate. Each run writes fresh command logs and a source-hash manifest.
+inside the fresh replay directory, preserving the archived certificate.
+Each new run records its UTC start, Git commit and dirty flag when available,
+Python and machine details, elapsed time and code returned by each command.
+The manifest identifies the checked inputs through the pinned-input file,
+hashes the replay sources before the commands start, and hashes the logs and
+generated artifacts in the replay directory as raw bytes. The full-mode
+boundary and block-search outputs are written into that directory as well.
 Supply `--output-dir` to choose a new directory.
 
-The fresh Windows replay actually run for this source revision used
+The Windows replay for the [preceding manuscript revision](https://github.com/Njakasoa/tight-knots-ropelength/commit/88e96921e20eaacbf6aa3aa21f31ad2aecfcef09) used
 `.venv/Scripts/python.exe` and passed all fourteen default stages (return code
 zero for each), including the rational Theorem 010 thresholds and the
 underfilled stadium witness. Its replay directory was temporary and is not represented as
 a delivery artifact. Full mode also calls the entire repository suite,
-block-boundary integration, the finite block search and three endpoint
-isotopy replays. Its historical native controls use separately installed
+block-boundary integration, the finite block search, the three endpoint
+isotopy replays, and independent checks of the polygonal paths and moving
+closed tubes for all three captured refinements. The tube radius $23/50$
+applies from the initial, unscaled state to the terminal export.
+[Proof and certificate](../claims/CLAIM-0012.md). The historical native controls use separately installed
 plCurve and Ridgerunner checkouts. [September full run](../results/publication_reproduction_20260912T231317912269Z/reproduction.json) · [Typeset artifact and inspection](BUILD_STATUS.md).
 
 ## Bibliographic and geometric scope
