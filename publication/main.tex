@@ -1,33 +1,34 @@
 \documentclass[11pt]{article}
 \usepackage[margin=1in]{geometry}
 \usepackage{amsmath,amssymb,amsthm,graphicx,booktabs,hyperref}
+\hypersetup{hidelinks}
 \newtheorem{theorem}{Theorem}
 \newtheorem{lemma}[theorem]{Lemma}
 \newtheorem{proposition}[theorem]{Proposition}
 \newcommand{\Rop}{\operatorname{Rop}}
 \newcommand{\Thi}{\operatorname{Thi}}
-\title{Staggered toroidal shell blocks:\\a constructive ropelength bound and its first block correction}
+\title{Ropelength of full-twist links with circular and stadium-shaped bundles}
 \author{Tight Knots Lab --- research draft}
-\date{13 September 2026; literature cutoff 12 September 2026}
+\date{30 November 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
 We give explicit unit-thickness representatives of the full-twist links
-$T(M,M)$ with
+$T(M,M)$ at all integer component counts with
 \[
-\limsup_{M\to\infty}\Rop(T(M,M))/[M(M-1)]^{3/4}<10.614.
+\limsup_{M\to\infty}\Rop(T(M,M))/[M(M-1)]^{3/4}<10.26817.
 \]
-The construction combines shell-specific conservative capacities with blocks
-of equally populated toroidal helices. Alternating half-step phases allow
-radial spacing $\sqrt3$ within blocks; block boundaries retain spacing two.
-An exact separation estimate and a full-twist cabling argument certify the
-geometry and topology. For a block size $b$ among $T$ shells, the normalized
-constructed length has an expansion
-$\alpha[1+a/b+d b/T+O(b^{-2}+(b/T)^2+T^{-1})]$.
-In the regime $b\to\infty$, $b/T\to0$, its first correction among $b=\lfloor c\sqrt T\rfloor$ is uniquely minimized
-at an explicitly defined integral constant $c_*\approx0.422785$.
-The results concern upper constructions and a specified block grammar;
-neither global ropelength optimality nor publication priority is asserted.
+The bound uses two Hopf-linked bundles with noncircular meridians.
+A fixed smooth approximation to a stadium already gives a coefficient below
+$10.26820$. For comparison, we characterize the best limiting coefficient
+on circular shells with normalized major radius two and minor radii at
+most one by a variational formula. It lies between $10.346$ and $10.411$,
+even allowing arbitrary embedded $(1,1)$ strands and reversals of winding
+direction. For every $M\ge2\cdot10^{18}$ the stadium construction gives
+a normalized length below $10.30$.
+For staggered circular shells at constant pitch we also derive the first
+block correction, characterize its optimal prefactor and show strict
+improvement at equal component count. The unrestricted optimum remains open.
 \end{abstract}
 
 \section{Conventions, context and scope}
@@ -50,10 +51,13 @@ The possible distinction is the geometry-specific expansion proved below.
 The bounded prior-art audit accompanying this draft labels publication
 novelty \emph{possibly novel}, not established priority.
 
-Klotz's common-hole optimized coefficient near $11.68$ is conditional on its
-no-overlap approximation \cite{klotz26}. Our comparison preserves that
-qualification. No universal lower-bound improvement, matching asymptotic
-lower bound, or best-known record across other torus families is claimed.
+Klotz's common-hole construction reports a coefficient near $11.68$
+\cite{klotz26}. The November update proves the cylindrical occupancy
+estimate and identifies a remaining clearance assumption after bending.
+It also strengthens the finite lower bound while preserving the unrestricted
+leading lower coefficient $\sqrt{8\pi\sqrt3}\approx6.598$
+\cite[\S\S5.2.3, 5.4]{klotznov}. The obstruction below concerns a
+specified class of circular embeddings.
 
 \section{Finite construction and clearance}
 For $R>r>0$ and a phase $\phi$ put
@@ -295,10 +299,9 @@ thickness cannot decrease and length cannot increase. This proves the
 all-integer limsup. The strict decimal bound is certified below.
 \end{proof}
 
-The correction theorem compares constructed sequences whose component count
-changes with $T,b$. It does not compare equal-$M$ configurations, establish
-the exact finite integer minimizer, optimize arbitrary block schedules, or
-retain a subleading coefficient after the deletion argument.
+The correction theorem above follows the natural count of each complete
+block construction. The equal-count extension below quantifies the cost of
+deletion. Optimizing arbitrary block schedules remains open.
 
 \section{Certificates and computational discovery}
 For $f(x,t)=n(x)\sqrt{(4+2x\cos t)^2+4x^2}$ on
@@ -349,12 +352,136 @@ numerical. This is an optimization inside a stated construction grammar,
 not a graph of optimal ropelength.}
 \end{figure}
 
+\section{Equal counts, variable pitch and noncircular sections}
+Write $D(M)=[M(M-1)]^{3/4}$. We give the statements and proof outlines of
+the extensions from equal counts through the optimal coefficient on circular
+shells. The linked companion proofs supply the finite estimates
+and the derivations used by the numerical verifiers.
+
+\paragraph{An equal-count comparison.}
+For $b=\lfloor c\sqrt T\rfloor$, clipped to $[1,T]$, the count in
+\eqref{grammar} has the expansion $M_T=A T^2+B_cT^{3/2}+O_c(T)$ with
+$A=\delta q_0$. Choose the first $T$ with $M_T\ge M$, then delete $M_T-M$
+components while retaining a core and its touching strand. Consecutive
+counts differ by $O_c(T)$, even if the sequence has occasional drops.
+Each deleted component costs $O(T)$ in length. The normalized effect
+of deletion is therefore $O_c(T^{-1})$, giving the surviving length
+\[
+ L_{M,c}/D(M)=\alpha+K(c)M^{-1/4}+O_c(M^{-1/2}),\qquad
+ K(c)=A^{1/4}\alpha(a/c+dc).
+\]
+In particular $K(c_*)<5.744<7.947<K(1)$, so the optimized construction
+is shorter for all sufficiently large equal counts, including odd ones.
+\href{https://github.com/Njakasoa/tight-knots-ropelength/blob/13b5a3ac6a655d92bffc39d228dbac273ea207b7/proofs/THEOREM_004.md}{Full equal-count proof (Theorem 004).}
+
+\paragraph{Transverse spacing on circles.}
+Fix normalized major radius two and minor radius $0<x\le1$. With meridional
+parameter $t$, cylindrical radius $\rho=2+x\cos t$ and longitude
+$u=f_x(t)+\phi$, set $q=x/\rho$. Choose $s$ so that
+$\langle\sqrt{s^2-q^2}\rangle=1$, where brackets denote angular mean.
+Then $f'_x=\sqrt{s^2-q^2}$ and $k(x)=x/s$ give the constant norm $1/k$
+of the phase gradient on the shell. This winding law specializes
+Atkinson, Santangelo and Grason's equation (35) \cite{atkinson19}.
+Holding the first-shell profile fixed throughout a block bounds the phase
+change along any short straight chord and gives tube clearance at finite
+scale. The constructive limiting coefficient is
+$\sqrt{2\pi\sqrt3}/(\int_0^1 k\,dx)^{3/2}\in(10.44417,10.44483)$.
+A separate finite construction with $313\,390\,901\,004$ components has
+normalized length below $10.5$.
+\href{https://github.com/Njakasoa/tight-knots-ropelength/blob/13b5a3ac6a655d92bffc39d228dbac273ea207b7/proofs/THEOREM_005.md}{Full variable-pitch proof (Theorem 005).}
+
+\paragraph{Changing the section of a whole bundle.}
+In a meridional plane take parallel curves at distances $0\le y\le a_s$
+from a vertical segment of half-length $h=0.3$, with $a_s=0.849$. Each
+parallel curve consists of two semicircles and two straight segments.
+For the physical construction first replace the segment by a filled
+ellipse of semiaxes $\epsilon,h$. Scale by $S$, place the second bundle
+by the proper Hopf doubling motion, and stagger shells within blocks.
+For arc length $ds$ and cylindrical radius $\rho$, the period condition
+is $\oint\sqrt{k^{-2}-\rho^{-2}}\,ds=2\pi$. This fixes the phase
+spacing $k$ and gives $k\ell=\oint \rho\,ds$ for normalized strand
+length $\ell$. A global interval bound separates the two bundles.
+The block phase-gradient estimate gives within-bundle clearance. Deforming
+the ellipse into its inscribed disk identifies the full-twist link type.
+At fixed $\epsilon$ take $S\to\infty$, then let $\epsilon\downarrow0$.
+The resulting construction coefficient satisfies
+\[
+ C_{\rm st}=\sqrt{\frac{\sqrt3}{2\pi}}\,
+ \frac{2(\pi a_s^2+4ha_s)}
+ {(\int_0^{a_s} k(y)\,dy)^{3/2}}\ \in(10.26485,10.26817).
+\]
+Here $k(y)$ is evaluated on the stadium. A separate perturbation bound at
+$\epsilon=10^{-8}$ gives a fixed smooth construction below $10.26820$.
+Retaining a touching core--strand pair after deletion gives the same
+tube radius for odd and even component counts.
+\href{https://github.com/Njakasoa/tight-knots-ropelength/blob/13b5a3ac6a655d92bffc39d228dbac273ea207b7/proofs/THEOREM_006.md}{Full construction and certificate (Theorem 006).}
+
+\paragraph{Obstruction on regular circular shells.}
+In each of two bundles of major radius $2S$, take shells of any minor
+radii $Sx_j\le S$ and degree-one longitude graphs $u=f_j(t)$. Suppose
+there is a continuous field $p(x,t)$ of angular mean one per bundle to
+which $f'_j(t)$ converges uniformly for $x_j$ in each compact interior
+radial interval. The limiting fields may differ between bundles. At fixed
+$(x,t)$ the local transverse spacing per longitudinal angle is
+$g=x\rho/\sqrt{x^2+\rho^2p^2}$. Disjoint tubes require separated
+slice points in the corresponding projected metric. Planar disk packing
+\cite{thue} therefore bounds the normalized radial count density by
+$(\pi/\sqrt3)g$ almost everywhere. Integrating the exact strand speed
+then bounds the length for any admissible population. A certified family
+of affine lower bounds on the length integrand yields
+$\liminf L/D(M)>10.31$. In this fixed radial geometry, redistributing
+strands or changing either limiting pitch field cannot match the stadium
+bound. The conclusion does not extend by this argument to unrestricted
+embeddings.
+\href{https://github.com/Njakasoa/tight-knots-ropelength/blob/13b5a3ac6a655d92bffc39d228dbac273ea207b7/proofs/CIRCULAR_SHELL_OBSTRUCTION.md}{Full obstruction and certificate.}
+
+\paragraph{The best coefficient on circular shells.}
+Keep the two circular core tori in their Hopf placement. At unit reach,
+allow every strand to be an embedded curve of homology $(1,1)$ on a
+shell with fixed minor radius $Sx$, $0<x\le1$. It can reverse direction
+in either angle. Counting signed crossings of oblique slices gives
+limiting meridional count density $k(x)\ge0$ and longitudinal flux
+$j(x,t)$ in the normalization
+\[
+ \langle j\rangle=k,\qquad (k/\rho)^2+(j/x)^2\le1,\qquad \rho=2+x\cos t .
+\]
+Each lifted strand separates its meridional-longitudinal plane, so its
+signed crossings of a slice segment sum to zero or to a single sign.
+Choose one crossing from each lift with nonzero sum. Two selected
+crossings at distance less than two in the slice comparison metric would
+be joined by nearest-point projection of their short physical chord.
+Lifting this path in the local angle chart contradicts their distinct
+lifts. Planar disk packing now bounds the selected count. The resulting
+linear support bounds imply the displayed ellipse constraint.
+The length lower bound follows from convexity. Conversely one may smooth
+a feasible field with slack and realize it with positive winding profiles
+on staggered blocks, with a vanishing relative loss of mass and length.
+Writing $K=\int_0^1 k\,dx$ and
+$E=\int_0^1\langle \sqrt{x^2 k^2+\rho^2j^2}\rangle\,dx$ gives
+\[
+ C_{\rm circ}=\sqrt{2\pi\sqrt3}\min_{K>0}\frac{E}{K^{3/2}},
+ \qquad 10.346<C_{\rm circ}<10.411 ,
+\]
+where the minimum ranges over the displayed constraints. The infimum for
+the all-count full-twist constructions in this circular class has the
+same value. A finite stadium estimate gives $L/D(M)<10.30$ for every
+$M\ge2\cdot10^{18}$, and $L/D(M)<10.28$ for every $M\ge2\cdot10^{20}$.
+These sufficient thresholds concern the upper construction. A finite
+lower bound of comparable strength for all circular representatives remains
+open. The complete arguments and numerical witnesses accompany
+\href{https://github.com/Njakasoa/tight-knots-ropelength/blob/master/proofs/THEOREM_007.md}{Theorem 007},
+its \href{https://github.com/Njakasoa/tight-knots-ropelength/blob/master/proofs/CIRCULAR_OBLIQUE_SLICES.md}{oblique-slice proof}
+and the \href{https://github.com/Njakasoa/tight-knots-ropelength/blob/master/proofs/STADIUM_FINITE.md}{finite stadium bound}.
+
 \section{Reproducibility, interpretation and unresolved questions}
 The repository records generator formulas, geometry and topology proofs,
 independent adversarial reviews, exact endpoint data, immutable result
 manifests, software versions and unsuccessful controls. The local
 \texttt{publication/reproduce.py} checks bundled rational inequalities,
-reproduces the main integral certificate and creates the figure. Tests, boundary certification and finite block search are explicit additional
+replays the certificates for the circular and stadium constructions,
+the two circular bounds, and the equal-count and finite stadium checks,
+and creates the figure.
+The full test suite, boundary certification and finite block search are additional
 modes. No external service is needed
 for the certificate once the pinned Python dependencies are installed.
 
@@ -365,9 +492,9 @@ lower theorem gives a necessary length. This does not describe the free-energy
 minimum of one DNA molecule or a semiflexible polymer. Bending energy, tension,
 thermal and hydrodynamic effects are additional models.
 
-The outstanding research questions include a finite-$M$ comparison of
-optimized blocks, variable block schedules, shell-dependent periodic pitch,
-closure deformations, matching lower bounds and certified criticality.
+Outstanding questions include the first component count where optimized
+constant-pitch blocks win, optimal nonuniform schedules at finite scale,
+matching unrestricted lower bounds and certified criticality.
 The discovery engine currently exposes a narrower certified shell grammar;
 its broader numerical extensions must not inherit the present reach theorem
 without new proofs. The draft is a local publication candidate. Its original
@@ -402,5 +529,10 @@ J. Phys.: Condens. Matter 18 (2006), S187--S204.
 \emph{Constant spacing in filament bundles}, New J. Phys. 21 (2019), 062001.
 \href{https://doi.org/10.1088/1367-2630/ab1c2d}{doi:10.1088/1367-2630/ab1c2d}.
 \href{https://arxiv.org/abs/1902.06325}{arXiv:1902.06325}.
+\bibitem{klotznov} A. R. Klotz, \emph{LLM-Assisted Advances in the
+Ropelength Problem} (2026), \href{https://arxiv.org/abs/2611.14234}{arXiv:2611.14234}.
+\bibitem{thue} H.-C. Chang and L.-C. Wang, \emph{A Simple Proof of
+Thue's Theorem on Circle Packing} (2010),
+\href{https://arxiv.org/abs/1009.4322}{arXiv:1009.4322}.
 \end{thebibliography}
 \end{document}

@@ -2,5 +2,8 @@
   "results/certificate_shell_N512M1024_noguard/certificate.json": "513f888d7ee019578cd03a68d0910c682449d62082fac992b4a6b9ee75f3095e",
   "results/boundary_certificate_20260912T222341Z/certificate.json": "2fa8be46f190227e70d50cdf7dae07f210c1d3c47107d1ff0535794010b84a0e",
   "results/discovery_blocks_20260912T221841Z/discovery.json": "660afe43a918d481cb2c4562a9da19fbeb9773cbf8d9eb47eb1783b7e1090d26",
-  "results/reviewer003_independent.json": "443f00aaaf24630812d093417e52b91181708db1408d279b91de6d1fa0abda2f"
+  "results/reviewer003_independent.json": "443f00aaaf24630812d093417e52b91181708db1408d279b91de6d1fa0abda2f",
+  "results/equal_pitch_005.json": "68f71f3ea86e2bd4c61ba0d4f4cbcfce08a7ff4b5ef32f2069dd543a87990846",
+  "results/stadium_006.json": "515c0c4a5bb1436381639785043cec8c7c480c23711ccc61847711b237a32eda",
+  "results/circular_007.json": "8eaf1483473f0286ad7d63f835963f20e53b062e9b7d5defb4868ab044ffb258"
 }

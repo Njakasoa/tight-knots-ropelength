@@ -1,5 +1,14 @@
 # Independent contribution and manuscript review
 
+The review below applies to the September manuscript on Theorems 001–003.
+The November draft includes Theorems 004–007. Its companion proofs,
+numerical checks, historical source attribution and open priority questions
+are listed in [the current validation record](VALIDATION.md). In particular
+the circular-shell winding field has an explicit antecedent in Atkinson,
+Santangelo and Grason. The later claims concern disjoint smooth tubes,
+the asymptotic cost for the specified shell class and the improvement
+available with a noncircular cross-section.
+
 Date: 13 September 2026. Reviewer: delegated Astra adversarial reviewer.
 Scope: `publication/main.tex`, compared with Theorems 001–003, their passed
 adversarial reviews, the main certificate implementation review, and both

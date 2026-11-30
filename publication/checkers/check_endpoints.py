@@ -1,27 +1,65 @@
-"""Dependency-free rational verification of the bundled certificate thresholds.
+"""Check pinned certificate endpoints with standard-library rational arithmetic."""
 
-This checks exact stored enclosures and their integrity, not the analytic proof
-or the correctness of Arb. Reproduction and independent reviews address those.
-"""
-if not __debug__:
-    raise RuntimeError('proof checker requires assertions; optimized Python is unsupported')
-
+import hashlib
+import json
 from fractions import Fraction
 from pathlib import Path
-import hashlib,json
-ROOT=Path(__file__).resolve().parents[2]
-def frac(point):return Fraction(int(point['numerator']),int(point['denominator']))
+
+
+ROOT = Path(__file__).resolve().parents[2]
+
+
+def frac(point):
+    return Fraction(int(point["numerator"]), int(point["denominator"]))
+
+
 def check():
- pins=json.loads((ROOT/'publication/PINNED_INPUTS.json').read_text())
- for name,digest in pins.items():
-  if hashlib.sha256((ROOT/name).read_bytes()).hexdigest()!=digest:raise AssertionError(f'input hash mismatch: {name}')
- base=json.loads((ROOT/'results/certificate_shell_N512M1024_noguard/certificate.json').read_text())
- alpha=base['optional_staggered_rescaling']['alpha2']
- assert 0<frac(alpha['lower'])<=frac(alpha['upper'])<Fraction('10.614')
- boundary=json.loads((ROOT/'results/boundary_certificate_20260912T222341Z/certificate.json').read_text())
- c=boundary['optimal_c'];beta=boundary['optimal_beta'];baseline=boundary['baseline_c1_beta']
- assert Fraction('.4205')<frac(c['lower'])<=frac(c['upper'])<Fraction('.4252')
- assert 0<frac(boundary['d']['lower'])
- assert frac(beta['upper'])<frac(baseline['lower'])
- return {'pinned_inputs':len(pins),'alpha_below_10_614':True,'c_between_0_4205_and_0_4252':True,'strict_correction_improvement':True}
-if __name__=='__main__':print(json.dumps(check(),indent=2))
+    if not __debug__:
+        raise RuntimeError("Run this checker with assertions enabled.")
+    pins = json.loads((ROOT / "publication/PINNED_INPUTS.json").read_text())
+    for name, digest in pins.items():
+        # Git checks out LF JSON as CRLF on many Windows installations.
+        archived = (ROOT / name).read_bytes().replace(b"\r\n", b"\n")
+        if hashlib.sha256(archived).hexdigest() != digest:
+            raise AssertionError(f"Input hash mismatch: {name}")
+
+    def archive(name):
+        return json.loads((ROOT / "results" / name).read_text())
+
+    alpha = archive("certificate_shell_N512M1024_noguard/certificate.json")["optional_staggered_rescaling"]["alpha2"]
+    assert 0 < frac(alpha["lower"]) <= frac(alpha["upper"]) < Fraction("10.614")
+    boundary = archive("boundary_certificate_20260912T222341Z/certificate.json")
+    c = boundary["optimal_c"]
+    assert Fraction(".4205") < frac(c["lower"]) <= frac(c["upper"]) < Fraction(".4252")
+    assert frac(boundary["d"]["lower"]) > 0
+    assert frac(boundary["optimal_beta"]["upper"]) < frac(boundary["baseline_c1_beta"]["lower"])
+
+    variable = archive("equal_pitch_005.json")["C"]
+    assert Fraction("10.44417") < frac(variable["lower"]) <= frac(variable["upper"]) < Fraction("10.44483")
+    stadium = archive("stadium_006.json")
+    coefficient = stadium["coefficient"]
+    assert Fraction("10.26485") < frac(coefficient["lower"]) <= frac(coefficient["upper"]) < Fraction("10.26817")
+    epsilon = Fraction(1, 10**8)
+    assert frac(stadium["sheet_distance_squared_lower_bound"]["lower"]) > (2 * Fraction(849, 1000) + 2 * epsilon)**2
+    assert frac(stadium["integral"]["lower"]) > Fraction(".48")
+    assert (frac(coefficient["upper"]) * (1 + 3 * epsilon))**2 < Fraction("10.26820")**2 * (1 - 128 * epsilon)**3
+    circular = stadium["circular_obstruction"]["lower_bound_on_circular_coefficient"]
+    assert frac(circular["lower"]) > Fraction("10.31")
+    optimum = archive("circular_007.json")
+    lower = frac(optimum["circular_lower"]["coefficient_lower"]["lower"])
+    upper = frac(optimum["circular_upper"]["coefficient_upper"]["upper"])
+    assert Fraction("10.346") < lower < upper < Fraction("10.411")
+    return {
+        "pinned_inputs": len(pins),
+        "alpha_below_10_614": True,
+        "c_between_0_4205_and_0_4252": True,
+        "strict_correction_improvement": True,
+        "variable_pitch_endpoints": True,
+        "stadium_and_fixed_ellipse_endpoints": True,
+        "regular_circular_obstruction_above_10_31": True,
+        "optimal_circular_coefficient_enclosed": True,
+    }
+
+
+if __name__ == "__main__":
+    print(json.dumps(check(), indent=2))
