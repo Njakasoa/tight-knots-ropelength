@@ -31,16 +31,14 @@ by at least 0.00331893. Replacing the midpoint of a boundary row of the
 74.542. A separate packing of 140 rational points clears the same budget
 by at least 0.05885787. [Boundary insertion](proofs/EDGE_INSERTION_CENTERS.md) · [Rational certificate](proofs/FREE_CENTER_COLLAR_WITNESSES.md).
 
-For every integer $n\ge10^{200}$ the unrestricted minimum is exactly
-$I_n=2\pi+P_n$. A sufficiently long competitor below the planar value
-has a uniformly bounded tangent error integral relative to one circle.
-Replacing the arcs where this error is large saves a fixed length if
-the original azimuth fails to increase. The replacement loses only a
-bounded number of separated passages. The cost of adding each missing
-unit disk to a planar packing is at most $9j^{-1/4}$ when it already
-contains $j$ disks. At the stated threshold that cost fits inside the
-length saving. Combined with the collar result, this leaves finitely many
-unresolved counts, starting at 142. [Theorem 020](proofs/THEOREM_020.md) · [Arithmetic replay](experiments/certify_eventual_packing.py).
+For every integer $n\ge10^{25}$ the unrestricted minimum is exactly
+$I_n=2\pi+P_n$. Theorem 020 established this from $10^{200}$ onward.
+Theorem 022 repairs arcs at different length scales, with the area of
+each repair bounded by a constant times its length saving. Selecting
+crossings on the original graph preserves the full two-unit distance
+to its boundary. Adding the missing centers in rows costs less than the
+length saved. The remaining unrestricted counts lie in $[142,10^{25})$.
+[Theorem 022](proofs/THEOREM_022.md) · [Row insertion](proofs/PACKING_ROW_INSERTION.md) · [Arithmetic replay](experiments/certify_dyadic_packing.py).
 
 At 92 turns the least **center-hull** perimeter of 92 sites on one
 triangular lattice of spacing two is $32+16\sqrt3$. Enumeration reduces

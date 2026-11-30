@@ -16,7 +16,7 @@ Consider a component linked a total of $n$ times with the rest of a link
 of unit tube radius. Several turns may come from one filament. We give
 a finite criterion under which its shortest length equals the planar
 packing value $2\pi+P_n$. We prove equality for every $1\le n\le141$
-and every $n\ge10^{200}$.
+and every $n\ge10^{25}$.
 If the measured component lies in a slab
 or a spherical shell of thickness $2\sqrt3$, equality holds for every $n$, even with crossings
 in the projection. For all $n$, the difference between the unrestricted minimum
@@ -435,35 +435,33 @@ Inversion gives a logarithmic additive lower error. The
 \lab{proofs/THEOREM_013.md}{full proof and rational thresholds} give
 $L>6.5974\sqrt n$ for every $n\ge10^{20}$.
 
-\section{Exactness at every sufficiently large count (Theorem 020)}
-Let $n\ge10^{200}$. If a link has $L<T_n$, analytic approximation
-preserves the strict inequality. The upper bound $T_n\le\kappa\sqrt n+4\pi$
-and the Fourier estimate of Theorem 017 give
-$\int_0^L|T-\tau|^2\,ds<10^{11}$, where $\tau$ is the unit tangent of
-one reference circle at physical arclength $s$. Unit reach bounds the
-rate of change of $T$. Only a bounded number of disjoint fixed-length
-blocks can contain a tangent departing from $\tau$ by a fixed tolerance.
-Replace those arcs by chords. The replacement has strictly increasing
-azimuth and spans an embedded radial graph of slope at most $1/2$.
-If the original azimuth was already strictly increasing, its simple
-shadow gives $L\ge T_n$. Otherwise the $M$ chords save at least
-$1/100+10^{-6}M$ of length. \lab{proofs/STRAIGHTENING_NEAR_CIRCLES.md}{Straightening lemma}.
+\section{Exactness at every sufficiently large count (Theorems 020 and 022)}
+The first eventual equality proof used $n\ge10^{200}$.
+\lab{proofs/THEOREM_020.md}{Theorem 020}.
+Theorem 022 gives equality from $10^{25}$ onward. A strict analytic
+competitor $L<T_n$ then has $\int |T-\tau|^2\,ds<2.5\cdot10^8$ relative
+to one comparison circle. A strictly increasing azimuth gives the result
+by the simple-projection criterion. Otherwise, bisect arclength intervals
+and compare the mean tangents of the two halves. Replace an interval
+by its chord when a half fails its direction tolerance. The jump between
+the means controls the length $S_i$ saved. On a repaired arc of length
+$\ell_i$ the fan to the original arc has area at most
+$\ell_i^{3/2}\sqrt{S_i/2}$. Varying the tolerances with the scale
+bounds the sum of these areas by a constant times $S=\sum_i S_i$.
+\lab{proofs/DYADIC_CIRCLE_REPAIR.md}{Dyadic repair}.
 
-Add fans across the removed arcs to recover a spanning chain for the
-original component. In a vertical prism about the graph, signed
-crossings select arcs between opposite caps. Averaging small common
-translations bounds intersections with the fans, walls over chords and
-parts of the graph near those chords by $2\cdot10^{42}M$ in total.
-The remaining $m\ge n-2\cdot10^{42}M$ passages are two-separated on the
-intrinsic cone. Majorization gives $L'\ge P_m+2\pi-2\pi\,10^{-3}$
-for the replacement length $L'$.
-\lab{proofs/LOCALIZED_PASSAGE_COUNT.md}{Passage count}.
-In a planar packing, inserting one center over a boundary arc of small
-total turning gives $P_{j+1}-P_j\le9j^{-1/4}$.
-The cost of the missing centers is therefore at most
-$36\cdot 10^{-8}M$. Together with the boundary error it is less
-than the saved length, contradicting $L<T_n$.
-\lab{proofs/THEOREM_020.md}{Full proof and constants}.
+The repaired curve bounds an embedded radial graph of slope at most
+$1/2$. Translate a prism around it by less than $1/3$ and count
+filament arcs between opposite caps. Each retained arc crosses the
+\emph{original} graph, with separation and boundary clearance at least
+two. Majorization gives $L-S\ge2\pi+P_m$ for $m$ retained centers.
+The lost number obeys $k=n-m<6.2\cdot10^{11}S$.
+\lab{proofs/ORIGINAL_GRAPH_PASSAGES.md}{Passage selection}.
+For an optimal planar center hull of perimeter $p=P_m-2\pi$ the cost of
+adding $k$ centers in rows is at most $26k/p+34/\sqrt p$ when
+$p\ge10^{10}$. Here $p>6\sqrt n$ and $S\ge10^{-3}$, so that cost
+is less than $0.87S$. This contradicts $L<T_n$.
+\lab{proofs/THEOREM_022.md}{Proof and constants}.
 
 \section{An intrinsic collar at a boundary point (Theorem 021)}
 If some $q\in K$ sees angular variation $V\ge3\pi$, develop its cone
@@ -513,8 +511,9 @@ python experiments/certify_eventual_packing.py
 python experiments/certify_lattice_92.py
 python experiments/certify_collar_counts.py
 python experiments/certify_collar_off_lattice.py
+python experiments/certify_dyadic_packing.py
 \end{verbatim}
-The remaining unrestricted counts form a finite set in $[142,10^{200})$.
+The remaining unrestricted counts form a finite set in $[142,10^{25})$.
 At 140 a second, rational packing clears the budget by at least
 $0.05885787$; every single triangular lattice misses it by at least
 $0.00331893$. At each $n\ge326$, Oler's inequality excludes all planar

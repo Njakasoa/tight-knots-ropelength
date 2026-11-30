@@ -163,3 +163,12 @@ consecutive sites by two centers. This gives a 140-center perimeter below
 packing for the hull-perimeter objective, passes an exact integer
 verification. Together with the lattice cases these prove the component
 law for all counts through 141. [Local construction](proofs/EDGE_INSERTION_CENTERS.md) · [Rational witness and source data](proofs/FREE_CENTER_COLLAR_WITNESSES.md).
+
+### An effective tail from \(10^{25}\) turns
+
+The first eventual proof gave a sufficient threshold of \(10^{200}\).
+Counting arcs with a translated prism and selecting their crossings on
+the original spanning graph recovers full boundary clearance. A common
+bound per unit of length saved on repairs at every scale, together with
+a perimeter estimate for inserting many disks, gives equality from
+\(10^{25}\) onward. [Theorem 022](proofs/THEOREM_022.md).
