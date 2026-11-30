@@ -14,6 +14,17 @@ asymptotic fraction. Global optimality and publication priority remain open.
 
 ## Component length under repeated linking
 
+The exact unrestricted law holds at every count through **139** and
+also at **141**. At a boundary point with angular variation at least
+$3\pi$, develop its spanning cone and remove the inner collar of width
+one, understood as a limit from below. The linked tubes clear that
+collar. Closing the remaining boundary by a chord gives the alternative
+length bound $4\pi+2\pi\sqrt{n+1}$. At all other boundary points the
+existing visibility argument applies when the variation is below
+$3\pi$ everywhere. Thus any two-separated planar center hull of
+perimeter at most $2\pi\sqrt{n+1}$ certifies exactness.
+[Theorem 021](proofs/THEOREM_021.md) · [Count certificate](experiments/certify_collar_counts.py).
+
 For every integer $n\ge10^{200}$ the unrestricted minimum is exactly
 $I_n=2\pi+P_n$. A sufficiently long competitor below the planar value
 has a uniformly bounded tangent error integral relative to one circle.
@@ -22,16 +33,23 @@ the original azimuth fails to increase. The replacement loses only a
 bounded number of separated passages. The cost of adding each missing
 unit disk to a planar packing is at most $9j^{-1/4}$ when it already
 contains $j$ disks. At the stated threshold that cost fits inside the
-length saving. This leaves finitely many unresolved counts, starting at
-92. [Theorem 020](proofs/THEOREM_020.md) · [Arithmetic replay](experiments/certify_eventual_packing.py).
+length saving. Combined with the collar result, this leaves finitely many
+unresolved counts, starting at 140. [Theorem 020](proofs/THEOREM_020.md) · [Arithmetic replay](experiments/certify_eventual_packing.py).
 
 At 92 turns the least **center-hull** perimeter of 92 sites on one
 triangular lattice of spacing two is $32+16\sqrt3$. Enumeration reduces
 all candidate hulls to 127 containing hexagons and their corner cuts.
 At radius $97/5$ the endpoint-tangent test of Theorem 019 requires a
 center perimeter below $59.65960$. Every such lattice witness misses
-the budget by more than $0.053$. The unrestricted count remains open.
+the older budget by more than $0.053$. The new budget $2\pi\sqrt{93}$
+accepts this same lattice packing and proves the unrestricted equality.
 [Enumeration and cone comparison](proofs/TRIANGULAR_WITNESS_92.md).
+
+At any multiplicity a convex patch of a planar spanning map that carries
+meridional degree $m$ can accommodate $|m|$ disjoint-interior unit disks,
+even when its entire zero fiber is one point. Thus convexity of all
+patches of absolute charge at least two suffices for the component law.
+The bound can be sharp on a round parameter disk. [Degree and convex tube preimages](proofs/CONVEX_TUBE_PATCHES.md).
 
 For every $n\ge1$, the minimum over components in a slab of total width
 at most $2\sqrt3$ equals the planar packing length. The lower bound

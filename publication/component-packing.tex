@@ -16,7 +16,7 @@ Consider a component linked a total of $n$ times with the rest of a link
 of unit tube radius. Several turns may come from one filament. We give
 a finite criterion under which its shortest length equals the planar
 packing value $2\pi+P_n$. We prove equality for every $n\ge10^{200}$,
-every $1\le n\le91$, and $n=94,95,96,102$.
+every $1\le n\le139$, and $n=141$.
 If the measured component lies in a slab
 or a spherical shell of thickness $2\sqrt3$, equality holds for every $n$, even with crossings
 in the projection. For all $n$, the difference between the unrestricted minimum
@@ -465,7 +465,36 @@ $36\cdot 10^{-8}M$. Together with the boundary error it is less
 than the saved length, contradicting $L<T_n$.
 \lab{proofs/THEOREM_020.md}{Full proof and constants}.
 
-\clearpage
+\section{An intrinsic collar at a boundary point (Theorem 021)}
+If some $q\in K$ sees angular variation $V\ge3\pi$, develop its cone
+in a sector with angle coordinate running from $0$ to $V$. The sector
+retains different sheets at angles differing by $2\pi$. The developed
+boundary has speed one and curvature of magnitude at most one away
+from $q$. Its inward normal strip of width $t<1$ and its vertex fan
+of angle $\beta=V-\pi$ form an embedded collar. For example, a meeting
+of two normal fibers puts their physical feet less than two apart.
+Positive reach bounds the shorter intervening arclength by $\ell<\pi$
+\cite{blw}. If the arc avoids $q$, its chord projects on its midpoint
+tangent by at least $2\sin(\ell/2)$, while the two normals together
+can supply at most $2t\sin(\ell/2)$. If the arc passes through $q$,
+the feet differ by more than $2\pi$ in sector angle and the two
+straight segments cannot meet.
+\lab{proofs/THEOREM_021.md}{Full proof, including the vertex fan}.
+
+The linked tubes miss the collar, so its remaining inner disk has
+area at least $\pi n$. The regular boundary turns through $V+\pi$.
+The developed inward offset of that part consequently has length
+$L-t(V+\pi)$. Close it by the chord of the clockwise fan arc.
+The closed curve has signed area at least
+$\pi n+t^2(\beta-\sin\beta)/2$ and gains just
+$2t|\sin(\beta/2)|$ in length. Signed planar isoperimetry, $\beta\ge2\pi$
+and $t\uparrow1$ yield $L\ge4\pi+2\pi\sqrt{n+1}$.
+When all visual angles are below $3\pi$, Theorem 014 gives $L\ge T_n$.
+Thus a two-separated planar center hull of perimeter at most
+$2\pi\sqrt{n+1}$ certifies equality. The lattice certificate establishes
+it for every $1\le n\le139$ and also for $n=141$.
+\lab{proofs/CONE_COLLAR_AREA.md}{Offset and area identities}.
+
 \section{Reproduction and scope}
 From the repository root the following commands replay the finite checks.
 The geometric arguments apply to all links satisfying their hypotheses;
@@ -480,30 +509,25 @@ python experiments/certify_short_crossings.py
 python experiments/certify_sharp_tangent.py
 python experiments/certify_eventual_packing.py
 python experiments/certify_lattice_92.py
+python experiments/certify_collar_counts.py
 \end{verbatim}
-For all $n$ the integral estimate also gives
-$L\ge\min\{T_n,\,2\pi(1+\sqrt n)+4\}$. Conversely, setting
-$R=2\sqrt n$ gives $B_n\le6\pi+2\pi\sqrt n$ for $n\ge4$.
-Since $T_n/\sqrt n\to\kappa>2\pi$, the basic criterion of Theorem 014
-stops certifying exactness for all sufficiently large $n$. Even the
-exact angular minimum with the tangent correction and multiplier $2/R$
-cannot certify any count $n\ge424$ by comparison with a packing hull,
-as shown in \lab{proofs/THEOREM_019.md}{Theorem 019}. Theorem 016
-bounds the possible gain from a nonplanar component uniformly in $n$.
-Theorem 020 reduces the remaining unrestricted counts to a finite set
-in $[92,10^{200})$. Its least member is 92. For 92 sites on one triangular
-lattice of spacing two, the minimum center-hull perimeter is exactly
-$32+16\sqrt3$. An exhaustive enumeration of 127 containing hexagons and
-their admissible corner cuts verifies this value. At $R=97/5$ the
-criterion of Theorem 019 permits less than $59.65960$, so it cannot
-certify 92 using any single-lattice witness.
-\lab{proofs/TRIANGULAR_WITNESS_92.md}{Enumeration and directed comparison}.
-The optimal total length
-when all filaments are minimized is a separate open question.
+The remaining unrestricted counts form a finite set in $[140,10^{200})$.
+At its first member, 140, every triangular-lattice hull misses the collar
+budget by at least $0.00331893$. At 92 the best lattice perimeter
+$32+16\sqrt3$ passes the collar test despite failing the previous test
+at $R=97/5$. At each $n\ge326$, Oler's inequality excludes even
+off-lattice witnesses for the collar test. The total length when all
+filaments are minimized remains open.
+\lab{proofs/TRIANGULAR_WITNESS_92.md}{The 92-site enumeration} and
+\lab{proofs/THEOREM_021.md}{classification for the collar criterion}.
 
 \enlargethispage{2\baselineskip}
 \small
 \begin{thebibliography}{9}\setlength{\itemsep}{1pt}
+\bibitem{blw} J.-D. Boissonnat, A. Lieutier and M. Wintraecken,
+\href{https://doi.org/10.1007/s41468-019-00029-8}{The reach, metric
+distortion, geodesic convexity and the variation of tangent spaces},
+\emph{J. Appl. Comput. Topol.} 3 (2019), 29--58.
 \bibitem{cks} J. Cantarella, R. Kusner and J. M. Sullivan,
 \href{https://arxiv.org/abs/math/0103224}{On the minimum ropelength of
 knots and links}, \emph{Invent. Math.} 150 (2002), 257--286.

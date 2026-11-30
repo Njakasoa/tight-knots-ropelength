@@ -144,3 +144,13 @@ of passages lost when arcs are replaced by chords, and a planar estimate
 for inserting one disk. The finite interval of unresolved counts begins
 at 92. This comparison records progress within the lab. Independent
 expert review and an assessment of priority remain open.
+
+### A visual-cone collar and the first gap at 140
+
+[Theorem 021](proofs/THEOREM_021.md) uses the original curve's unit
+reach to keep an entire intrinsic collar embedded. The signed area of
+the offset after closing its concave corner gives a stronger finite
+criterion than the earlier endpoint estimate at 92. The triangular
+lattice now certifies all integers through 139 and also 141. The
+[convex-patch degree bound](proofs/CONVEX_TUBE_PATCHES.md) counts
+separated disks under a separate geometric hypothesis for every degree.

@@ -1,5 +1,7 @@
 # The optimal triangular-lattice witness at multiplicity 92
 
+[Theorem 021](THEOREM_021.md) subsequently proves the unrestricted equality at 92 using the hull below and a different geometric estimate. The obstruction here concerns the endpoint-tangent criterion of Theorem 019.
+
 Among all configurations of 92 distinct sites in a single triangular lattice of spacing two, the least perimeter of their **center hull** is
 
 $$
