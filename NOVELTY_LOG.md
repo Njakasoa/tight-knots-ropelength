@@ -82,3 +82,20 @@ cover. [Theorem 013](proofs/THEOREM_013.md) separately improves the
 finite error at all multiplicities. These comparisons establish the
 scope relative to the cited sources. External review and priority
 remain open.
+
+### A uniform error at unrestricted multiplicity
+
+[Theorem 015](proofs/THEOREM_015.md) strengthens the boundary-cone
+calculation and certifies additional finite counts.
+[Theorem 016](proofs/THEOREM_016.md) uses a different surface in the
+count: the normal neighborhood of a stable Plateau disk, considered on
+its parameter domain. The tube-flux and intersection ideas have antecedents
+in CKS. Stable-disk curvature estimates, normal coordinates and Oler's
+inequality are classical. The lab uses control of the inverse normal map
+to separate all interior passages and charges a boundary collar to a
+linear error in the count. This yields a bounded additive error in length.
+The result is an improvement over the lab's Theorem 013. The comparison
+establishes no priority claim for the wider literature.
+[CKS](https://arxiv.org/pdf/math/0103224#page=12) ·
+[Stable curvature estimate](https://arxiv.org/abs/0902.3572) ·
+[Folkman–Graham](https://doi.org/10.4153/CMB-1969-096-7).

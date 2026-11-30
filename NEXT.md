@@ -37,14 +37,19 @@ Useful next questions, not conclusions of the present results:
    external publication or contact. Such external action needs user authorization.
 8. Determine whether the exact finite inequality $L\ge2\pi+P_n$ holds
    for the remaining multiplicities of arbitrary components with repeated linking.
-   [Theorem 014](proofs/THEOREM_014.md) proves equality of the unrestricted
-   minimum to the planar value for every count through 75 and also 79 and 85.
-   The first uncovered count is 76. For large counts, the upper estimate
-   on the visual criterion in that proof shows that a different bound is needed.
+   [Theorem 015](proofs/THEOREM_015.md) proves equality of the unrestricted
+   minimum to the planar value for every count through 88 and also 90 and 96.
+   The first uncovered count is 89. For large counts, the upper estimate
+   on the original visual criterion in [Theorem 014](proofs/THEOREM_014.md)
+   identifies a limitation of that estimate.
    The leading coefficient
    is settled by [Theorem 010](proofs/THEOREM_010.md). [Theorem 013](proofs/THEOREM_013.md)
    reduces the additive error to $O(\log(2+n))$ for arbitrary shapes.
-   A uniform constant error would close the remaining order gap. The finite law holds for components of total curvature
+   [Theorem 016](proofs/THEOREM_016.md) now bounds that error by an absolute
+   constant. Its normal-map argument proves the finite law if a spanning
+   CAT(0) disk has all principal curvatures of magnitude at most one.
+   Controlling or eliminating the boundary loss for general components
+   remains open. The finite law also holds for components of total curvature
    at most $4\pi$ and in [one-bridge position](proofs/BRIDGE_MULTIPLICITY.md),
    with a quantitative variant for any component in a thin slab.
    The general flat cone can have nonembedded

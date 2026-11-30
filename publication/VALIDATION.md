@@ -76,26 +76,32 @@ The T(4,4) control is independent of all coefficient proofs. In the publisher's 
 ## Finite component-packing supplement
 
 The [supplementary manuscript](build/component-packing.pdf) adds Theorems
-013 and 014 to the November research draft. Its two checks run from the
+013–016 to the November research draft. Its four checks run from the
 repository root with the existing Python environment (including python-flint).
 
 ~~~sh
 python experiments/certify_whitney_packing.py
 python experiments/certify_visual_packing.py
-python -m pytest -q tests/test_whitney_packing.py tests/test_visual_packing.py
+python experiments/certify_tangent_packing.py
+python experiments/certify_bounded_packing.py
+python -m pytest -q tests/test_whitney_packing.py tests/test_visual_packing.py tests/test_tangent_packing.py tests/test_bounded_packing.py
 tectonic -X compile --only-cached --untrusted --outdir publication/build publication/component-packing.tex
 ~~~
 
 The radius certificate covers every real radius from four to infinity
 at each certified multiplicity. The original 21-stage archive
 documents the earlier main manuscript. [Supplement source](component-packing.tex) ·
-[Machine-readable witnesses](../results/visual_packing_014.json).
+[Initial witnesses](../results/visual_packing_014.json) · [Tangent-clearance witnesses](../results/tangent_packing_015.json).
 
-The final full Linux run passed all 93 tests in 116.70 seconds, with
-one SciPy optimizer warning. Both new checkers also passed on Windows.
+The full Linux suite for the revised supplement passed all **98 tests**
+in 103.74 seconds, with one SciPy optimizer warning. The two new
+checkers also passed on Windows. The 76-site regression compares a
+strict upper bound for the older radius budget against a lower bound
+for the witness perimeter. [Stable-disk arithmetic](../experiments/certify_bounded_packing.py) ·
+[Finite-range regression checks](../tests/test_tangent_packing.py).
 The full Windows run during the Theorem 013 check encountered six
 failures in older tests involving native executables, path or hash
 conventions, and the missing SymPy installation. The Linux replay used
 the lab's plCurve, Ridgerunner and scientific Python dependencies.
-Tectonic compiled the three-page supplement, and all pages were
+Tectonic compiled the revised six-page supplement, and all pages were
 rendered with Poppler and inspected for legibility.

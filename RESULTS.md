@@ -15,15 +15,25 @@ asymptotic fraction. Global optimality and publication priority remain open.
 ## Component length under repeated linking
 
 At unit tube radius the exact minimum for any component shape is
-$2\pi+P_n$ for each $1\le n\le75$ and for $n=79,85$. A bound on the
+$2\pi+P_n$ for each $1\le n\le88$ and for $n=90,96$. A bound on the
 angular length of the component as seen from each boundary point
 excludes interior contact of its Plateau disk with the boundary.
 The branched cover then counts the turns of a single other filament
 separately. This yields $4\pi+4$ for double linking and $4\pi+6$
 for triple linking. The largest covered count has the same sharp
 reduction to a planar packing problem. A lattice witness bounds the
-planar optimum from above during the proof. [Theorem 014](proofs/THEOREM_014.md) ·
-[Verified radii and witnesses](claims/CLAIM-0014.md) · [Supplement](publication/build/component-packing.pdf).
+planar optimum from above during the proof. Using the tangent at the far
+end of each cone segment reduces its area available to other tubes and
+extends the range from Theorem 014. [Theorem 014](proofs/THEOREM_014.md) ·
+[Extended range and certificate](proofs/THEOREM_015.md) · [Supplement](publication/build/component-packing.pdf).
+
+For **every** $n$, the length infimum satisfies
+$\kappa\sqrt n-\kappa^2(912914)/2\le I_n\le\kappa\sqrt n+4\pi$,
+where $\kappa=\sqrt{8\pi\sqrt3}$. The lower proof counts separated passes
+on the interior of a least-area disk. Its uncounted boundary region
+costs at most a constant times $L$ in the count. This gives a uniform
+additive length error. A translated triangular lattice proves the upper
+bound. [Theorem 016](proofs/THEOREM_016.md) · [Explicit constants](claims/CLAIM-0016.md).
 
 At large multiplicity $n$ the infimum of the length of one component,
 over arbitrary shapes, is asymptotic to $\sqrt{8\pi\sqrt3}\sqrt n$.

@@ -1,6 +1,7 @@
 \documentclass[11pt]{article}
 \usepackage[margin=1in]{geometry}
 \usepackage{amsmath,amssymb,booktabs,hyperref}
+\DeclareMathSizes{10.95}{10.95}{8}{7}
 \hypersetup{hidelinks}
 \newcommand{\lab}[2]{\href{https://github.com/Njakasoa/tight-knots-ropelength/blob/master/#1}{#2}}
 \newcommand{\lk}{\operatorname{lk}}
@@ -14,9 +15,10 @@
 Consider a component linked a total of $n$ times with the rest of a link
 of unit tube radius. Several turns may come from one filament. We give
 a finite criterion under which its shortest length equals the planar
-packing value $2\pi+P_n$. We verify the criterion for every $1\le n\le75$
-and also for $n=79,85$. We obtain a logarithmic additive error in its
-sharp asymptotic length for all $n$. The other filaments have free length.
+packing value $2\pi+P_n$. We prove equality for every $1\le n\le88$
+and also for $n=90,96$. For all $n$, the difference between the minimum
+length and $\sqrt{8\pi\sqrt3\,n}$ is bounded by an explicit constant
+independent of $n$. The other filaments have free length.
 \end{abstract}
 
 \section{One component and its planar model}
@@ -24,7 +26,7 @@ Let $K$ have length $L$ and let $n=\sum_{J\ne K}|\lk(K,J)|\ge1$.
 Thickness is the reach of the union. Write $I_n$ for the infimum of $L$
 at reach at least one. The number $P_n$ is the minimum perimeter of a
 convex body containing $n$ unit disks with disjoint interiors.
-For planar $K$, $T_n=2\pi+P_n$ is attained: take separated centers of a
+For planar $K$, $T_n=2\pi+P_n$ is attained. Take separated centers of a
 minimizing packing, let $C$ be their hull, and set $K=\partial(C+2B)$,
 where $B$ is the planar unit disk. A single other filament can pass once
 through every center and close outside. The
@@ -123,12 +125,180 @@ $R\ge128$ for each count using $I(128)$ there.
 The witness perimeters bound the unknown planar optima from above.
 The certificate establishes equality to the optimal planar value.
 
-\section{The error at arbitrary multiplicity}
-Let $\kappa=\sqrt{8\pi\sqrt3}$. For an absolute $C$,
+\section{Tangent clearance and exact lengths through 88 (Theorem 015)}
+At the endpoint $x$ of the generator put $w=rv$, so $|r'|^2=1-w^2$.
+A point $y\in[x,q]$ of distance at least one from $K$ must satisfy
 \[
-  \kappa\sqrt n-C\log(2+n)\ \le\ I_n\ \le\ \kappa\sqrt n+8\pi .
+ |y-x|\ge\sqrt{3+w^2}-w=1+k(w)(1-w^2),\qquad
+ k(w)=\frac{2}{(1+w)(\sqrt{3+w^2}+w+1)}.
 \]
-The upper construction uses a triangular lattice. For the lower bound,
+To see this, walk along $K$ from $x$ with unit tangent $T$ initially
+directed toward $y$. Put $\rho=|y-\gamma|$,
+$u=(y-\gamma)\cdot T$ and $h=|\operatorname{proj}_{T^\perp}(y-\gamma)|$.
+Up to the first $u=0$ we have $(\rho^2/2)'=-u$ and
+$h'=-u(y-\gamma)\cdot T'/h\le u$ wherever $h>0$, since $|T'|\le1$.
+The Lipschitz function $h$ has derivative zero almost everywhere on its
+zero set. At the first $u=0$ we have $h=\rho\ge1$, so the initial value
+$|y-x|w+|y-x|^2/2$ was at least $3/2$.
+
+Fix $0<c\le1$ and put $k=k(c)$. For $w\le c$ the additional excluded
+length at $x$ is at least $\delta=k(1-w^2)$. If $r\ge2+k$, integrating
+the lost cone area gives at least
+$k(r-1-k/2)(1-w^2)w/r$ per unit arclength. For
+$b=(2k/R)(1-(1+k/2)/r)$, the local lower bound on $L-2V_q$ after
+subtracting the calibrated flux increases from $1-aw$ to
+$1-aw+b w(1-w^2)$. In particular the radial integrand
+$z=\sqrt{1-a^2}$ can be multiplied by at least
+\[
+ 1+\frac{b(a-b)}{\sqrt{1+2b}} \qquad(w\le c).
+\]
+Indeed the minimum of $(1-aw)/\sqrt{1-w^2}+b w\sqrt{1-w^2}$ occurs
+at an interior $w_*$ for $0<b<a<1$. Its derivative gives
+$|w_*-a|\le b(1-w_*^2)$, hence $w_*\ge a-b$ and
+$1-w_*^2\ge(1-a^2)/(1+2b)$. The first summand is at least $z$.
+If instead $w\ge c>a$, with $c<1$, the original angular term gives
+the multiplier $(1-ac)/\sqrt{(1-a^2)(1-c^2)}$. Taking the smaller
+of the two multipliers covers both possibilities. At $c=1$ the
+first bound covers the entire range. The original multiplier one
+remains available throughout.
+
+Applying these bounds to 96 weighted Jensen cells gives the exact
+law for every $76\le n\le88$ and also $n=90,96$. The 110-bit interval
+certificate uses nine angular cutoffs, explicit planar lattice witnesses,
+951 finite radius intervals and a separate bound on $R\ge128$.
+Combined with Theorem 014 this gives 90 certified multiplicities.
+The \lab{proofs/THEOREM_015.md}{full tangent estimate} specifies
+how each multiplier is bounded over a whole radial cell.
+
+\section{A uniform additive error (Theorem 016)}
+Set $\kappa=\sqrt{8\pi\sqrt3}$ and $C=912914$. For every $n\ge1$,
+\begin{equation}\label{eq:uniform}
+ n\le \frac{L^2}{\kappa^2}+CL,\qquad
+ \kappa\sqrt n-\frac{\kappa^2C}{2}\ \le\ I_n\
+       \le\ \kappa\sqrt n+4\pi .
+\end{equation}
+The same bounds hold if a single other filament must carry every turn.
+In particular the saving in component length allowed by leaving the plane
+is bounded independently of multiplicity.
+
+\paragraph{The boundary collar.}
+Begin with real-analytic centerlines. Let $F:Z\to\mathbb R^3$ be a
+least-area Plateau disk, with its induced intrinsic metric. It is a
+two-sided stable immersion up to its analytic boundary~\cite{white},
+and $Z$ is CAT(0)~\cite{lw}. Write $d$ for intrinsic distance to
+$\partial Z$, $N_h=\{d\le h\}$ and $K_G$ for Gaussian curvature.
+Minimality gives $K_G\le0$. By the boundary curvature bound and
+Gauss--Bonnet, $\int_{\partial Z}|k_g|\le L$ and $\int_Z|K_G|\le L$.
+The inward normal Jacobian $j$ satisfies $j(0)=1$,
+$|j'(0)|=|k_g|$ and $j''=|K_G|j$ up to the cut time. Integrating
+along each ray to the smaller of $h$ and its cut time bounds the two
+curvature contributions by $h^2/2$ times their respective integrals.
+The minimizing normals cover the collar once up to a null set, so
+$|N_h|\le(h+h^2)L$.
+
+\paragraph{An explicit depth.}
+On $d>200$ the norm of the second fundamental form satisfies $|A|<1$.
+Here are the constants in the stability argument. For an intrinsic
+ball of radius $R$ inside the disk, let $A_0(r)$ and $\ell(r)$ be its
+area and circle length at radius $r$. Gauss--Bonnet gives
+$\ell'(r)=2\pi+\int_{B_r}|K_G|$. Stability with test function
+$(1-r/R)_+$, using $|A|^2=2|K_G|$ and integrating twice by parts,
+gives $-4\pi+4A_0(R)/R^2\le A_0(R)/R^2$. Thus
+$\pi r^2\le A_0(r)\le4\pi r^2/3$, where the first bound uses
+$K_G\le0$. The cutoff equal to one on $B_s$ and decreasing linearly
+in $\log r$ to zero at $s e^5$ gives
+\[
+ \int_{B_s}|A|^2\le\frac1{25}\int_s^{s e^5}\frac{\ell(r)}{r^2}\,dr
+ \le\frac{41\pi}{75}.
+\]
+If $|A|(p)\ge1$ and $d(p)>200$, maximize
+$(50-\operatorname{dist}(p,y))|A|(y)$ on $\overline B_{50}(p)$.
+At a maximizer $y_0$ put $a=|A|(y_0)\ge1$ and $s=1/a$. The
+maximal value is at least 50, so $|A|\le50a/49$ on $B_s(y_0)$.
+Simons' inequality $\Delta |A|^2\ge-2|A|^4$ and
+$\Delta\rho^2\ge4$ for $\rho=\operatorname{dist}(y_0,\cdot)$ make
+$|A|^2+(50/49)^4a^4\rho^2/2$ nonnegative and subharmonic there.
+Its integral is at least $\pi s^2a^2$ by the mean inequality in
+nonpositive curvature. The area bounds give
+$\int_{B_s}\rho^2=s^2 A_0(s)-2\int_0^s r A_0(r)\,dr\le5\pi s^4/6$.
+Hence $\int_{B_s}|A|^2\ge\pi[1-(5/12)(50/49)^4]>41\pi/75$,
+contradicting the cutoff estimate since $50+e^5<200$.
+For a minimal surface $\|S\|_{\mathrm{op}}=|A|/\sqrt2$.
+The \lab{proofs/STABLE_DISK_CURVATURE.md}{intrinsic curvature proof}
+includes the polar-coordinate mean inequality.
+
+\paragraph{Tracing the crossings through a normal neighborhood.}
+Put $H=208$. Smooth $d$ within $1/4$ with gradient norm at most two.
+Coarea gives a regular superlevel set $G$, cut at a level between 201
+and 202, with $Z\setminus G\subset N_H$, $d>200$ on $G$ and
+$\ell(\partial G)\le2|N_H|$. On $G\times[-1,1]$ consider
+$W(z,t)=F(z)+t\nu(z)$ with the oriented unit normal $\nu$.
+Its derivative has orthogonal blocks $I-tS$ and $1$. The curvature
+bound $\|S\|_{\mathrm{op}}<3/4$ gives a local inverse in which height
+varies by at most path length and intrinsic base displacement by at
+most four times path length. The side wall has parametrized area at most
+$\ell(\partial G)\int_{-1}^1(1+3|t|/4)\,dt<3\ell(\partial G)$
+when the wall has positive length.
+
+Translate $F$ and $W$ by the same generic $b$ with $|b|<1$.
+The linking numbers persist. The disjoint unit normal disks bound
+the arclength of the other filaments in any unit ball by $32/3$.
+The area formula divides this by the ball volume, giving at most
+$8/\pi$ expected unsigned crossings per unit of parametrized area.
+Thus some common translation has at most
+$3(|N_H|+3\ell(\partial G))\le21(H+H^2)L$ crossings on the collar
+and wall combined.
+
+For each filament $J$, its inverse image under $W+b$ is an oriented
+one-manifold. On an arc the signed middle-face count equals half the
+difference of its endpoint height signs. Closed curves contribute zero.
+Charge each contributing arc meeting the wall to a wall crossing. On
+every other contributing arc, which runs between opposite caps, choose
+one middle crossing with $d>H$ if possible. Otherwise charge a middle
+crossing in the collar. The crossings of $F+b$ outside $G$ are also
+in the collar and are distinct from these charges. Taking absolute
+linking numbers per filament leaves at least $m\ge n-21(H+H^2)L$
+selected points.
+
+\paragraph{Separation of two passages.}
+Selections on different filaments are at physical distance at least two.
+For two selections over the same $J$, their parameter points belong to
+distinct arcs of $(W+b)^{-1}(J)$. Suppose an intrinsic path $\gamma$
+of length less than two joined them. Its image $y=F(\gamma)+b$ lies
+within distance less than one of $J$, using the nearer endpoint.
+At each parameter lift the straight segment from $y$ to its unique
+nearest point on $J$, starting at $(\gamma,0)$ in the parameter
+cylinder. The lift cannot reach a cap, since its height changes by
+less than one. Its base starts where $d>207$ and moves less than four,
+so it stays beyond $d=203$ and misses the wall. Compactness and local
+inverse charts continue each lift to its endpoint and give continuous
+dependence on the parameter. At the two ends of $\gamma$ the lifted
+segments have length zero. Their terminal points therefore join the two
+selections in $(W+b)^{-1}(J)$, contradicting their membership in
+different arcs. Physical overlaps between sheets do not identify these
+parameter points.
+
+Majorization in $Z$ transfers the $m$ two-separated points into a
+convex planar domain of perimeter $L$. Oler's packing inequality
+\cite{oler} and planar isoperimetry give
+$m\le L^2/(8\pi\sqrt3)+L/4+1$. Combining the bounds proves
+\eqref{eq:uniform} with $C=21(208^2+208)+2=912914$, since $L\ge2\pi$.
+Periodic heat-kernel smoothing and dilations tending to one extend the
+result to positive reach, by the chord estimate used in Theorem 014.
+If $L<\kappa\sqrt n$, factor $\kappa^2n-L^2\le\kappa^2CL$ and
+divide by $\kappa\sqrt n+L\ge2L$ to obtain the lower length bound.
+
+For the upper bound, average a triangular lattice of spacing two over
+translations in one fundamental cell. The disk of radius
+$r=\sqrt{2\sqrt3\,n/\pi}$ contains $n$ centers on average, so some
+translate contains at least $n$. Their convex hull plus $2B$ fits
+in the disk of radius $r+2$. The planar construction then gives
+$I_n\le2\pi(r+2)=\kappa\sqrt n+4\pi$ with a single linked filament.
+The \lab{proofs/THEOREM_016.md}{full proof} also gives $L\ge T_n$
+whenever $K$ spans an immersed CAT(0) disk with $\|S\|_{\mathrm{op}}\le1$.
+
+\section{An effective large-count estimate (Theorem 013)}
+A dyadic construction yields useful finite thresholds. To apply it,
 majorize $K$ in $\mathbb R^3$ by a contracting map from a convex
 planar domain $D$ of perimeter $L$. Extend the map by nearest projection
 onto $D$. Cover $D$ by balanced dyadic squares: split squares meeting
@@ -152,8 +322,7 @@ $n\le A/(2\sqrt3)+14P+43k$. Consequently
  n\le L^2/\kappa^2+(L/\sqrt2+\pi/2)/(2\sqrt3)
              +3360LH+13760L.
 \]
-Inversion gives the asserted logarithmic error. This improves the former
-$O(n^{1/4})$ lower error. The
+Inversion gives a logarithmic additive lower error. The
 \lab{proofs/THEOREM_013.md}{full proof and rational thresholds} give
 $L>6.5974\sqrt n$ for every $n\ge10^{20}$.
 
@@ -164,13 +333,17 @@ the computations verify the thresholds and planar packing witnesses.
 \begin{verbatim}
 python experiments/certify_whitney_packing.py
 python experiments/certify_visual_packing.py
+python experiments/certify_tangent_packing.py
+python experiments/certify_bounded_packing.py
 \end{verbatim}
 For all $n$ the integral estimate also gives
 $L\ge\min\{T_n,\,2\pi(1+\sqrt n)+4\}$. Conversely, setting
 $R=2\sqrt n$ gives $B_n\le6\pi+2\pi\sqrt n$ for $n\ge4$.
-Since $T_n/\sqrt n\to\kappa>2\pi$, the finite criterion cannot certify
-the exact law for all sufficiently large $n$. Optimal total link length and the priority of these
-results remain open to further study and independent review.
+Since $T_n/\sqrt n\to\kappa>2\pi$, the basic criterion of Theorem 014
+stops certifying exactness for all sufficiently large $n$. Theorem 016
+bounds the possible gain from a nonplanar component uniformly in $n$.
+The exact value at every multiplicity and the optimal total length when
+all filaments are minimized remain open.
 
 \begin{thebibliography}{9}
 \bibitem{cks} J. Cantarella, R. Kusner and J. M. Sullivan,
@@ -183,5 +356,13 @@ surfaces with total boundary curvature at most $4\pi$},
 \bibitem{lw} A. Lytchak and S. Wenger,
 \href{https://arxiv.org/abs/1611.05261}{Isoperimetric characterization
 of upper curvature bounds}, \emph{Acta Math.} 221 (2018), 159--202.
+\bibitem{white} B. White,
+\href{https://doi.org/10.1007/BF02392746}{Classical area minimizing
+surfaces with real-analytic boundaries}, \emph{Acta Math.} 179 (1997),
+295--305.
+\bibitem{oler} J. H. Folkman and R. L. Graham,
+\href{https://doi.org/10.4153/CMB-1969-096-7}{A packing inequality for
+compact convex subsets of the plane}, \emph{Canad. Math. Bull.} 12
+(1969), 745--752.
 \end{thebibliography}
 \end{document}
