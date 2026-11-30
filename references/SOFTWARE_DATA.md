@@ -1,5 +1,33 @@
 # Software and reference data
 
+## November control on the supplied T(4,4) vertices
+
+For any smooth interpolation that visits each of the four components'
+200 supplied samples in order, total length is bounded below by their
+closed polygonal length by the triangle inequality. The tube radius is
+bounded above by half the distance between vertex 59 on component 0 and
+vertex 138 on component 2 (zero-based). Replaying the decimal coordinates
+as exact rationals in Arb gives a lower bound above **77.9742** on the
+ratio, already larger than the table's 77.47. This identifies a numerical
+incompatibility while leaving the origin of the table value unresolved.
+[Input](../data/reference/aae862esupp1/T44.vect) ·
+[Interval verifier](../experiments/certify_t44_samples.py).
+
+## Native control replay on 30 November 2026
+
+On Linux the full suite at commit `4821d8641d1ef4faaad66cc0160cac0e7b7c70de`
+passed all 75 tests in 114.72 seconds, including the four provenance and
+native geometry checks. The plCurve 10.1.0 source archive had SHA-256
+`5aeca4ecc8784d5134618a14b700d3f62df7c8b9657b6bdb8e34fc1ebad7a6d8`.
+The official source's `src/ropelength` executable returned
+36.66704093664804 for the 47-vertex trefoil input. Ubuntu Noble GSL
+2.7.1 and argtable2 were extracted in a local prefix. The two pinned
+upstream Git revisions are listed below. The tests remeasured the
+archived Ridgerunner output with this executable. An optional upstream
+target still fails when building every release target; the specific
+ropelength target built successfully.
+[plCurve 10.1.0 distribution](https://jasoncantarella.com/downloads/libplcurve-10.1.0.tar.gz).
+
 Audit and acquisition date: 2026-09-13.  All paths below are relative to
 the `tight-knots-lab` directory.
 

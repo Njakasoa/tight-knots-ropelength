@@ -9,6 +9,18 @@ variational problem governing optimal circular shells. The broader research
 programme remains a source of follow-up questions; global optimality and
 publication priority have not been established.
 
+## A sharp length bound for one planar component
+
+When a planar filament $K$ is linked $n$ times in total, counted by
+absolute linking number per other filament, its exact length infimum
+at unit tube radius is $2\pi+P_n$. Here $P_n$ is the least perimeter
+enclosing $n$ unit disks with disjoint interiors, and other filament
+lengths are free. An explicit two-component example attains $4\pi+4$
+for double linking. A branched-cover argument and a local tube
+criterion extend the separated-puncture conclusion to certain
+nonplanar spanning disks. [Theorem 008](proofs/THEOREM_008.md) ·
+[Hypotheses and verification](claims/CLAIM-0008.md).
+
 ## Optimal circular-shell cost and a finite stadium construction
 
 The best circular-shell coefficient lies between **10.346 and 10.411**
