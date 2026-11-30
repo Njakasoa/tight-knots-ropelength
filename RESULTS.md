@@ -179,8 +179,10 @@ infimum remain open. [Effective bound](proofs/EFFECTIVE_EQUAL_COUNT.md) · [Proo
 ## Laboratory and discovery validation
 
 M1 and the bounded M2 shell-discovery engine passed independent review.
-The full Linux suite passed all 77 tests on 30 November 2026, including
-the native plCurve controls. The original M2 review included 17 focused
+The full Linux suite passed all 88 tests on 30 November 2026, including
+the native plCurve controls and eleven polygonal-motion and tube regressions.
+All 21 publication replay stages passed in a clean checkout. [Run record](results/publication_replay_trajectory_20261130/reproduction.json).
+The original M2 review included 17 focused
 independent tests. Actual Ridgerunner/plCurve controls and upstream builds were run;
 this is not a mock optimization environment. The T44 supplied coordinates
 agree with plCurve at77.97687288, while their companion table says77.47;

@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "seed": 2718,
+  "packed_trace_sha256": "5b157502e30815f5ae1276928314dcf4ef5de383088d602d05828a88c0fd9915",
+  "transitions": 601,
+  "blocks": 19,
+  "nonlocal_pairs_per_block": 163296,
+  "corners_per_block": 576,
+  "fillet_curvature_radius": "1/2",
+  "raw_carrier_gap_lower": "15/16",
+  "reach_lower": "371/800",
+  "closed_tube_radius": "23/50",
+  "polygon": {
+    "status": "PASS",
+    "seed": 2718,
+    "trace_sha256": "5b157502e30815f5ae1276928314dcf4ef5de383088d602d05828a88c0fd9915",
+    "steps": 300,
+    "frames": 602,
+    "initial_sampling": "PASS",
+    "terminal_decimal_export": "PASS",
+    "historical_final_vect_matches": true,
+    "matching_historical_progress_rows": 300,
+    "transitions": 601,
+    "certified_blocks": 19,
+    "nonadjacent_edge_pairs_per_block": 165024,
+    "adjacent_corners_per_block": 576
+  }
+}
+

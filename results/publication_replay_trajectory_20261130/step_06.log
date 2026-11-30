@@ -1,0 +1,7 @@
+certificate=/var/tmp/tight-knots-replay.YC89Yk/publication_replay/shell_certificate/certificate.json
+alpha_upper=11.4051989465951919555664062500000000000000000000000000000000
+optional_staggered_alpha2_upper=10.6137335587284980660462397939812552876213535857365715771795
+manifest=/var/tmp/tight-knots-replay.YC89Yk/publication_replay/shell_certificate/manifest.json
+manifest_sha256=2d9652bd732d9e5ff9748df6ee53b54f8861a3082e51ed2a7bf8ce82d2467d72
+threshold_passed=True
+

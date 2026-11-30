@@ -135,3 +135,22 @@ coordinates, not rounded parsed floats, enter the proof inequalities. The
 math review passes; independent replay/tamper review is recorded separately.
 
 Final independent refinement review PASS: all three analytic reconstructions, full witness replays, complete coverage and eight tamper/input/runtime rejection cases. The hardened checker rejects Python -O and malformed trailing VECT data. The final full publication reproduction passes all seven commands; the PDF compiles cleanly and all seven pages were visually inspected after fixing the abstract clipping. Main M1–M4 deliverables are complete within the explicitly documented scope; follow-up research remains in NEXT.md.
+
+## 30 November 2026 — full-twist research cycle
+
+The [M1 acceptance record](benchmarks/M1_ACCEPTANCE.md) identifies the
+native solver controls, the independent geometry implementation and the
+normalization checks. The [M2 experiments](benchmarks/M2_DISCOVERY.md)
+document the five searches and the block-size observation that led to
+the first-correction theorem. For experiment D, the new trace captures
+also show that the entire rounded refinement can proceed with a common
+positive tube radius. [Certificate and scope](claims/CLAIM-0012.md).
+
+The reviewed M3 results include a sharp coefficient for one arbitrarily
+shaped linked filament, a strict lower-coefficient gap for total length,
+and an explicit stadium construction with a coefficient below 10.26463.
+The [coefficient map](benchmarks/UNIVERSAL_COEFFICIENT_MAP.md) records how
+these conclusions depend on the family and which bounds are universal.
+The [M4 manuscript](publication/build/main.pdf) and [validation record](publication/VALIDATION.md)
+collect the proofs and reproducible calculations. Further mathematical
+questions and external review are recorded in [NEXT.md](NEXT.md).

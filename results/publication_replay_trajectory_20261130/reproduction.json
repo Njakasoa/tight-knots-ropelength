@@ -1,0 +1,334 @@
+{
+  "experiment_id": "publication_reproduction_20261130T112558139785Z",
+  "git": {
+    "commit": "ab7259cf85c5e245cbb7565f0c2e5cce3b54766f",
+    "dirty": false
+  },
+  "runtime": {
+    "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "machine": "x86_64",
+    "processor": "x86_64",
+    "logical_cpus": 4
+  },
+  "runtime_seconds": 281.055136046,
+  "commands": [
+    {
+      "command": [
+        "/usr/bin/python3",
+        "publication/checkers/check_endpoints.py"
+      ],
+      "returncode": 0,
+      "started_utc": "2026-11-30T11:25:58.195013+00:00",
+      "runtime_seconds": 0.07150283300001092,
+      "log": "step_00.log"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "tests/test_equal_count_shells.py"
+      ],
+      "returncode": 0,
+      "started_utc": "2026-11-30T11:25:58.267043+00:00",
+      "runtime_seconds": 0.09091349400000581,
+      "log": "step_01.log"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "-m",
+        "pytest",
+        "-q",
+        "tests/test_equal_pitch_finite.py",
+        "tests/test_stadium_separation.py"
+      ],
+      "returncode": 0,
+      "started_utc": "2026-11-30T11:25:58.358122+00:00",
+      "runtime_seconds": 16.93066843700001,
+      "log": "step_02.log"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "experiments/certify_circular_recovery.py"
+      ],
+      "returncode": 0,
+      "started_utc": "2026-11-30T11:26:15.288965+00:00",
+      "runtime_seconds": 40.928379526000015,
+      "log": "step_03.log"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "experiments/certify_stadium_finite.py"
+      ],
+      "returncode": 0,
+      "started_utc": "2026-11-30T11:26:56.217613+00:00",
+      "runtime_seconds": 0.04382120399998257,
+      "log": "step_04.log"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "experiments/certify_stadium_recovery.py",
+        "--output",
+        "/var/tmp/tight-knots-replay.YC89Yk/publication_replay/stadium_recovery.json"
+      ],
+      "returncode": 0,
+      "started_utc": "2026-11-30T11:26:56.261620+00:00",
+      "runtime_seconds": 45.861852871999986,
+      "log": "step_05.log"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "experiments/certify_shell_bound.py",
+        "--N",
+        "512",
+        "--M",
+        "1024",
+        "--output-dir",
+        "/var/tmp/tight-knots-replay.YC89Yk/publication_replay/shell_certificate"
+      ],
+      "returncode": 0,
+      "started_utc": "2026-11-30T11:27:42.123648+00:00",
+      "runtime_seconds": 4.410398431999965,
+      "log": "step_06.log"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "publication/figures/make_figures.py",
+        "--output-dir",
+        "/var/tmp/tight-knots-replay.YC89Yk/publication_replay/figures"
+      ],
+      "returncode": 0,
+      "started_utc": "2026-11-30T11:27:46.534231+00:00",
+      "runtime_seconds": 4.078435607000074,
+      "log": "step_07.log"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "experiments/certify_nonuniform_correction.py"
+      ],
+      "returncode": 0,
+      "started_utc": "2026-11-30T11:27:50.612880+00:00",
+      "runtime_seconds": 2.4511920270000473,
+      "log": "step_08.log"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "experiments/certify_equal_count_threshold.py"
+      ],
+      "returncode": 0,
+      "started_utc": "2026-11-30T11:27:53.066038+00:00",
+      "runtime_seconds": 0.05248268299999381,
+      "log": "step_09.log"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "experiments/certify_planar_double.py"
+      ],
+      "returncode": 0,
+      "started_utc": "2026-11-30T11:27:53.118685+00:00",
+      "runtime_seconds": 0.04393713199999638,
+      "log": "step_10.log"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "experiments/certify_multiplicity.py"
+      ],
+      "returncode": 0,
+      "started_utc": "2026-11-30T11:27:53.162831+00:00",
+      "runtime_seconds": 0.043685457999913524,
+      "log": "step_11.log"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "experiments/certify_collective_gap.py"
+      ],
+      "returncode": 0,
+      "started_utc": "2026-11-30T11:27:53.206703+00:00",
+      "runtime_seconds": 0.053720870999995896,
+      "log": "step_12.log"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "experiments/certify_smooth_endpoints.py",
+        "--output",
+        "/var/tmp/tight-knots-replay.YC89Yk/publication_replay/smooth_endpoints.json"
+      ],
+      "returncode": 0,
+      "started_utc": "2026-11-30T11:27:53.260646+00:00",
+      "runtime_seconds": 18.69805157399992,
+      "log": "step_13.log"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "-m",
+        "pytest",
+        "-q"
+      ],
+      "returncode": 0,
+      "started_utc": "2026-11-30T11:28:11.958979+00:00",
+      "runtime_seconds": 105.36405629799992,
+      "log": "step_14.log"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "experiments/certify_block_boundary.py",
+        "--output-dir",
+        "/var/tmp/tight-knots-replay.YC89Yk/publication_replay/block_boundary"
+      ],
+      "returncode": 0,
+      "started_utc": "2026-11-30T11:29:57.323269+00:00",
+      "runtime_seconds": 0.9416939909999655,
+      "log": "step_15.log"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "experiments/discover_block_sizes.py",
+        "--output-dir",
+        "/var/tmp/tight-knots-replay.YC89Yk/publication_replay/block_search"
+      ],
+      "returncode": 0,
+      "started_utc": "2026-11-30T11:29:58.265251+00:00",
+      "runtime_seconds": 1.2551262150000184,
+      "log": "step_16.log"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "experiments/certify_refinement_topology.py",
+        "results/variable_pitch_20260912T224501767133Z",
+        "--verify",
+        "results/topology_path_20260912T231158562188Z"
+      ],
+      "returncode": 0,
+      "started_utc": "2026-11-30T11:29:59.520594+00:00",
+      "runtime_seconds": 28.529690161000076,
+      "log": "step_17.log"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "experiments/certify_trajectory_tubes.py",
+        "results/ridgerunner_trajectories/seed1729",
+        "--seed",
+        "1729"
+      ],
+      "returncode": 0,
+      "started_utc": "2026-11-30T11:30:28.050459+00:00",
+      "runtime_seconds": 3.09040943399998,
+      "log": "step_18.log"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "experiments/certify_trajectory_tubes.py",
+        "results/ridgerunner_trajectories/seed2718",
+        "--seed",
+        "2718"
+      ],
+      "returncode": 0,
+      "started_utc": "2026-11-30T11:30:31.141035+00:00",
+      "runtime_seconds": 4.966300803999957,
+      "log": "step_19.log"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "experiments/certify_trajectory_tubes.py",
+        "results/ridgerunner_trajectories/seed3141",
+        "--seed",
+        "3141"
+      ],
+      "returncode": 0,
+      "started_utc": "2026-11-30T11:30:36.107508+00:00",
+      "runtime_seconds": 3.085548610999922,
+      "log": "step_20.log"
+    }
+  ],
+  "success": true,
+  "utc": "20261130T112558139785Z",
+  "source_hashes": {
+    "experiments/capture_solver_trajectory.py": "72de509a888aee102e1315924584e9d6662b67ff4e2e465fcb1e1778dc1d7aae",
+    "experiments/certify_block_boundary.py": "1a50ac55873b3fa5e75d1dd6b7f41be4260a4ecfa029ef2c5486e0de0351b05c",
+    "experiments/certify_block_partitions.py": "7619885942923dc6d18c41e09f44c20c34cc783c475d83104683dde83c0cb3ff",
+    "experiments/certify_circular_obstruction.py": "64f0c453db15d484762f575b19a782a0e40d310e8de7907a78fcb687ad18bcb3",
+    "experiments/certify_circular_recovery.py": "d3d91b3e1fd3c9893d1528e5f8e48e7af0ad8c8a885ee5db39b699f4707336c6",
+    "experiments/certify_collective_gap.py": "a191692b553097bbd0383ae0cf10c845171a583b83d3f8eb1e4913143503f520",
+    "experiments/certify_equal_count_threshold.py": "54dbd675c899e7b084818ef77f97659f28bff7bb3b2355dbbb52c2694b5ad6c4",
+    "experiments/certify_equal_pitch.py": "04021731891d8f4bac752eb75258a5c7a050fbe8fd3aab66a70c8fab84dadd00",
+    "experiments/certify_multiplicity.py": "728635990e5981047d57fa5688f540e36d148676f9aca9a58051144514b70fd8",
+    "experiments/certify_nonuniform_correction.py": "2bde18e98dfe4cc532f56f6e44dbb4275eb3ce48f71770dd0e7d9c402ad568f8",
+    "experiments/certify_planar_double.py": "91eb44574087a2c338b2e29a839c0c0e0c4b2c4321eaa9b16f862a97af920d08",
+    "experiments/certify_refinement_topology.py": "0b16a0f951bcad2a0c00b012434181909c268cae399460a4856ef376e287c14a",
+    "experiments/certify_shell_bound.py": "01e0b3be11838b210b044bb1fe89469b84db3e212b76c0d739544dfa35914533",
+    "experiments/certify_smooth_endpoints.py": "40f4dae71346f84c822dc233e8e139d53821cab57f41bf7f2813d74b31fb732e",
+    "experiments/certify_solver_trajectory.py": "3f6d4f5619149bdb1d32855711466bb45208f680c3495aec71ea2438e3e3762d",
+    "experiments/certify_stadium.py": "52e14049a134f982f716e77c58150c605100e55f7ab347dcd4a33b54628659f7",
+    "experiments/certify_stadium_finite.py": "7d24f10f149e00910241145e175d37fee9c753176c0592fa1e5530c825d48268",
+    "experiments/certify_stadium_recovery.py": "967f9a1188e301d9e8f029b20ef42e094c2329593690cf5f71f9eba677c082ce",
+    "experiments/certify_trajectory_tubes.py": "0f6d4797c5466935377aae49f8ce75aa58167f8a110cf085b0cc1bbe34fa9da4",
+    "experiments/discover_block_sizes.py": "caabf8f7e6e4df3b2fecf2e131b479e41316343c50b2a2e7648dfecbd8e7df1e",
+    "publication/PINNED_INPUTS.json": "9cdd3ee24db32783e55c147f6fd6057be06b0d47c9b290df57dee13a1af508c3",
+    "publication/checkers/check_endpoints.py": "8feb6add17b6337a51af7622f3285868b6f86afe9d26da5f238e7bfeabcdd060",
+    "publication/figures/make_figures.py": "673e5fb88960af9844779be4dd9c25fe9a5cfc1d22309a275fca3a1f28ee72b3",
+    "publication/main.tex": "bfde54772486375c2ebe8bf859aeacfa355eb583b37b1533d4aae216dca19628",
+    "publication/reproduce.py": "4f687a1baeae4dd1bc2dc96d04c2403013c99294aeb1efd8a619532968a0af19",
+    "publication/requirements-lock.txt": "fe90e02cdb8614235556ebd8e19bec71be39e1a737c617deb09eb3eda05e83cc",
+    "results/ridgerunner_trajectories/seed1729/capture.json": "411f5f8c93617e30e363ea2d0da84bcda50da51e3bb09e11c1fec65d72f6b94d",
+    "results/ridgerunner_trajectories/seed2718/capture.json": "2ed458e232ba62f3071d99a57410d5274deab7d13d8110bc1b761f4a669606f4",
+    "results/ridgerunner_trajectories/seed3141/capture.json": "0fbc7333c7ef5ab5b7f2c15fd4631c1ce73561652d43eed49ca98271be73a7d9",
+    "scripts/software/ridgerunner-trace.patch": "c394a56823a5ca78de2a04a6bf518742996bcfac858b0c48eca1f906a1cb38fe",
+    "tests/test_equal_count_shells.py": "01d5ada5ecdf40abeaeea7607c5df475a5a41596fbec5dc27c791584ee0fd1eb",
+    "tests/test_equal_pitch_finite.py": "d29bf5b48a84909bf5cd8ecf3891f6a4d3637ab1fcec9012f110965083fd517f",
+    "tests/test_solver_trajectory.py": "aec78a0be80b8a16b0bfb52e15e525eb8a65a99f6644df3041f106e60ae910c1",
+    "tests/test_stadium_separation.py": "6805469331fe8e204dc085458ce00497a23138840342fd4278a52e8dd4ea3f8c",
+    "tests/test_trajectory_tubes.py": "f3011c1890b760df8f97bb6ff03a3c06901ea24539b1765bfc68daba352d04d3"
+  },
+  "outputs_sha256": {
+    "block_boundary/certificate.json": "8c84abb2bb63e325df1500c67ca5a71c296965e0d38a2e3fedfa3360e31ef601",
+    "block_boundary/manifest.json": "d6b627e623944a389be8e246a4bfe23e742c7dd23bca3af9286701b7fcbad700",
+    "block_search/discovery.json": "f259e9519ad012cdfa352ccad0427749b8375cff40511a979038551c04d8b772",
+    "block_search/manifest.json": "7d7f3c80b543a97353aa71f35c5c0e0480161015321564f5dfd2c475f2a84a79",
+    "figures/block_discovery.pdf": "892a8dcc6547dc75c3c32f17568464bc3a2a7c8482ec869dba465bf2b1f12782",
+    "figures/block_discovery.png": "54e9943b4cce80c43ca5381496827084aa01215927158a1ed2557d57b247a179",
+    "shell_certificate/certificate.json": "5498548136ce59a61079bf91cb45a312f41834ccd5d2586808e8e1b1d6dd84b3",
+    "shell_certificate/manifest.json": "2d9652bd732d9e5ff9748df6ee53b54f8861a3082e51ed2a7bf8ce82d2467d72",
+    "shell_certificate/manifest.sha256": "2652d5f64285e74996b5ef176f7d51ce1aa66ae38312296577750c78caf18308",
+    "smooth_endpoints.json": "9734bbc651b9831bf9e7c19a12d0b5911aa74bfdcd12b3a6e379f675f006cafe",
+    "stadium_recovery.json": "cbfe99cdb8b92e731708d8d5342bd4aa75c541687ef39eeb43d0744ec088f959",
+    "step_00.log": "af03fd82c7d29d513807495dea44fad73038854c2b727b26f26f22ec4d9c7848",
+    "step_01.log": "d0e7d5c113efd001a9c7ba935b831ba44f9f76822e9954ab6558ddf5b5ebe509",
+    "step_02.log": "7b7ac8a97834ae9f04af3ba81cf1ea23540ab943ea9b494383623f9a66bfffc4",
+    "step_03.log": "8a90c058dbc4642a1a4f805e88542beb35210170bed7cfd3e0fef798c59cb18e",
+    "step_04.log": "0306fd65cc84ebd9657721c363872b0dfb1c6ed12e24c7f6d24ff8e68b521f5f",
+    "step_05.log": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "step_06.log": "12879132c5a6e11ec96af6b06cb6be74afc988cd9ddddde10d686059103c0097",
+    "step_07.log": "b1c98ac43d770282da016b1b9bc34a9e1974dbee83d004600a52389ec2e8712f",
+    "step_08.log": "d3db0842f5d31f95ab44a70cafab217ad16a9a0938003b93b7bb6ddf3ed228f8",
+    "step_09.log": "21700f04bc5da8192b7ee3b2c8a31890ff654904cbe4351b069ff56273729ee9",
+    "step_10.log": "f54f3f378da59ac3fa56d3c03182b4dd2f62db4fe886218752611b99eb0ff4d9",
+    "step_11.log": "90aa51c38faffbb1f68a679ceaebb1b33bf765798d80c72352173d46fccf0ac1",
+    "step_12.log": "00a4d38ef61d98bbef16274c04d6333ca60b7b113c80ac4133270c4543849cb6",
+    "step_13.log": "64f0e3b0f113c45b18e808fb801f8510e8c7b8f70b8a7c15fdb3d8181a33c5d8",
+    "step_14.log": "770c76b92545f7dde076ec439ecf25b6662fe5be958eee6fc8c6ecc2bdeeab62",
+    "step_15.log": "65b2d583fc05dc5685b05ccab40dd05836d28990f867fef8b6cab0e5dfb051cf",
+    "step_16.log": "1b5828067b4f49db6d460df8cf0d1bfa6e03dbeefe4f62ab9322da0444991c5b",
+    "step_17.log": "35a93e5fcd97fea0ab137da075da92014932dca9f02380a4d3cf476cc6001694",
+    "step_18.log": "da6f4629822234fddd3a1645e71bdb8a8807c6976ab4347de570a97a5fc49077",
+    "step_19.log": "e48d240d27345a838f9660631c32dac1201227adf3bf21de94c0bb47b4e2dff2",
+    "step_20.log": "62166cd2ba52ac2646536178d4051553f2d2a4085f96fe778592ace414d03c42"
+  }
+}

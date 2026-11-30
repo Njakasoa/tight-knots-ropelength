@@ -29,6 +29,8 @@ later claims retain their narrower construction and hypothesis boundaries.
 
 ## Reproduction
 
+The complete Linux replay ran all 21 stages against the [reviewed source](https://github.com/Njakasoa/tight-knots-ropelength/commit/ab7259cf85c5e245cbb7565f0c2e5cce3b54766f) in a clean checkout. All 88 tests passed, including the native plCurve controls. The three trajectory certificates each covered 601 transitions. The stadium certificate matched the archive exactly, and all three rounded-endpoint bounds matched. The run used Python 3.12.3, python-flint 0.9.0, NumPy 2.5.3, SciPy 1.18.1 and pytest 9.1.1. One SciPy warning came from the numerical discovery regression. The recorded hashes cover 35 sources or inputs and all 32 generated outputs. [Full trace, logs and results](../results/publication_replay_trajectory_20261130/reproduction.json).
+
 From the repository root, use an environment with the dependencies in [requirements-lock.txt](requirements-lock.txt).
 
 ```sh

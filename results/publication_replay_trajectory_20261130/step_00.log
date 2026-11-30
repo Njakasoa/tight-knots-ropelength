@@ -1,0 +1,14 @@
+{
+  "pinned_inputs": 11,
+  "alpha_below_10_614": true,
+  "c_between_0_4205_and_0_4252": true,
+  "strict_correction_improvement": true,
+  "variable_pitch_endpoints": true,
+  "stadium_and_fixed_ellipse_endpoints": true,
+  "regular_circular_obstruction_above_10_31": true,
+  "optimal_circular_coefficient_enclosed": true,
+  "nonuniform_correction_and_finite_partition": true,
+  "rounded_endpoint_certificate": true,
+  "underfilled_stadium_recovery": true
+}
+

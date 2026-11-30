@@ -1,0 +1,470 @@
+{
+  "status": "PASS",
+  "claim": "The three archived final variable-pitch endpoints admit explicit C1,1 fixed-radius circular-fillet representatives with certified tube radius at least 497/1000 and finite smooth ropelength upper bounds.",
+  "normalization": "tube radius",
+  "construction": {
+    "fillet_radius": {
+      "numerator": "497",
+      "denominator": "1000",
+      "fraction": "497/1000"
+    },
+    "trim_upper": {
+      "numerator": "51",
+      "denominator": "1000",
+      "fraction": "51/1000"
+    },
+    "carrier_assignment": "split each arc at its midpoint; assign each half to its incident edge",
+    "carrier_displacement_upper": {
+      "numerator": "497",
+      "denominator": "200000",
+      "fraction": "497/200000"
+    },
+    "nonlocal_original_edge_gap_lower": {
+      "numerator": "9999",
+      "denominator": "10000",
+      "fraction": "9999/10000"
+    },
+    "local_tangent_dot_lower": {
+      "numerator": "1",
+      "denominator": "10",
+      "fraction": "1/10"
+    },
+    "local_tangent_separation": 7,
+    "curvature_radius_lower": {
+      "numerator": "497",
+      "denominator": "1000",
+      "fraction": "497/1000"
+    },
+    "tube_radius_lower": {
+      "numerator": "497",
+      "denominator": "1000",
+      "fraction": "497/1000"
+    },
+    "topology_preservation": "fillet interpolation stays embedded by the positive local tangent cones and nonlocal projection bounds; ambient isotopy extension preserves the archived T(12,12) endpoint type up to common mirror"
+  },
+  "records": [
+    {
+      "seed": 1729,
+      "status": "PASS",
+      "source_final": "results/variable_pitch_20260912T224501767133Z/seed1729.rr/seed1729.final.vect",
+      "source_final_sha256": "6775a6b498a279a39a5f9a3b53cba3fc289722deb356c7fe948ac9b4d17b3f5a",
+      "source_final_raw_sha256": "6775a6b498a279a39a5f9a3b53cba3fc289722deb356c7fe948ac9b4d17b3f5a",
+      "topology_certificate": "results/topology_path_20260912T231158562188Z/seed1729.json",
+      "topology_certificate_sha256": "20a6e12ff88ee087ffc437ee31ea34d1d6063ca1eaade2ea5b3316f5660c721a",
+      "topology_certificate_raw_sha256": "20a6e12ff88ee087ffc437ee31ea34d1d6063ca1eaade2ea5b3316f5660c721a",
+      "topology_claim": "Stored initial and final closed polygons have the analytic full-twist type T(12,12), up to common mirror. Certificate follows an explicit alternative isotopy, not the actual Ridgerunner trajectory. No smooth reach or ropelength bound.",
+      "component_count": 12,
+      "vertices_per_component": 48,
+      "nonlocal_edge_pairs_required": 162720,
+      "nonlocal_projection": {
+        "pairs_checked": 162720,
+        "failed_pairs": 0,
+        "required_lower_bound": {
+          "numerator": "9999",
+          "denominator": "10000",
+          "fraction": "9999/10000"
+        },
+        "minimum_observed_gap": {
+          "arb": "[0.9999975615069644602201986993509232748039 +/- 1.60e-41]",
+          "lower": {
+            "numerator": "3138543214358907824374493785086616094799078774235440069903",
+            "denominator": "3138550867693340381917894711603833208051177722232017256448",
+            "decimal": "0.9999975615069644602201986993509232748039"
+          },
+          "upper": {
+            "numerator": "3138543214358907824374493785086616094799078774235440069907",
+            "denominator": "3138550867693340381917894711603833208051177722232017256448",
+            "decimal": "0.9999975615069644602201986993509232748039"
+          },
+          "midpoint": "0.9999975615069644602201986993509232748039",
+          "radius": "4.779316594012312803720626414098776625570e-58"
+        },
+        "axis_semantics": "closest-point float proposal; normalized float entries reinterpreted as exact binary rationals, then divided by Arb sqrt(axis dot axis); endpoint extrema decided by Arb"
+      },
+      "fillet": {
+        "construction": "minor circular arc of fixed radius tangent to the two variably trimmed incident edges",
+        "fillet_radius": {
+          "numerator": "497",
+          "denominator": "1000",
+          "fraction": "497/1000"
+        },
+        "trim_formula": "fillet_radius*tan(turn/2)",
+        "arc_length_formula": "fillet_radius*turn",
+        "all_edge_lengths_strictly_exceed": {
+          "numerator": "2",
+          "denominator": "5",
+          "fraction": "2/5"
+        },
+        "all_half_turn_cosines_strictly_exceed": {
+          "numerator": "199",
+          "denominator": "200",
+          "fraction": "199/200"
+        },
+        "trim_upper": {
+          "numerator": "51",
+          "denominator": "1000",
+          "fraction": "51/1000"
+        },
+        "carrier_assignment": "split each arc at its midpoint; assign each half to its incident edge",
+        "carrier_displacement_upper": {
+          "numerator": "497",
+          "denominator": "200000",
+          "fraction": "497/200000"
+        },
+        "nonlocal_gap_after_2displacement_lower": {
+          "numerator": "99493",
+          "denominator": "100000",
+          "fraction": "99493/100000"
+        },
+        "curvature_radius_lower": {
+          "numerator": "497",
+          "denominator": "1000",
+          "fraction": "497/1000"
+        },
+        "local_tangent_dot_lower": {
+          "numerator": "1",
+          "denominator": "10",
+          "fraction": "1/10"
+        },
+        "local_tangent_separation": 7,
+        "local_tangent_checks": 4032
+      },
+      "polygon_length_upper": {
+        "arb": "[351.3976805216667614185772140033783204487 +/- 2.76e-38]",
+        "lower": {
+          "numerator": "4308123027760564173255126752556371970898271491583464514033",
+          "denominator": "12259964326927110866866776217202473468949912977468817408",
+          "decimal": "351.3976805216667614185772140033783204487"
+        },
+        "upper": {
+          "numerator": "4308123027760564173255126752556371970898271491583464514613",
+          "denominator": "12259964326927110866866776217202473468949912977468817408",
+          "decimal": "351.3976805216667614185772140033783204487"
+        },
+        "midpoint": "351.3976805216667614185772140033783204487",
+        "radius": "2.364579853327311486718269076108293029961e-53"
+      },
+      "rounded_length_upper": {
+        "arb": "[351.3296246938751597382832092257554472835 +/- 4.42e-38]",
+        "lower": {
+          "numerator": "4307288665739599641994821388916725765438751212378309379223",
+          "denominator": "12259964326927110866866776217202473468949912977468817408",
+          "decimal": "351.3296246938751597382832092257554472835"
+        },
+        "upper": {
+          "numerator": "4307288665739599641994821388916725765438751212378309381049",
+          "denominator": "12259964326927110866866776217202473468949912977468817408",
+          "decimal": "351.3296246938751597382832092257554472835"
+        },
+        "midpoint": "351.3296246938751597382832092257554472835",
+        "radius": "7.441552113799298641526996666315361357904e-53"
+      },
+      "tube_radius_lower": {
+        "numerator": "497",
+        "denominator": "1000",
+        "fraction": "497/1000"
+      },
+      "smooth_ropelength_upper": {
+        "arb": "[706.9006533075958948456402600115803768279 +/- 2.11e-38]",
+        "lower": {
+          "numerator": "4333288396116297426554146266515820689576208463157252896601",
+          "denominator": "6129982163463555433433388108601236734474956488734408704",
+          "decimal": "706.9006533075958948456402600115803768279"
+        },
+        "upper": {
+          "numerator": "4333288396116297426554146266515820689576208463157252898441",
+          "denominator": "6129982163463555433433388108601236734474956488734408704",
+          "decimal": "706.9006533075958948456402600115803768279"
+        },
+        "midpoint": "706.9006533075958948456402600115803768279",
+        "radius": "1.500081337057132690039304523293630075724e-52"
+      },
+      "thickness_limiting_bound": "fillet curvature radius 497/1000; half the post-displacement nonlocal gap exceeds this radius",
+      "scope": "explicit C1,1 fillet representative; no global optimum or novelty claim"
+    },
+    {
+      "seed": 2718,
+      "status": "PASS",
+      "source_final": "results/variable_pitch_20260912T224501767133Z/seed2718.rr/seed2718.final.vect",
+      "source_final_sha256": "c1ccf0924832ec83435394ce24c60df8d86caa0fdeb1117f58e9f6e44e34e736",
+      "source_final_raw_sha256": "c1ccf0924832ec83435394ce24c60df8d86caa0fdeb1117f58e9f6e44e34e736",
+      "topology_certificate": "results/topology_path_20260912T231158562188Z/seed2718.json",
+      "topology_certificate_sha256": "5d0ee61c73523652624b02307f20bc12e9759474306dc6d58c76c4f13daafdc1",
+      "topology_certificate_raw_sha256": "5d0ee61c73523652624b02307f20bc12e9759474306dc6d58c76c4f13daafdc1",
+      "topology_claim": "Stored initial and final closed polygons have the analytic full-twist type T(12,12), up to common mirror. Certificate follows an explicit alternative isotopy, not the actual Ridgerunner trajectory. No smooth reach or ropelength bound.",
+      "component_count": 12,
+      "vertices_per_component": 48,
+      "nonlocal_edge_pairs_required": 162720,
+      "nonlocal_projection": {
+        "pairs_checked": 162720,
+        "failed_pairs": 0,
+        "required_lower_bound": {
+          "numerator": "9999",
+          "denominator": "10000",
+          "fraction": "9999/10000"
+        },
+        "minimum_observed_gap": {
+          "arb": "[0.9999989931620225782730338257904593592881 +/- 2.18e-41]",
+          "lower": {
+            "numerator": "6277095415362265436697745186475958135939360804917717982023",
+            "denominator": "6277101735386680763835789423207666416102355444464034512896",
+            "decimal": "0.9999989931620225782730338257904593592881"
+          },
+          "upper": {
+            "numerator": "6277095415362265436697745186475958135939360804917717982029",
+            "denominator": "6277101735386680763835789423207666416102355444464034512896",
+            "decimal": "0.9999989931620225782730338257904593592881"
+          },
+          "midpoint": "0.9999989931620225782730338257904593592881",
+          "radius": "3.186206534476006443276389908096777119688e-58"
+        },
+        "axis_semantics": "closest-point float proposal; normalized float entries reinterpreted as exact binary rationals, then divided by Arb sqrt(axis dot axis); endpoint extrema decided by Arb"
+      },
+      "fillet": {
+        "construction": "minor circular arc of fixed radius tangent to the two variably trimmed incident edges",
+        "fillet_radius": {
+          "numerator": "497",
+          "denominator": "1000",
+          "fraction": "497/1000"
+        },
+        "trim_formula": "fillet_radius*tan(turn/2)",
+        "arc_length_formula": "fillet_radius*turn",
+        "all_edge_lengths_strictly_exceed": {
+          "numerator": "2",
+          "denominator": "5",
+          "fraction": "2/5"
+        },
+        "all_half_turn_cosines_strictly_exceed": {
+          "numerator": "199",
+          "denominator": "200",
+          "fraction": "199/200"
+        },
+        "trim_upper": {
+          "numerator": "51",
+          "denominator": "1000",
+          "fraction": "51/1000"
+        },
+        "carrier_assignment": "split each arc at its midpoint; assign each half to its incident edge",
+        "carrier_displacement_upper": {
+          "numerator": "497",
+          "denominator": "200000",
+          "fraction": "497/200000"
+        },
+        "nonlocal_gap_after_2displacement_lower": {
+          "numerator": "99493",
+          "denominator": "100000",
+          "fraction": "99493/100000"
+        },
+        "curvature_radius_lower": {
+          "numerator": "497",
+          "denominator": "1000",
+          "fraction": "497/1000"
+        },
+        "local_tangent_dot_lower": {
+          "numerator": "1",
+          "denominator": "10",
+          "fraction": "1/10"
+        },
+        "local_tangent_separation": 7,
+        "local_tangent_checks": 4032
+      },
+      "polygon_length_upper": {
+        "arb": "[358.0538481096452537136206806356932652388 +/- 4.76e-38]",
+        "lower": {
+          "numerator": "4389727404943228960550126799031930338248750873084407276045",
+          "denominator": "12259964326927110866866776217202473468949912977468817408",
+          "decimal": "358.0538481096452537136206806356932652388"
+        },
+        "upper": {
+          "numerator": "4389727404943228960550126799031930338248750873084407276647",
+          "denominator": "12259964326927110866866776217202473468949912977468817408",
+          "decimal": "358.0538481096452537136206806356932652388"
+        },
+        "midpoint": "358.0538481096452537136206806356932652388",
+        "radius": "2.452537215314579179151452541082432230065e-53"
+      },
+      "rounded_length_upper": {
+        "arb": "[357.9875583861295645216549503349748069031 +/- 4.05e-39]",
+        "lower": {
+          "numerator": "548614336912210593729036273775430783936790776596173417321",
+          "denominator": "1532495540865888858358347027150309183618739122183602176",
+          "decimal": "357.9875583861295645216549503349748069031"
+        },
+        "upper": {
+          "numerator": "2194457347648842374916145095101723135747163106384693670209",
+          "denominator": "6129982163463555433433388108601236734474956488734408704",
+          "decimal": "357.9875583861295645216549503349748069031"
+        },
+        "midpoint": "357.9875583861295645216549503349748069031",
+        "radius": "7.543238229255822293872066896565186268211e-53"
+      },
+      "tube_radius_lower": {
+        "numerator": "497",
+        "denominator": "1000",
+        "fraction": "497/1000"
+      },
+      "smooth_ropelength_upper": {
+        "arb": "[720.2968981612264879711367209959251647950 +/- 2.21e-38]",
+        "lower": {
+          "numerator": "2207703569063221705147027258653645005781854231775345743745",
+          "denominator": "3064991081731777716716694054300618367237478244367204352",
+          "decimal": "720.2968981612264879711367209959251647950"
+        },
+        "upper": {
+          "numerator": "1103851784531610852573513629326822502890927115887672872339",
+          "denominator": "1532495540865888858358347027150309183618739122183602176",
+          "decimal": "720.2968981612264879711367209959251647950"
+        },
+        "midpoint": "720.2968981612264879711367209959251647950",
+        "radius": "1.520563103680050120712035831305388222176e-52"
+      },
+      "thickness_limiting_bound": "fillet curvature radius 497/1000; half the post-displacement nonlocal gap exceeds this radius",
+      "scope": "explicit C1,1 fillet representative; no global optimum or novelty claim"
+    },
+    {
+      "seed": 3141,
+      "status": "PASS",
+      "source_final": "results/variable_pitch_20260912T224501767133Z/seed3141.rr/seed3141.final.vect",
+      "source_final_sha256": "245b621ee02215090507c1d60cd8fb957c079989492c6a1a5100f6263ad275fe",
+      "source_final_raw_sha256": "245b621ee02215090507c1d60cd8fb957c079989492c6a1a5100f6263ad275fe",
+      "topology_certificate": "results/topology_path_20260912T231158562188Z/seed3141.json",
+      "topology_certificate_sha256": "880b9aaa896e6f36314b9ffd7d9dcf537ec376a14acc4292e2075346d140c98c",
+      "topology_certificate_raw_sha256": "880b9aaa896e6f36314b9ffd7d9dcf537ec376a14acc4292e2075346d140c98c",
+      "topology_claim": "Stored initial and final closed polygons have the analytic full-twist type T(12,12), up to common mirror. Certificate follows an explicit alternative isotopy, not the actual Ridgerunner trajectory. No smooth reach or ropelength bound.",
+      "component_count": 12,
+      "vertices_per_component": 48,
+      "nonlocal_edge_pairs_required": 162720,
+      "nonlocal_projection": {
+        "pairs_checked": 162720,
+        "failed_pairs": 0,
+        "required_lower_bound": {
+          "numerator": "9999",
+          "denominator": "10000",
+          "fraction": "9999/10000"
+        },
+        "minimum_observed_gap": {
+          "arb": "[0.9999998651819596594756888620476772144160 +/- 3.60e-41]",
+          "lower": {
+            "numerator": "3138550444560062890449551175884552043182851179102232290371",
+            "denominator": "3138550867693340381917894711603833208051177722232017256448",
+            "decimal": "0.9999998651819596594756888620476772144160"
+          },
+          "upper": {
+            "numerator": "1569275222280031445224775587942276021591425589551116145187",
+            "denominator": "1569275433846670190958947355801916604025588861116008628224",
+            "decimal": "0.9999998651819596594756888620476772144160"
+          },
+          "midpoint": "0.9999998651819596594756888620476772144160",
+          "radius": "3.186207923202789260646956726058459043125e-58"
+        },
+        "axis_semantics": "closest-point float proposal; normalized float entries reinterpreted as exact binary rationals, then divided by Arb sqrt(axis dot axis); endpoint extrema decided by Arb"
+      },
+      "fillet": {
+        "construction": "minor circular arc of fixed radius tangent to the two variably trimmed incident edges",
+        "fillet_radius": {
+          "numerator": "497",
+          "denominator": "1000",
+          "fraction": "497/1000"
+        },
+        "trim_formula": "fillet_radius*tan(turn/2)",
+        "arc_length_formula": "fillet_radius*turn",
+        "all_edge_lengths_strictly_exceed": {
+          "numerator": "2",
+          "denominator": "5",
+          "fraction": "2/5"
+        },
+        "all_half_turn_cosines_strictly_exceed": {
+          "numerator": "199",
+          "denominator": "200",
+          "fraction": "199/200"
+        },
+        "trim_upper": {
+          "numerator": "51",
+          "denominator": "1000",
+          "fraction": "51/1000"
+        },
+        "carrier_assignment": "split each arc at its midpoint; assign each half to its incident edge",
+        "carrier_displacement_upper": {
+          "numerator": "497",
+          "denominator": "200000",
+          "fraction": "497/200000"
+        },
+        "nonlocal_gap_after_2displacement_lower": {
+          "numerator": "99493",
+          "denominator": "100000",
+          "fraction": "99493/100000"
+        },
+        "curvature_radius_lower": {
+          "numerator": "497",
+          "denominator": "1000",
+          "fraction": "497/1000"
+        },
+        "local_tangent_dot_lower": {
+          "numerator": "1",
+          "denominator": "10",
+          "fraction": "1/10"
+        },
+        "local_tangent_separation": 7,
+        "local_tangent_checks": 4032
+      },
+      "polygon_length_upper": {
+        "arb": "[373.4396165601766771012496552582182796962 +/- 3.86e-39]",
+        "lower": {
+          "numerator": "4578356377289104820150043781901468472602913628506209038993",
+          "denominator": "12259964326927110866866776217202473468949912977468817408",
+          "decimal": "373.4396165601766771012496552582182796962"
+        },
+        "upper": {
+          "numerator": "4578356377289104820150043781901468472602913628506209039611",
+          "denominator": "12259964326927110866866776217202473468949912977468817408",
+          "decimal": "373.4396165601766771012496552582182796962"
+        },
+        "midpoint": "373.4396165601766771012496552582182796962",
+        "radius": "2.513245642499141565251604542742042517853e-53"
+      },
+      "rounded_length_upper": {
+        "arb": "[373.3732750035258349517626053086075770980 +/- 3.23e-38]",
+        "lower": {
+          "numerator": "286096439510698292586336221044493986267054221094314115951",
+          "denominator": "766247770432944429179173513575154591809369561091801088",
+          "decimal": "373.3732750035258349517626053086075770980"
+        },
+        "upper": {
+          "numerator": "71524109877674573146584055261123496566763555273578529017",
+          "denominator": "191561942608236107294793378393788647952342390272950272",
+          "decimal": "373.3732750035258349517626053086075770980"
+        },
+        "midpoint": "373.3732750035258349517626053086075770980",
+        "radius": "7.631626943436459480005894619304253271240e-53"
+      },
+      "tube_radius_lower": {
+        "numerator": "497",
+        "denominator": "1000",
+        "fraction": "497/1000"
+      },
+      "smooth_ropelength_upper": {
+        "arb": "[751.2540744537743157983151012245625293722 +/- 3.15e-38]",
+        "lower": {
+          "numerator": "1151293519157739607993304712452692097654141734785972297589",
+          "denominator": "1532495540865888858358347027150309183618739122183602176",
+          "decimal": "751.2540744537743157983151012245625293722"
+        },
+        "upper": {
+          "numerator": "1151293519157739607993304712452692097654141734785972298061",
+          "denominator": "1532495540865888858358347027150309183618739122183602176",
+          "decimal": "751.2540744537743157983151012245625293722"
+        },
+        "midpoint": "751.2540744537743157983151012245625293722",
+        "radius": "1.538397440916875836243434522295034932383e-52"
+      },
+      "thickness_limiting_bound": "fillet curvature radius 497/1000; half the post-displacement nonlocal gap exceeds this radius",
+      "scope": "explicit C1,1 fillet representative; no global optimum or novelty claim"
+    }
+  ],
+  "precision_bits": 192,
+  "source_search": "results/variable_pitch_20260912T224501767133Z",
+  "topology_bundle": "results/topology_path_20260912T231158562188Z",
+  "proof": "proofs/SMOOTH_ENDPOINTS.md",
+  "script_sha256": "40f4dae71346f84c822dc233e8e139d53821cab57f41bf7f2813d74b31fb732e",
+  "script_raw_sha256": "40f4dae71346f84c822dc233e8e139d53821cab57f41bf7f2813d74b31fb732e"
+}

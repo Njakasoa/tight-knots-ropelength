@@ -1,0 +1,3 @@
+# These files are raw process outputs covered by the replay manifest.
+publication_replay_trajectory_20261130/** -text
+publication_replay_trajectory_20261130/*.log whitespace=-blank-at-eol,-blank-at-eof
