@@ -37,7 +37,12 @@ and $4\pi+6$. [Finite packing theorem](proofs/THEOREM_014.md) ·
 [Boundary collar](proofs/THEOREM_021.md) · [Passage disks](proofs/THEOREM_027.md) · [Exactness at 147 and 151](proofs/THEOREM_028.md) · [Large-count proof](proofs/THEOREM_025.md) · [Manuscript supplement](publication/build/component-packing.pdf).
 For every positive count, allowing a spatial component can save less
 than $46\pi$ in length compared with the planar minimum. [Weighted curvature and area bound](proofs/WEIGHTED_STABLE_CURVATURE.md).
-The first unresolved multiplicity is **149**. At 147 and 151, measuring
+The first unresolved multiplicity is **149**. The possible spatial saving
+is below **0.11827** there and **0.07666** at 150. At 150 a rational
+planar packing beats the best single triangular lattice by more than
+**0.00558** in center-hull perimeter.
+[Exact lattice optima and the free-center packing](proofs/TRIANGULAR_WITNESSES_149_150.md).
+At 147 and 151, measuring
 the variation of the offset on the two sides of a common point gives a
 strict lower bound on the area missed by linked tubes together with
 the isoperimetric deficit. At 143 the proof combines the

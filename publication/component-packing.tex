@@ -754,11 +754,16 @@ $1.252$ and $1.29428$. The lower budget $1.295$ proves $I_n=T_n$
 at both counts. \lab{proofs/THEOREM_028.md}{Phase localization, integrated
 area and packing witnesses}.
 
+At 149 and 150, width enumeration and an odd-corner estimate give exact
+spacing-two lattice center perimeters $46+18\sqrt3$ and $34+22\sqrt3+2\sqrt7$.
+A rational 150-site packing of perimeter below $77.39104$ improves on the
+second by more than $0.00558$. The possible spatial savings are below
+$0.11827$ and $0.07666$ respectively.
+\lab{proofs/TRIANGULAR_WITNESSES_149_150.md}{Lattice optimization and witnesses}.
+
 \section{Reproduction and scope}
-From the repository root, run each entry below after
-\texttt{python experiments/}, for example
-\texttt{python experiments/certify\_fourier\_phases.py}.
-The scripts check the numerical thresholds and the planar packing witnesses.
+Run each entry from the repository root with the prefix
+\texttt{python experiments/} to check the thresholds and planar witnesses.
 \begingroup\small\renewcommand{\baselinestretch}{0.94}\selectfont
 \begin{verbatim}
 certify_whitney_packing.py         certify_signed_collar_packing.py
@@ -772,7 +777,7 @@ certify_eventual_packing.py        certify_short_generators.py
 certify_lattice_92.py              certify_three_passages.py
 certify_collar_counts.py           certify_fourier_phases.py
 certify_collar_off_lattice.py      certify_bilateral_windows.py
-certify_dyadic_packing.py
+certify_dyadic_packing.py          certify_lattice_149_150.py
 \end{verbatim}
 \endgroup
 The remaining unrestricted counts lie in $[149,10^{12})$, with 151 settled.

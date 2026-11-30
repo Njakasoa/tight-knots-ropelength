@@ -22,6 +22,15 @@ The feasible 151-site center hull has budget below $1.29428$.
 The same budget $1.295$ holds for every $n\ge147$ by subdividing the
 radius of the comparison circle. [Theorem 028](proofs/THEOREM_028.md).
 
+At 149 and 150 the exact least center-hull perimeters on the triangular
+lattice of spacing two are $46+18\sqrt3$ and $34+22\sqrt3+2\sqrt7$.
+They exceed the current test by $0.11826096\ldots$ and $0.08223292\ldots$.
+At 150 a rational free-center packing has center perimeter below
+$77.39104$, strictly below the best lattice value. The possible spatial
+savings are below $0.11827$ at 149 and $0.07666$ at 150.
+[Lattice proof](proofs/TRIANGULAR_WITNESSES_149_150.md) ·
+[Width enumeration and witnesses](experiments/certify_lattice_149_150.py).
+
 At 145 and 148 the proof counts overlapping disks about passages through the
 linked cores. Integration on the nearest-center cells and a degree estimate
 on an enlarged disk give a tube deficit of at least $0.98$ for a hypothetical

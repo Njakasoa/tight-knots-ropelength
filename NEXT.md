@@ -59,7 +59,9 @@ Useful next questions, not conclusions of the present results:
    the losses of overlapping passage disks and the angular excess of the cap.
    [Theorem 028](proofs/THEOREM_028.md) adds 147 and 151 by measuring the
    Fourier variation on the two sides of a common point. The first
-   uncovered count is 149. Extending the count to larger excess area requires
+   uncovered counts are 149 and 150. The [exact single-lattice minima](proofs/TRIANGULAR_WITNESSES_149_150.md)
+   exceed the new test at both counts. At 150 the rational free-center
+   improvement leaves a gap below $0.07666$. Extending the count to larger excess area requires
    stronger control of interacting clusters, uncovered rays, or the
    planar comparison perimeter. For counts from 326 onward, Oler's
    inequality excludes all witnesses for the original collar test
