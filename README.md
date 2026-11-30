@@ -51,6 +51,11 @@ The [local manuscript PDF](publication/build/main.pdf) and its
 has occurred. The independently reviewed first block correction selects
 c*=sqrt(a/d)≈0.422785 within its specified asymptotic grammar.
 
+Allowing different block sizes improves the first correction by
+**13.288% to 13.897%** relative to the best uniform blocks. The limit
+is sharp over every ordered partition of a fixed shell count.
+[Theorem 009 and finite certificate](claims/CLAIM-0009.md).
+
 [Theorem 004](proofs/THEOREM_004.md) compares two constructions of the same
 link. For every sufficiently large integer $M$, choosing $c_*$ gives a
 strictly shorter unit-thickness representative of $T(M,M)$ than choosing

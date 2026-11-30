@@ -108,6 +108,14 @@ the analytic expansion explains it. All1024 population floors forT1024,b13
 are independently certified, giving4,976,348 components. Finite searched
 lengths are kept separate from the asymptotic certificate.
 
+In a separate optimization at fixed shell count $T$, the smallest
+normalized length over all ordered block partitions is
+$\alpha_2(1+\mathcal C_*/\sqrt T+o(T^{-1/2}))$. The correction is
+13.288% to 13.897% smaller than for the best uniform block size. At
+$T=12$, exact floor comparisons and interval lengths give a unique
+winner among 2,048 partitions, with 794 components.
+[Theorem 009](proofs/NONUNIFORM_BLOCKS.md) · [Certificates](claims/CLAIM-0009.md).
+
 ## Shorter links at equal component count
 
 For every sufficiently large integer $M$, the optimized uniform-block
