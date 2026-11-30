@@ -41,9 +41,11 @@ Useful next questions, not conclusions of the present results:
    for the remaining multiplicities of arbitrary components with repeated linking.
    [Theorem 015](proofs/THEOREM_015.md) proves equality of the unrestricted
    minimum to the planar value for every count through 88 and also 90 and 96.
-   The first uncovered count is 89. For large counts, the upper estimate
-   on the original visual criterion in [Theorem 014](proofs/THEOREM_014.md)
-   identifies a limitation of that estimate.
+   [Theorem 019](proofs/THEOREM_019.md) adds 89, 91, 94, 95 and 102.
+   The first uncovered count is 92. From 424 on, even the exact angular
+   minimum for the current cone multiplier cannot certify the law against
+   any planar hull, including an optimal one. Theorem 019 proves this
+   limitation analytically.
    The leading coefficient
    is settled by [Theorem 010](proofs/THEOREM_010.md). [Theorem 013](proofs/THEOREM_013.md)
    reduces the additive error to $O(\log(2+n))$ for arbitrary shapes.
@@ -61,6 +63,12 @@ Useful next questions, not conclusions of the present results:
    For polygons, every generic diagram and every complete splitting of it
    must use a chord meeting the open unit tube of a repeated filament.
    [Short crossing chords and exact slab law](proofs/SHORT_CROSSING_DIAGRAMS.md).
+   Its radial version shows that the component must also have radial
+   spread greater than $2\sqrt3$ about every center.
+   [Spherical shells](proofs/SPHERICAL_SHELL_MULTIPLICITY.md).
+   Bounded additive length excess permits both minimum widths to diverge,
+   even with a simple projection. Thus circle stability alone does not
+   supply a thin shell. [Explicit family](proofs/NEAR_MINIMIZERS_OUTSIDE_SHELLS.md).
    The general flat cone can have nonembedded
    patches inside the other tubes. [Curvature criterion](proofs/LOW_CURVATURE_MULTIPLICITY.md) ·
    [Slab bound](proofs/NEAR_PLANAR_MULTIPLICITY.md) ·

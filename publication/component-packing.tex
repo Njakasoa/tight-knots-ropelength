@@ -15,9 +15,9 @@
 Consider a component linked a total of $n$ times with the rest of a link
 of unit tube radius. Several turns may come from one filament. We give
 a finite criterion under which its shortest length equals the planar
-packing value $2\pi+P_n$. We prove equality for every $1\le n\le88$
-and also for $n=90,96$. If the measured component lies in a slab of
-width $2\sqrt3$, the equality holds for every $n$, even with crossings
+packing value $2\pi+P_n$. We prove equality for every $1\le n\le91$
+and also for $n=94,95,96,102$. If the measured component lies in a slab
+or a spherical shell of thickness $2\sqrt3$, equality holds for every $n$, even with crossings
 in the projection. For all $n$, the difference between the unrestricted minimum
 length and $\sqrt{8\pi\sqrt3\,n}$ is bounded by an explicit constant
 independent of $n$. We also localize a possible failure of equality
@@ -381,7 +381,29 @@ A planar component attains the slab-class minimum when $W\le2\sqrt3$.
 An \lab{proofs/SLAB_TREFOIL.md}{explicit unit-reach trefoil} has width
 three. The \lab{proofs/SHORT_CROSSING_DIAGRAMS.md}{full diagram proof}
 also permits taller chords whenever the chosen seams clear the repeated
-filaments. The optimal width threshold is unknown.
+filaments. The same argument applies in a spherical shell of radial
+thickness $W$. Resolve the diagram along rays from the center and
+triangulate one side of each simple spherical shadow before lifting its
+faces to ordinary flat triangles.
+\lab{proofs/SPHERICAL_SHELL_MULTIPLICITY.md}{Radial construction and approximation}.
+The optimal width threshold is unknown.
+
+\section{Further unrestricted counts (Theorem 019)}
+In the tangent-clearance calculation put $w=\tanh u$, $a=\tanh\alpha$
+and $z=\sqrt{1-a^2}$. The base angular cost divided by $z$ is
+$\cosh(u-\alpha)$. Write $\delta(w)=\sqrt{3+w^2}-w-1=k(w)(1-w^2)$,
+and put
+\[
+ S=\frac{2k(a)}{R}\left(1-\frac{1+\delta(a)/2}{r}\right).
+\]
+For $2<r<R$ the radial integrand is at least $z(1+aS-S^2/2)$.
+For $R\ge16$ the quadratic loss can be reduced using the derivative of
+$\tanh$ on $\alpha-1/4\le u\le\alpha$. For example, at $n=89$ an
+explicit lattice hull has center perimeter $36+10\sqrt3+2\sqrt7$.
+The strict integral comparison holds for every radius $R\ge4$. Repeating
+the directed check for the other hulls gives the equality at
+$n=89,91,94,95,102$. The \lab{proofs/THEOREM_019.md}{full pointwise proof}
+includes the angles for which the tangent correction cannot be applied.
 
 \section{An effective large-count estimate (Theorem 013)}
 A dyadic construction yields useful finite thresholds. To apply it,
@@ -423,17 +445,23 @@ python experiments/certify_tangent_packing.py
 python experiments/certify_bounded_packing.py
 python experiments/certify_focal_cylinder.py
 python experiments/certify_short_crossings.py
+python experiments/certify_sharp_tangent.py
 \end{verbatim}
 For all $n$ the integral estimate also gives
 $L\ge\min\{T_n,\,2\pi(1+\sqrt n)+4\}$. Conversely, setting
 $R=2\sqrt n$ gives $B_n\le6\pi+2\pi\sqrt n$ for $n\ge4$.
 Since $T_n/\sqrt n\to\kappa>2\pi$, the basic criterion of Theorem 014
-stops certifying exactness for all sufficiently large $n$. Theorem 016
+stops certifying exactness for all sufficiently large $n$. Even the
+exact angular minimum with the tangent correction and multiplier $2/R$
+cannot certify any count $n\ge424$ by comparison with a packing hull,
+as shown in \lab{proofs/THEOREM_019.md}{Theorem 019}. Theorem 016
 bounds the possible gain from a nonplanar component uniformly in $n$.
 The exact value at every multiplicity and the optimal total length when
 all filaments are minimized remain open.
 
-\begin{thebibliography}{9}
+\enlargethispage{2\baselineskip}
+\small
+\begin{thebibliography}{9}\setlength{\itemsep}{1pt}
 \bibitem{cks} J. Cantarella, R. Kusner and J. M. Sullivan,
 \href{https://arxiv.org/abs/math/0103224}{On the minimum ropelength of
 knots and links}, \emph{Invent. Math.} 150 (2002), 257--286.

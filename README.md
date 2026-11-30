@@ -28,19 +28,20 @@ already gives a finite upper bound of **10.30**.
 [Underfilled stadium construction](proofs/STADIUM_RECOVERY.md) ·
 [Circular optimum](proofs/THEOREM_007.md) · [Finite thresholds](proofs/STADIUM_FINITE.md).
 
-For every multiplicity **1 through 88**, and also **90 and 96**, the
+For every multiplicity **1 through 91**, and also **94, 95, 96 and 102**, the
 minimum length of one component of arbitrary shape is exactly $2\pi+P_n$.
 A planar component realizes it even when all turns link the same other
 filament. In particular the minima for two and three turns are $4\pi+4$
 and $4\pi+6$. [Finite packing theorem](proofs/THEOREM_014.md) ·
-[Tangent clearance and extended range](proofs/THEOREM_015.md) · [Manuscript supplement](publication/build/component-packing.pdf).
+[Hyperbolic estimate and latest finite range](proofs/THEOREM_019.md) · [Manuscript supplement](publication/build/component-packing.pdf).
 
 **Exact for every number of turns in a slab.** If the measured component
 fits between parallel planes at most $2\sqrt3$ apart, the minimum over
 that class is $2\pi+P_n$ for every $n$. The other filaments are free to
 leave the slab. The lower bound allows knotted components and arbitrary
 crossings in the projection. [Diagram proof](proofs/SHORT_CROSSING_DIAGRAMS.md) ·
-[Unit-reach trefoil of width three](proofs/SLAB_TREFOIL.md).
+[Unit-reach trefoil of width three](proofs/SLAB_TREFOIL.md) ·
+[Extension to spherical shells](proofs/SPHERICAL_SHELL_MULTIPLICITY.md).
 
 For a planar component with total absolute linking multiplicity $n$, the
 minimum component length is $2\pi+P_n$, where $P_n$ is the least

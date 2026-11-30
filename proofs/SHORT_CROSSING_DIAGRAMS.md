@@ -14,7 +14,7 @@ More generally, for every total slab width $0\le W<4$,
 $$
  L\ \ge\ 4\pi+\min\{1,\sqrt{4-W^2/4}\}\,(P_n-2\pi).             \tag{W}
 $$
-The coefficient is one through the endpoint $W=2\sqrt3$. The diagram criterion below uses only the clearance of the chosen crossing chords from components carrying repeated linking. An [explicit unit-reach trefoil](SLAB_TREFOIL.md) has width three and three crossings in this projection.
+The coefficient is one through the endpoint $W=2\sqrt3$. The diagram criterion below uses only the clearance of the chosen crossing chords from components carrying repeated linking. An [explicit unit-reach trefoil](SLAB_TREFOIL.md) has width three and three crossings in this projection. Resolving radial diagrams gives the same estimate for a [spherical shell of thickness $W$](SPHERICAL_SHELL_MULTIPLICITY.md).
 
 ## The polygonal criterion
 

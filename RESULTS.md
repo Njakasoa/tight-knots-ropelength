@@ -21,10 +21,12 @@ every turn. Splitting a projected diagram along crossing chords gives
 embedded disk pieces. Their intrinsic gluing retains the original
 boundary length. A path shorter than two between passages on a repeated
 filament cannot cross a chord of unit clearance. [Theorem 018](proofs/SHORT_CROSSING_DIAGRAMS.md) ·
-[Trefoil and reach verification](proofs/SLAB_TREFOIL.md).
+[Trefoil and reach verification](proofs/SLAB_TREFOIL.md). The same bound
+holds for a radial shell of thickness at most $2\sqrt3$ about any center.
+[Spherical diagram proof](proofs/SPHERICAL_SHELL_MULTIPLICITY.md).
 
 At unit tube radius the exact minimum for any component shape is
-$2\pi+P_n$ for each $1\le n\le88$ and for $n=90,96$. A bound on the
+$2\pi+P_n$ for each $1\le n\le91$ and for $n=94,95,96,102$. A bound on the
 angular length of the component as seen from each boundary point
 excludes interior contact of its Plateau disk with the boundary.
 The branched cover then counts the turns of a single other filament
@@ -34,7 +36,8 @@ reduction to a planar packing problem. A lattice witness bounds the
 planar optimum from above during the proof. Using the tangent at the far
 end of each cone segment reduces its area available to other tubes and
 extends the range from Theorem 014. [Theorem 014](proofs/THEOREM_014.md) ·
-[Extended range and certificate](proofs/THEOREM_015.md) · [Supplement](publication/build/component-packing.pdf).
+[Theorem 015](proofs/THEOREM_015.md) ·
+[Hyperbolic gain and directed certificate](proofs/THEOREM_019.md) · [Supplement](publication/build/component-packing.pdf).
 
 For **every** $n$, the length infimum satisfies
 $\kappa\sqrt n-\kappa^2(912914)/2\le I_n\le\kappa\sqrt n+4\pi$,

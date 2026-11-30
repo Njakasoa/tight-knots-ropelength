@@ -122,3 +122,15 @@ Reassembling the intrinsic disks keeps full clearance at the original
 boundary. Internal chords need only avoid the open unit tubes of the
 repeated filaments. This gives equality up to total width $2\sqrt3$,
 including knotted components. Optimality of the threshold is open.
+
+The [radial version](proofs/SPHERICAL_SHELL_MULTIPLICITY.md) uses the
+classical triangulation of a spatial polygon with a simple spherical
+projection to extend the width bound to spherical shells.
+[Barequet, Dickerson and Eppstein](https://doi.org/10.1016/S0925-7721(98)00005-4).
+
+[Theorem 019](proofs/THEOREM_019.md) refines the tangent comparison of
+Theorem 015. The hyperbolic change of variable gives an analytic lower
+bound at every angle. It closes five previously uncovered counts. The
+certificate supplies upper bounds on planar packing perimeters, and
+the unrestricted equality does not require the lattice witnesses to
+minimize those perimeters.
