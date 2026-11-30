@@ -55,6 +55,14 @@ $$
 
 In brief, the regular developed tangent turns through $V+\pi$. Its inward offset has length $L-t(V+\pi)$ and connects the endpoints of the clockwise fan arc of angle $\beta$ and radius $t$. Closing the regular offset by its straight planar chord adds at most $2t|\sin(\beta/2)|$ in length. Its **signed** area is that of the remaining parameter disk plus $t^2(\beta-\sin\beta)/2$, by the polar area formula. The signed isoperimetric inequality for arbitrary closed planar paths applies even if the development overlaps. Both $\beta-2|\sin(\beta/2)|$ and $\beta-\sin\beta$ are at least $2\pi$ when $\beta\ge2\pi$. Letting $t$ increase to one proves (1).
 
+## The unrestricted law through 141
+
+The lattice witnesses below settle every count through 141 except 140.
+At 140, a [two-for-one insertion on a boundary row](EDGE_INSERTION_CENTERS.md)
+gives a hull of perimeter below $74.542<2\pi\sqrt{141}$.
+A [second, rational witness](FREE_CENTER_COLLAR_WITNESSES.md) certifies the
+same count. Thus the equality $I_n=T_n$ holds for every $1\le n\le141$.
+
 ## Which counts can the triangular lattice certify?
 
 The spacing-two triangular lattice has a witness satisfying $p\le2\pi\sqrt{n+1}$ exactly at

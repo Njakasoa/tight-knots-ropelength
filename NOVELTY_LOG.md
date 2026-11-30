@@ -145,7 +145,7 @@ for inserting one disk. The finite interval of unresolved counts begins
 at 92. This comparison records progress within the lab. Independent
 expert review and an assessment of priority remain open.
 
-### A visual-cone collar and the first gap at 140
+### A visual-cone collar and the first triangular-lattice gap
 
 [Theorem 021](proofs/THEOREM_021.md) uses the original curve's unit
 reach to keep an entire intrinsic collar embedded. The signed area of
@@ -154,3 +154,12 @@ criterion than the earlier endpoint estimate at 92. The triangular
 lattice now certifies all integers through 139 and also 141. The
 [convex-patch degree bound](proofs/CONVEX_TUBE_PATCHES.md) counts
 separated disks under a separate geometric hypothesis for every degree.
+
+### Closing the gap at 140 with free centers
+
+On a boundary row of the 139-site packing, replace the middle of three
+consecutive sites by two centers. This gives a 140-center perimeter below
+74.542. A separate rational witness, obtained by optimizing a circular
+packing for the hull-perimeter objective, passes an exact integer
+verification. Together with the lattice cases these prove the component
+law for all counts through 141. [Local construction](proofs/EDGE_INSERTION_CENTERS.md) · [Rational witness and source data](proofs/FREE_CENTER_COLLAR_WITNESSES.md).

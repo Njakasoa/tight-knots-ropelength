@@ -15,8 +15,8 @@
 Consider a component linked a total of $n$ times with the rest of a link
 of unit tube radius. Several turns may come from one filament. We give
 a finite criterion under which its shortest length equals the planar
-packing value $2\pi+P_n$. We prove equality for every $n\ge10^{200}$,
-every $1\le n\le139$, and $n=141$.
+packing value $2\pi+P_n$. We prove equality for every $1\le n\le141$
+and every $n\ge10^{200}$.
 If the measured component lies in a slab
 or a spherical shell of thickness $2\sqrt3$, equality holds for every $n$, even with crossings
 in the projection. For all $n$, the difference between the unrestricted minimum
@@ -491,8 +491,10 @@ $2t|\sin(\beta/2)|$ in length. Signed planar isoperimetry, $\beta\ge2\pi$
 and $t\uparrow1$ yield $L\ge4\pi+2\pi\sqrt{n+1}$.
 When all visual angles are below $3\pi$, Theorem 014 gives $L\ge T_n$.
 Thus a two-separated planar center hull of perimeter at most
-$2\pi\sqrt{n+1}$ certifies equality. The lattice certificate establishes
-it for every $1\le n\le139$ and also for $n=141$.
+$2\pi\sqrt{n+1}$ certifies equality. A triangular lattice certifies every
+count through 141 except 140. At 140, replacing one boundary site by
+two free centers gives a hull of perimeter less than $74.542<2\pi\sqrt{141}$.
+\lab{proofs/EDGE_INSERTION_CENTERS.md}{Insertion proof}.
 \lab{proofs/CONE_COLLAR_AREA.md}{Offset and area identities}.
 
 \section{Reproduction and scope}
@@ -510,14 +512,14 @@ python experiments/certify_sharp_tangent.py
 python experiments/certify_eventual_packing.py
 python experiments/certify_lattice_92.py
 python experiments/certify_collar_counts.py
+python experiments/certify_collar_off_lattice.py
 \end{verbatim}
-The remaining unrestricted counts form a finite set in $[140,10^{200})$.
-At its first member, 140, every triangular-lattice hull misses the collar
-budget by at least $0.00331893$. At 92 the best lattice perimeter
-$32+16\sqrt3$ passes the collar test despite failing the previous test
-at $R=97/5$. At each $n\ge326$, Oler's inequality excludes even
-off-lattice witnesses for the collar test. The total length when all
-filaments are minimized remains open.
+The remaining unrestricted counts form a finite set in $[142,10^{200})$.
+At 140 a second, rational packing clears the budget by at least
+$0.05885787$; every single triangular lattice misses it by at least
+$0.00331893$. At each $n\ge326$, Oler's inequality excludes all planar
+witnesses for this test. The total length when all filaments are minimized
+remains open.
 \lab{proofs/TRIANGULAR_WITNESS_92.md}{The 92-site enumeration} and
 \lab{proofs/THEOREM_021.md}{classification for the collar criterion}.
 

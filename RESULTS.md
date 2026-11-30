@@ -14,8 +14,8 @@ asymptotic fraction. Global optimality and publication priority remain open.
 
 ## Component length under repeated linking
 
-The exact unrestricted law holds at every count through **139** and
-also at **141**. At a boundary point with angular variation at least
+The exact unrestricted law holds at every count through **141**.
+At a boundary point with angular variation at least
 $3\pi$, develop its spanning cone and remove the inner collar of width
 one, understood as a limit from below. The linked tubes clear that
 collar. Closing the remaining boundary by a chord gives the alternative
@@ -24,6 +24,12 @@ existing visibility argument applies when the variation is below
 $3\pi$ everywhere. Thus any two-separated planar center hull of
 perimeter at most $2\pi\sqrt{n+1}$ certifies exactness.
 [Theorem 021](proofs/THEOREM_021.md) · [Count certificate](experiments/certify_collar_counts.py).
+
+At 140, a single triangular lattice exceeds the center-perimeter budget
+by at least 0.00331893. Replacing the midpoint of a boundary row of the
+139-site packing by two off-lattice centers gives a perimeter below
+74.542. A separate packing of 140 rational points clears the same budget
+by at least 0.05885787. [Boundary insertion](proofs/EDGE_INSERTION_CENTERS.md) · [Rational certificate](proofs/FREE_CENTER_COLLAR_WITNESSES.md).
 
 For every integer $n\ge10^{200}$ the unrestricted minimum is exactly
 $I_n=2\pi+P_n$. A sufficiently long competitor below the planar value
@@ -34,7 +40,7 @@ bounded number of separated passages. The cost of adding each missing
 unit disk to a planar packing is at most $9j^{-1/4}$ when it already
 contains $j$ disks. At the stated threshold that cost fits inside the
 length saving. Combined with the collar result, this leaves finitely many
-unresolved counts, starting at 140. [Theorem 020](proofs/THEOREM_020.md) · [Arithmetic replay](experiments/certify_eventual_packing.py).
+unresolved counts, starting at 142. [Theorem 020](proofs/THEOREM_020.md) · [Arithmetic replay](experiments/certify_eventual_packing.py).
 
 At 92 turns the least **center-hull** perimeter of 92 sites on one
 triangular lattice of spacing two is $32+16\sqrt3$. Enumeration reduces

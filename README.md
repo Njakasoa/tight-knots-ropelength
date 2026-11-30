@@ -28,14 +28,18 @@ already gives a finite upper bound of **10.30**.
 [Underfilled stadium construction](proofs/STADIUM_RECOVERY.md) ·
 [Circular optimum](proofs/THEOREM_007.md) · [Finite thresholds](proofs/STADIUM_FINITE.md).
 
-For every multiplicity **1 through 139**, for **141**,
+For every multiplicity **1 through 141**,
 and for **every integer $n\ge10^{200}$**, the
 minimum length of one component of arbitrary shape is exactly $2\pi+P_n$.
 A planar component realizes it even when all turns link the same other
 filament. In particular the minima for two and three turns are $4\pi+4$
 and $4\pi+6$. [Finite packing theorem](proofs/THEOREM_014.md) ·
 [Boundary collar and finite counts](proofs/THEOREM_021.md) · [Large-count proof](proofs/THEOREM_020.md) · [Manuscript supplement](publication/build/component-packing.pdf).
-The first unresolved multiplicity is 140. At 92 turns the new collar
+The first unresolved multiplicity is 142. At 140, replacing a lattice
+boundary point by a pair of centers puts the packing below the collar
+threshold. A second witness checks all 9,730 pair distances with integers.
+[Boundary insertion](proofs/EDGE_INSERTION_CENTERS.md) · [Rational witness](proofs/FREE_CENTER_COLLAR_WITNESSES.md).
+At 92 turns the new collar
 estimate certifies the same lattice hull that missed the earlier cone
 criterion. [The 92-site hull](proofs/TRIANGULAR_WITNESS_92.md).
 

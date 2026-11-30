@@ -44,7 +44,9 @@ Useful next questions, not conclusions of the present results:
    [Theorem 019](proofs/THEOREM_019.md) adds 89, 91, 94, 95 and 102.
    [Theorem 020](proofs/THEOREM_020.md) proves the unrestricted law for
    every $n\ge10^{200}$. [Theorem 021](proofs/THEOREM_021.md) proves
-   the law through 139 and at 141. The first uncovered count is 140.
+   the law through 141 using a [boundary insertion at 140](proofs/EDGE_INSERTION_CENTERS.md).
+   The first uncovered count is 142. For counts from 326 onward, Oler's
+   inequality rules out certifying the law by this planar perimeter test alone.
    The new angular collar overcomes the [former 92-site obstruction](proofs/TRIANGULAR_WITNESS_92.md).
    The [convex patch result](proofs/CONVEX_TUBE_PATCHES.md) reduces a
    further route to disk placement in nonconvex patches of higher charge.
