@@ -9,6 +9,14 @@
 | Lower bound for arbitrary embeddings of $T(M,M)$ | Klotz's polygonal correction to the Wegner bound improves finite counts. The published expression retains the leading coefficient $\sqrt{8\pi\sqrt3}$. The same preprint certifies a straight cylindrical capacity inequality and explicitly retains a toroidal non-overlap assumption in §5.2.3. [Preprint, §5](https://arxiv.org/html/2611.14234v1#S5) |
 | Upper bound for $T(M,M)$ in this lab | The stadium construction gives limsup below 10.26817 across all integers. The best circular-shell cost in Theorem 007 lies between 10.346 and 10.411 for its specified geometry. Restrictions on that class prevent carrying its lower bound over to arbitrary embeddings. [Stadium construction](proofs/THEOREM_006.md) · [Circular problem](proofs/THEOREM_007.md) |
 
+For $T(pQ,Q)$, Klotz explicitly identifies the obstacle to counting
+repeated passages as disjoint disks when $p>1$. The lab's Theorem 010
+recovers the full leading packing coefficient for such arbitrary
+embeddings. Its boundary error leaves the exact finite packing
+inequality open. This is a repository result with independent internal
+mathematical review. [Primary preprint](https://arxiv.org/html/2611.14234v1#S5.SS4) ·
+[Proof and finite error](proofs/THEOREM_010.md).
+
 For single knots the 9.9200 witness already lies below the lab's stadium
 coefficient. For the full-twist link family the verified upper and
 literature lower coefficients still differ by about 3.67. Assessing

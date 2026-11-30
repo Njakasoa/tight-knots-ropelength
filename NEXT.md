@@ -33,8 +33,9 @@ Useful next questions, not conclusions of the present results:
    and smooth-upper certificates; current blank fields are deliberate unknowns.
 7. Have a human domain expert assess contribution and authorship before any
    external publication or contact. Such external action needs user authorization.
-8. Determine whether multiplicity packing holds for arbitrary embeddings
-   of $T(pQ,Q)$ with $p>1$. It holds for components of total curvature
+8. Determine whether the exact finite inequality $L\ge2\pi+P_n$ holds
+   for arbitrary components with repeated linking. The leading coefficient
+   is settled by [Theorem 010](proofs/THEOREM_010.md). The finite law holds for components of total curvature
    at most $4\pi$ and in [one-bridge position](proofs/BRIDGE_MULTIPLICITY.md),
    with a quantitative variant for any component in a thin slab.
    The general flat cone can have nonembedded

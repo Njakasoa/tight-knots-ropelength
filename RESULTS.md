@@ -10,7 +10,19 @@ a sharp component-length bound under repeated linking. The broader research
 programme remains a source of follow-up questions; global optimality and
 publication priority have not been established.
 
-## A sharp length bound for one planar component
+## Component length under repeated linking
+
+At large multiplicity $n$ the infimum of the length of one component,
+over arbitrary shapes, is asymptotic to $\sqrt{8\pi\sqrt3}\sqrt n$.
+The constant is attained in the limit even if all $n$ turns link one
+other filament. This yields an unrestricted lower coefficient of
+$\sqrt{8\pi\sqrt3}\,p^{-1/4}$ for $T(pQ,Q)$ at fixed $p$. The proof
+counts signed passages through prisms on the triangular faces of a
+spanning chain. The boundary error is of lower order than the disk
+packing term. At $n\ge10^{16}$ it already proves $L>6.5\sqrt n$.
+[Theorem 010](proofs/THEOREM_010.md) · [Finite checks](claims/CLAIM-0010.md).
+
+### Exact finite result for a planar component
 
 When a planar filament $K$ is linked $n$ times in total, counted by
 absolute linking number per other filament, its attained minimum length

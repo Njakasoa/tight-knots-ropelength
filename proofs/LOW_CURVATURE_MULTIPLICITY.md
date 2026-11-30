@@ -74,8 +74,8 @@ $[pQ(Q-1)]^{3/4}$ is at least $\sqrt{8\pi\sqrt3}\,p^{-1/4}$,
 using the leading Wegner disk-area estimate and planar isoperimetry.
 The unrestricted CKS linking-number inequality gives
 $2\pi p^{-1/4}$ by this calculation. The curvature condition selects
-representatives; the implication for the unrestricted infimum at $p>1$
-remains open. [CKS, Theorem 11](https://arxiv.org/pdf/math/0103224#page=12) ·
+representatives. [Theorem 010](THEOREM_010.md) recovers the leading
+coefficient for every embedding. [CKS, Theorem 11](https://arxiv.org/pdf/math/0103224#page=12) ·
 [Klotz, §5.4, leading disk-area term](https://arxiv.org/html/2611.14234v1#S5.SS4).
 
 For every $p,Q$ the hypothesis admits actual nonplanar torus-link

@@ -38,6 +38,13 @@ component. [Planar-component theorem](proofs/THEOREM_008.md) ·
 [Total-curvature extension](proofs/LOW_CURVATURE_MULTIPLICITY.md) ·
 [Bridge-position proof](proofs/BRIDGE_MULTIPLICITY.md).
 
+For a component of **arbitrary shape**, the least possible length at
+multiplicity $n$ is asymptotic to $\sqrt{8\pi\sqrt3}\,\sqrt n$ as
+$n\to\infty$, even when all turns link a single other filament. Thus
+the lower coefficient for $T(pQ,Q)$ is at least
+$\sqrt{8\pi\sqrt3}\,p^{-1/4}$ without a shape assumption.
+[Theorem 010](proofs/THEOREM_010.md) · [Finite thresholds](claims/CLAIM-0010.md).
+
 The preceding variable-pitch circular construction has coefficient approximately 10.44450.
 It also gives an explicit finite link below 10.5 in the same normalization.
 [Theorem 005](proofs/THEOREM_005.md) · [Verification](claims/CLAIM-0005.md).
