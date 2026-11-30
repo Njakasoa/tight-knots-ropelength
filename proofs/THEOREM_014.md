@@ -27,6 +27,14 @@ $1\le n\le75$** and also for **$n=79,85$**. It suffices to bound
 the planar packing perimeter from above to prove this equality. Numerical
 values of the optimal planar perimeters are a separate optimization problem.
 
+For a torus link $T(pQ,Q)$ each of its $Q$ components has multiplicity
+$p(Q-1)$. If that integer is one of the 77 certified counts, summation
+gives the unrestricted total lower bound
+$\operatorname{Rop}(T(pQ,Q))\ge Q(2\pi+P_{p(Q-1)})$. In particular
+$T(4,2)$ has total length at least $8\pi+8$ at unit reach, and $T(6,3)$
+has total length at least $12\pi+24$. Simultaneous attainment of the
+individual minima is a separate question.
+
 ## How much of the boundary can one see from a boundary point?
 
 First suppose the centerlines are smooth. Fix $q\in K$ and, along one
