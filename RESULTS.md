@@ -14,13 +14,20 @@ asymptotic fraction. Global optimality and publication priority remain open.
 
 ## Component length under repeated linking
 
-The exact unrestricted law holds at every count through **146** and at **148**.
+The exact unrestricted law holds at every count through **148** and at **151**.
+At 147 and 151 the two sides of the developed offset share a single
+Fourier deficit. An estimate for their increments from a common point
+excludes a strict competitor with total area budget at most $1.295$.
+The feasible 151-site center hull has budget below $1.29428$.
+The same budget $1.295$ holds for every $n\ge147$ by subdividing the
+radius of the comparison circle. [Theorem 028](proofs/THEOREM_028.md).
+
 At 145 and 148 the proof counts overlapping disks about passages through the
 linked cores. Integration on the nearest-center cells and a degree estimate
 on an enlarged disk give a tube deficit of at least $0.98$ for a hypothetical
 strict competitor with total budget at most $1.1$. The capped cone also bounds
 its angular excess. The two estimates together close the length comparison
-at both counts. At 147 the possible spatial saving is below $0.01374$.
+at both counts.
 [Theorem 027](proofs/THEOREM_027.md) · [Arithmetic certificate](experiments/certify_three_passages.py).
 
 At 142 and 144, a pair of nearby passages forces a calculable loss
@@ -61,7 +68,7 @@ $10\sqrt2$. It gives $A_{\min}(K)\ge2\sqrt3\,n-21L$, so the possible
 saving over the planar minimum is less than $46\pi$ at every count.
 Counting signed intersections on the ruled surfaces of a chord repair
 reduces the cost of restoring lost centers. The remaining unrestricted
-counts lie in $[147,10^{12})$, with 148 settled.
+counts lie in $[149,10^{12})$, with 151 settled.
 [Theorem 025](proofs/THEOREM_025.md) · [Curvature estimate](proofs/WEIGHTED_STABLE_CURVATURE.md) · [Signed repair](proofs/SIGNED_REPAIR_FANS.md) · [Arithmetic replay](experiments/certify_weighted_repair.py).
 
 For 142 centers on one spacing-two triangular lattice the exact minimum

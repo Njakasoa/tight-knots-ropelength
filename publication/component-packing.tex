@@ -15,8 +15,8 @@
 Consider a component linked a total of $n$ times with the rest of a link
 of unit tube radius. Several turns may come from one filament. We give
 a finite criterion under which its shortest length equals the planar
-packing value $2\pi+P_n$. We prove equality for $1\le n\le146$,
-for $n=148$, and for every $n\ge10^{12}$.
+packing value $2\pi+P_n$. We prove equality for $1\le n\le148$,
+for $n=151$, and for every $n\ge10^{12}$.
 If the measured component lies in a slab
 or a spherical shell of thickness $2\sqrt3$, equality holds for every $n$, even with crossings
 in the projection. At every positive count the planar minimum exceeds
@@ -716,43 +716,71 @@ in the short-generator estimate yields
 At 145 the boundary insertion gives an upper budget below $1.030$.
 At 148 six single corner cuts give center perimeter $56+12\sqrt3$
 and upper budget below $1.082$. This proves $I_n=T_n$ at both counts.
-At 147 the insertion on the 146-site hull bounds the possible length
-saving by $0.01374$. \lab{proofs/THEOREM_027.md}{Proof and constants}.
+\lab{proofs/THEOREM_027.md}{Three-disk proof and constants}.
+
+\section{The Fourier deficit on two sides of the apex (Theorem 028)}
+Write the chord-closed limiting offset in constant-speed phase as
+$\Gamma(u)=C+be^{iu}+g(u)$. Choose its intersection with the outward
+ray from the harmonic center through the origin, beyond the disk on
+which the index is one. Translate the circle to agree with $\Gamma$ at
+this phase $u_*$. The comparison error becomes $g(u)-g(u_*)$.
+For $T\le1$, let $M_\pm$ be the suprema of its norm on the two phase
+intervals of length $T$ starting at $u_*$. Then
+\[
+ M_\pm\le\sqrt{2DT},\qquad
+ (M_++M_-)/2\le\sqrt{D(T+0.367T^2)} .
+\]
+Indeed the squared Fourier evaluation norm of a single increment of
+phase length $x\le\pi$ is
+$S(x)=2(1-\cos x)+2(\pi-x)\sin x\le2\pi x-x^2$.
+The cross inner product for phases $p,-q$ is bounded by
+$\sqrt{1+\pi^2}\,pq$ by integrating the off-diagonal second derivative
+of the kernel. Cauchy--Schwarz gives the two-sided estimate.
+
+Test points of radius $1<\rho<1.55$. If all generators above such a
+point have length below $\rho+3/\rho$, they miss the open linked tubes
+there. On each side of the chosen ray, only short intervals of Fourier
+phase can carry an offset point or generator endpoint that invalidates
+this test. Bounding those intervals also preserves the index under the
+straight homotopy to the circle. Integrating the resulting angular
+windows on five ranges of the harmonic radius, the last unbounded,
+gives $B-Q>0.315$ for every $n\ge147$ when $B\le1.33$.
+In this range the passage disks
+still require $Q\ge0.98$.
+
+The 147-site boundary insertion and the 151-site regular lattice
+hexagon cut twice at every corner have center-hull budgets below
+$1.252$ and $1.29428$. The lower budget $1.295$ proves $I_n=T_n$
+at both counts. \lab{proofs/THEOREM_028.md}{Phase localization, integrated
+area and packing witnesses}.
 
 \section{Reproduction and scope}
-From the repository root the following commands replay the finite checks.
-The geometric arguments apply to all links satisfying their hypotheses;
-the computations verify the thresholds and planar packing witnesses.
+From the repository root, run each entry below after
+\texttt{python experiments/}, for example
+\texttt{python experiments/certify\_fourier\_phases.py}.
+The scripts check the numerical thresholds and the planar packing witnesses.
 \begingroup\small\renewcommand{\baselinestretch}{0.94}\selectfont
 \begin{verbatim}
-python experiments/certify_whitney_packing.py
-python experiments/certify_visual_packing.py
-python experiments/certify_tangent_packing.py
-python experiments/certify_bounded_packing.py
-python experiments/certify_focal_cylinder.py
-python experiments/certify_short_crossings.py
-python experiments/certify_sharp_tangent.py
-python experiments/certify_eventual_packing.py
-python experiments/certify_lattice_92.py
-python experiments/certify_collar_counts.py
-python experiments/certify_collar_off_lattice.py
-python experiments/certify_dyadic_packing.py
-python experiments/certify_signed_collar_packing.py
-python experiments/certify_patch_degree.py 142
-python experiments/certify_lattice_142.py
-python experiments/certify_weighted_repair.py
-python experiments/certify_passage_clusters.py
-python experiments/certify_144_clusters.py
-python experiments/certify_cluster_localization.py
-python experiments/certify_short_generators.py
-python experiments/certify_three_passages.py
+certify_whitney_packing.py         certify_signed_collar_packing.py
+certify_visual_packing.py          certify_patch_degree.py 142
+certify_tangent_packing.py         certify_lattice_142.py
+certify_bounded_packing.py         certify_weighted_repair.py
+certify_focal_cylinder.py          certify_passage_clusters.py
+certify_short_crossings.py         certify_144_clusters.py
+certify_sharp_tangent.py           certify_cluster_localization.py
+certify_eventual_packing.py        certify_short_generators.py
+certify_lattice_92.py              certify_three_passages.py
+certify_collar_counts.py           certify_fourier_phases.py
+certify_collar_off_lattice.py      certify_bilateral_windows.py
+certify_dyadic_packing.py
 \end{verbatim}
 \endgroup
-The remaining unrestricted counts lie in $[147,10^{12})$, with 148 settled.
+The remaining unrestricted counts lie in $[149,10^{12})$, with 151 settled.
 At 140 a second, rational packing clears the budget by at least
 $0.05885787$; every single triangular lattice misses it by at least
 $0.00331893$. At each $n\ge326$, Oler's inequality excludes all planar
-witnesses for this test. The total length when all filaments are minimized
+witnesses for the original test $p\le2\pi\sqrt{n+1}$ on the center-hull
+perimeter. The total length when all filaments are minimized
 remains open.
 \lab{proofs/TRIANGULAR_WITNESS_92.md}{The 92-site enumeration} and
 \lab{proofs/THEOREM_021.md}{classification for the collar criterion}.

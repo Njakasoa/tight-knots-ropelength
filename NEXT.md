@@ -57,11 +57,13 @@ Useful next questions, not conclusions of the present results:
    signed passages on a capped cone disk and bounding the uncovered area.
    [Theorem 027](proofs/THEOREM_027.md) settles 145 and 148 by controlling
    the losses of overlapping passage disks and the angular excess of the cap.
-   The first uncovered count is 147, where the remaining length gap is
-   below $0.01374$. Extending the count to larger excess area requires
+   [Theorem 028](proofs/THEOREM_028.md) adds 147 and 151 by measuring the
+   Fourier variation on the two sides of a common point. The first
+   uncovered count is 149. Extending the count to larger excess area requires
    stronger control of interacting clusters, uncovered rays, or the
    planar comparison perimeter. For counts from 326 onward, Oler's
-   inequality rules out certifying the law by this planar perimeter test alone.
+   inequality excludes all witnesses for the original collar test
+   $p\le2\pi\sqrt{n+1}$ on the center-hull perimeter.
    The new angular collar overcomes the [former 92-site obstruction](proofs/TRIANGULAR_WITNESS_92.md).
    The [convex patch result](proofs/CONVEX_TUBE_PATCHES.md) reduces a
    further route to disk placement in nonconvex patches of higher charge.
