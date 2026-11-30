@@ -48,6 +48,8 @@ Useful next questions, not conclusions of the present results:
    [Theorem 022](proofs/THEOREM_022.md) reduces the upper endpoint of
    the unresolved interval to $10^{25}$ by charging passage losses to the
    length saved and inserting the lost centers in rows.
+   [Theorem 023](proofs/THEOREM_023.md) lowers the upper endpoint to $10^{14}$
+   with signed collar flux and reattachment of the small-deviation chords.
    The first uncovered count is 142. For counts from 326 onward, Oler's
    inequality rules out certifying the law by this planar perimeter test alone.
    The new angular collar overcomes the [former 92-site obstruction](proofs/TRIANGULAR_WITNESS_92.md).

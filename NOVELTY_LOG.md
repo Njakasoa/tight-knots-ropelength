@@ -172,3 +172,12 @@ the original spanning graph recovers full boundary clearance. A common
 bound per unit of length saved on repairs at every scale, together with
 a perimeter estimate for inserting many disks, gives equality from
 \(10^{25}\) onward. [Theorem 022](proofs/THEOREM_022.md).
+
+### Signed boundary flux and reattachment of chord caps
+
+Counting signed intersections in the boundary collar of a Plateau disk
+reduces the coefficient of $L$ in the area loss to 40. The possible
+length saving over the planar minimum is now less than $84\pi$ at every
+count. Restoring the original arcs over small-deviation chords removes
+them from the passage-loss estimate. The resulting sufficient threshold
+for exactness is $10^{14}$. [Theorem 023](proofs/THEOREM_023.md).

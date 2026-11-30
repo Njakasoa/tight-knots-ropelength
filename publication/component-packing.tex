@@ -16,12 +16,11 @@ Consider a component linked a total of $n$ times with the rest of a link
 of unit tube radius. Several turns may come from one filament. We give
 a finite criterion under which its shortest length equals the planar
 packing value $2\pi+P_n$. We prove equality for every $1\le n\le141$
-and every $n\ge10^{25}$.
+and every $n\ge10^{14}$.
 If the measured component lies in a slab
 or a spherical shell of thickness $2\sqrt3$, equality holds for every $n$, even with crossings
-in the projection. For all $n$, the difference between the unrestricted minimum
-length and $\sqrt{8\pi\sqrt3\,n}$ is bounded by an explicit constant
-independent of $n$. We also localize a possible failure of equality
+in the projection. At every positive count the planar minimum exceeds
+the unrestricted infimum by less than $84\pi$. We also localize a possible failure of equality
 to focal values near filaments linking more than once. The other
 filaments have free length.
 \end{abstract}
@@ -495,6 +494,41 @@ two free centers gives a hull of perimeter less than $74.542<2\pi\sqrt{141}$.
 \lab{proofs/EDGE_INSERTION_CENTERS.md}{Insertion proof}.
 \lab{proofs/CONE_COLLAR_AREA.md}{Offset and area identities}.
 
+\section{Signed boundary flux and the new threshold (Theorem 023)}
+Let $Z$ be a least spanning disk of $K$ and $L$ the length of $K$.
+Choose an ordinary inner parallel at distance $205<h<206$ and write
+$N_t$ for the intrinsic collar of width $t$. Fiala's inequality bounds
+each inner front length by $L$. Count signed intersections in $N_h$
+by a normalized normal-disk area form on the linked tubes. The mean
+boundary term is less than $3L/2$ under translation in a unit ball.
+The mean number of hits on the deep region's normal wall is at most
+$9L/4$. The retained passages there give $m$ separated points whose
+intrinsic packing uses at least $2\sqrt3\,m$ area outside $N_{h-5}$.
+Accounting for the overlapping strip gives
+\[
+ 2\sqrt3\,n-|Z|\le
+ \big[206(2\sqrt3/\pi-1)+5+15\sqrt3/2\big]L<40L .
+\]
+Together with $|Z|\le L^2/(4\pi)$ this yields
+$L\ge\sqrt{8\pi\sqrt3\,n+(80\pi)^2}-80\pi$ for every $n$.
+\lab{proofs/SIGNED_PLATEAU_COLLAR.md}{Signed form, translation and intrinsic packing}.
+
+For a hypothetical shorter component at $n\ge10^{14}$, bisect
+arclength intervals to depth at most 19. A replacement chord with arc
+length $\ell_i$ and saving $S_i$ stays within
+$\sqrt{\ell_i S_i/2}$ of the paired original arc. If this is at most
+$1/10$, reattach a planar majorizing cap to the repaired cone along
+the chord. The old space embeds isometrically and the restored arc
+has the full two-unit clearance. For the other chords write $S_*$
+for their total saving. A reversal of azimuth forces $S_*>0.1$.
+The count in the translated prism loses $k<1\,600\,000 S_*$ passages,
+and the boundary after cap attachment has length $L-S_*$.
+Inserting $k$ centers into an optimal packing of the retained count
+costs less than $0.75S_*$, contradicting $L<T_n$. A curve with positive
+azimuth derivative satisfies the simple-projection criterion directly.
+\lab{proofs/RESTORED_CHORD_PASSAGES.md}{Cap gluing and passage count}.
+\lab{proofs/SIGNED_DYADIC_SCALES.md}{Dyadic and insertion estimates}.
+
 \section{Reproduction and scope}
 From the repository root the following commands replay the finite checks.
 The geometric arguments apply to all links satisfying their hypotheses;
@@ -512,8 +546,9 @@ python experiments/certify_lattice_92.py
 python experiments/certify_collar_counts.py
 python experiments/certify_collar_off_lattice.py
 python experiments/certify_dyadic_packing.py
+python experiments/certify_signed_collar_packing.py
 \end{verbatim}
-The remaining unrestricted counts form a finite set in $[142,10^{25})$.
+The remaining unrestricted counts form a finite set in $[142,10^{14})$.
 At 140 a second, rational packing clears the budget by at least
 $0.05885787$; every single triangular lattice misses it by at least
 $0.00331893$. At each $n\ge326$, Oler's inequality excludes all planar
