@@ -41,6 +41,11 @@ remaining chords the insertion of all lost centers costs less than the
 length saved. The remaining unrestricted counts lie in $[142,10^{14})$.
 [Theorem 023](proofs/THEOREM_023.md) · [Signed collar](proofs/SIGNED_PLATEAU_COLLAR.md) · [Cap gluing](proofs/RESTORED_CHORD_PASSAGES.md) · [Arithmetic replay](experiments/certify_signed_collar_packing.py).
 
+For 142 centers on one spacing-two triangular lattice the exact minimum
+hull perimeter is $44+18\sqrt3$. The collar bound then puts the possible
+spatial saving below $0.04095$ without a lattice restriction on the link
+or on the planar optimum. [Construction and exhaustive lower bound](proofs/TRIANGULAR_WITNESS_142.md).
+
 At 92 turns the least **center-hull** perimeter of 92 sites on one
 triangular lattice of spacing two is $32+16\sqrt3$. Enumeration reduces
 all candidate hulls to 127 containing hexagons and their corner cuts.
@@ -55,6 +60,14 @@ meridional degree $m$ can accommodate $|m|$ disjoint-interior unit disks,
 even when its entire zero fiber is one point. Thus convexity of all
 patches of absolute charge at least two suffices for the component law.
 The bound can be sharp on a round parameter disk. [Degree and convex tube preimages](proofs/CONVEX_TUBE_PATCHES.md).
+
+For a nonconvex tube patch partitioned by short seams, boundary winding
+gives an upper bound on the sum of the signed degrees in any collection
+of cells. In a union of disks of radii at most one, with no point in
+three closed disks, two overlapping unit disks cannot carry the same
+nonzero cell degree. This supplies the required disk packing at every
+degree in that class. A connected example realizes degree 142, and the
+construction extends to every positive degree. [Theorem 024 and examples](proofs/THEOREM_024.md).
 
 For every $n\ge1$, the minimum over components in a slab of total width
 at most $2\sqrt3$ equals the planar packing length. The lower bound

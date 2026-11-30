@@ -37,7 +37,12 @@ and $4\pi+6$. [Finite packing theorem](proofs/THEOREM_014.md) ·
 [Boundary collar and finite counts](proofs/THEOREM_021.md) · [Large-count proof](proofs/THEOREM_023.md) · [Manuscript supplement](publication/build/component-packing.pdf).
 For every positive count, allowing a spatial component can save less
 than $84\pi$ in length compared with the planar minimum. [Area bound](proofs/SIGNED_PLATEAU_COLLAR.md).
-The first unresolved multiplicity is 142. At 140, replacing a lattice
+The first unresolved multiplicity is 142. There the planar value exceeds
+the unrestricted infimum by less than **0.04095**, using the exact
+single-lattice center perimeter $44+18\sqrt3$. A separate all-count
+criterion packs the meridional degree in nonconvex tube patches that
+admit short cuts with controlled boundary lengths. [142-site proof](proofs/TRIANGULAR_WITNESS_142.md) · [Theorem 024](proofs/THEOREM_024.md).
+At 140, replacing a lattice
 boundary point by a pair of centers puts the packing below the collar
 threshold. A second witness checks all 9,730 pair distances with integers.
 [Boundary insertion](proofs/EDGE_INSERTION_CENTERS.md) · [Rational witness](proofs/FREE_CENTER_COLLAR_WITNESSES.md).

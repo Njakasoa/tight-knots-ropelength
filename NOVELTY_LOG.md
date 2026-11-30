@@ -181,3 +181,14 @@ length saving over the planar minimum is now less than $84\pi$ at every
 count. Restoring the original arcs over small-deviation chords removes
 them from the passage-loss estimate. The resulting sufficient threshold
 for exactness is $10^{14}$. [Theorem 023](proofs/THEOREM_023.md).
+
+### Packing degree in nonconvex patches and the 142-site lattice optimum
+
+A short cut with endpoints on the tube boundary has a bounded change of
+meridional angle. Cancelling internal cuts gives an inequality for any
+set of cells. It proves disk packing at every degree in nonconvex disk
+unions without triple overlap and in a class specified by measured cut
+lengths. Independently, sharp bounds on the lengths of the six corner
+cuts give the exact 142-site triangular-lattice perimeter $44+18\sqrt3$
+and a spatial saving below $0.04095$ at that count.
+[Cut proof](proofs/THEOREM_024.md) · [Single-lattice optimum](proofs/TRIANGULAR_WITNESS_142.md).

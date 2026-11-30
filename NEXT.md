@@ -55,6 +55,15 @@ Useful next questions, not conclusions of the present results:
    The new angular collar overcomes the [former 92-site obstruction](proofs/TRIANGULAR_WITNESS_92.md).
    The [convex patch result](proofs/CONVEX_TUBE_PATCHES.md) reduces a
    further route to disk placement in nonconvex patches of higher charge.
+   [Theorem 024](proofs/THEOREM_024.md) handles patches cut into cells
+   whose exterior arcs and internal seams meet explicit angular budgets,
+   including disk unions without triple overlap. For general patches,
+   an interior junction of three cells need not map to the target circle.
+   In a fixed polygonal projection the alternative diagram route is equivalent
+   to finding a safe maximal independent set of the crossing-interlacement
+   graph. [Diagram test](proofs/GAUSS_SAFE_RESOLUTIONS.md).
+   At 142 the single-lattice optimum misses the collar budget by about
+   $0.04094634$. [Width-by-width proof](proofs/TRIANGULAR_WITNESS_142.md).
    Global embeddedness would be too strong even for an unknot. Hass,
    Lagarias and Thurston construct smooth unknots whose every embedded
    spanning disk has area greater than $L^2/(4\pi)$. Rescaling to unit

@@ -529,10 +529,43 @@ azimuth derivative satisfies the simple-projection criterion directly.
 \lab{proofs/RESTORED_CHORD_PASSAGES.md}{Cap gluing and passage count}.
 \lab{proofs/SIGNED_DYADIC_SCALES.md}{Dyadic and insertion estimates}.
 
+\section{Degree in nonconvex patches (Theorem 024)}
+Consider a connected inverse image of an open unit tube under the
+contracting planar spanning map. Divide its closure into convex cells
+by seams of length $s_e<2$ with endpoints on the patch boundary.
+In a parallel normal frame a seam maps to a path of length at most
+$s_e$ with endpoints on the unit circle. It misses the opposite ray
+from its initial value, so its change of angle has absolute value at
+most $\alpha_e=2\arcsin(s_e/2)$. For a collection $A$ of cells with
+signed degrees $d_i$, exposed boundary length $b(A)$, and seams
+$\delta A$ leading to other cells, cancellation gives
+\[
+             2\pi\left|\sum_{i\in A}d_i\right|
+                      \le b(A)+\sum_{e\in\delta A}\alpha_e .
+\]
+The increments on a shared seam cancel under a constant rotation of
+the respective frames. For a union of disks of radii at most one
+with no point common to three closed disks, partition by their
+radical chords. In each cell the cost of a chord is at most the angle
+of the arc it replaces. The singleton bound is at most $2\pi$, strictly
+less for a smaller disk. Two overlapping unit disks have a shared
+seam of positive cost, so their joint bound is strictly less than
+$4\pi$. Thus the cells of one sign provide at least the absolute total
+degree in disjoint unit disks. For a component whose high-charge
+patches meet this criterion, this proves the planar law at every count.
+\lab{proofs/THEOREM_024.md}{General cut bounds and examples of arbitrary degree}.
+
+At 142 the exact single-lattice center perimeter is $44+18\sqrt3$.
+Three depth-two and three depth-one cuts of a 154-site hexagon
+attain it. The matching lower bound checks five possible sums of
+axial widths. Thus $0\le 2\pi+P_{142}-I_{142}<0.04095$ by Theorem 021.
+\lab{proofs/TRIANGULAR_WITNESS_142.md}{Construction and width estimates}.
+
 \section{Reproduction and scope}
 From the repository root the following commands replay the finite checks.
 The geometric arguments apply to all links satisfying their hypotheses;
 the computations verify the thresholds and planar packing witnesses.
+\begingroup\small\renewcommand{\baselinestretch}{0.94}\selectfont
 \begin{verbatim}
 python experiments/certify_whitney_packing.py
 python experiments/certify_visual_packing.py
@@ -547,7 +580,10 @@ python experiments/certify_collar_counts.py
 python experiments/certify_collar_off_lattice.py
 python experiments/certify_dyadic_packing.py
 python experiments/certify_signed_collar_packing.py
+python experiments/certify_patch_degree.py 142
+python experiments/certify_lattice_142.py
 \end{verbatim}
+\endgroup
 The remaining unrestricted counts form a finite set in $[142,10^{14})$.
 At 140 a second, rational packing clears the budget by at least
 $0.05885787$; every single triangular lattice misses it by at least
