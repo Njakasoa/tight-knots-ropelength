@@ -4,9 +4,28 @@ The initial laboratory objective produced three independently reviewed
 mathematical results and a local publication candidate. The fourth result
 compares two constructions at equal component count. The fifth improves
 the leading asymptotic coefficient. The sixth separates circular and
-noncircular meridian geometries. The broader research
+noncircular meridian geometries. The seventh identifies the exact
+variational problem governing optimal circular shells. The broader research
 programme remains a source of follow-up questions; global optimality and
 publication priority have not been established.
+
+## Optimal circular-shell cost and a finite stadium construction
+
+The best circular-shell coefficient lies between **10.346 and 10.411**
+in the Hopf placement with major radius $2S$ and minor radii at most $S$.
+Both angular coordinates of a strand may reverse as it winds once around
+each direction of its own shell. Oriented intersections with tilted slices
+give a local constraint on the density and winding of strands. Conversely,
+every admissible mass and angular flux can be approximated in cost by
+actual disjoint, unit-thick tubes. The resulting formula gives the same
+infimum for arbitrary motions on those shells and for increasing angular
+profiles in two identical bundles. [Theorem 007](proofs/THEOREM_007.md).
+
+The fixed smooth stadium construction gives a coefficient below **10.30**
+for every integer $M\ge2\cdot10^{18}$ and below **10.28** for every
+$M\ge2\cdot10^{20}$. Determining the first finite count of strict
+dominance would also require finite lower bounds for circular shells.
+[Uniform finite proof](proofs/STADIUM_FINITE.md) · [Replay](claims/CLAIM-0007.md).
 
 ## Noncircular bundles beat the regular circular-shell class
 

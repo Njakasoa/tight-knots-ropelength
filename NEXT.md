@@ -15,13 +15,13 @@ Useful next questions, not conclusions of the present results:
 3. Extend continuous reach certificates to the variable-pitch grammar; its
    smooth isotopy and three endpoint topology certificates do not certify the
    numerical ropelength values.
-4. [Theorem 006](proofs/THEOREM_006.md) gives an obstruction for circular
-   shells with a common limiting winding-speed field. Determine whether
-   multiple rapidly varying slope fields can beat it. The gap between the
-   known general leading lower coefficient near 6.598 and the stadium
-   upper bound remains open. Quantify the finite-size correction for
-   variable-pitch blocks and the first effective stadium component count.
-   Keep knots-only and links-inclusive universal constants separate.
+4. Resolve what changes when strands may migrate between shells or when
+   the meridional shape itself is optimized. [Theorem 007](proofs/THEOREM_007.md)
+   determines the circular variational problem including angular reversals.
+   The [finite stadium bound](proofs/STADIUM_FINITE.md) begins at
+   $2\cdot10^{18}$ components for the 10.30 threshold. The unrestricted
+   asymptotic lower bound near 6.598 leaves a gap to the stadium upper
+   bound. The first count of strict dominance remains unknown.
 5. Resolve the supplied2026 T44 coordinate/table discrepancy from a primary
    source version history; do not replace the reproduced77.97687288 by77.47.
 6. Expand the source-labelled small atlas with complete type/contact/symmetry

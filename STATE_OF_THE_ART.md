@@ -1,4 +1,20 @@
-# State of the art — cutoff 12 September 2026
+# State of the art — updated 30 November 2026
+
+## November primary sources and the lab's bounds
+
+| Quantity | Evidence at 30 November 2026 |
+|---|---|
+| Lower coefficient for all knots | Klotz's 10 November preprint reports $L\ge2.0996\,c^{3/4}$ and $L\ge\pi(s-1)$ for stick number $s$. The former improves on the historical Buck–Simon value in the table below. [Author's preprint](https://arxiv.org/abs/2611.14234v1) |
+| Upper bound on the best universal knots-only lower coefficient | Niedbala Giraudin's Hexagon preprint reports a unit-thick $T(19,24)$ with $c=432$ and length at most 939.984, giving $\alpha_0<9.9200$. The author describes two verifiers for this knot and lists human expert review as outstanding. The deposit's PDF says the two ancillary knot cases are available from the author. [Primary paper, p. 1](https://hexagonmath.org/pdf/2611.00008v1) |
+| Lower bound for arbitrary embeddings of $T(M,M)$ | Klotz's polygonal correction to the Wegner bound improves finite counts. The published expression retains the leading coefficient $\sqrt{8\pi\sqrt3}$. The same preprint certifies a straight cylindrical capacity inequality and explicitly retains a toroidal non-overlap assumption in §5.2.3. [Preprint, §5](https://arxiv.org/html/2611.14234v1#S5) |
+| Upper bound for $T(M,M)$ in this lab | The stadium construction gives limsup below 10.26817 across all integers. The best circular-shell cost in Theorem 007 lies between 10.346 and 10.411 for its specified geometry. Restrictions on that class prevent carrying its lower bound over to arbitrary embeddings. [Stadium construction](proofs/THEOREM_006.md) · [Circular problem](proofs/THEOREM_007.md) |
+
+For single knots the 9.9200 witness already lies below the lab's stadium
+coefficient. For the full-twist link family the verified upper and
+literature lower coefficients still differ by about 3.67. Assessing
+publication priority requires a separate review.
+
+## September 2026 literature snapshot
 
 All values in this overview use **tube radius**, with total length for links.
 Primary-source details and limitations are in references/CLASSICAL_FRONTIER.md

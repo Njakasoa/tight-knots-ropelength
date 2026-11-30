@@ -18,11 +18,14 @@ uses bundles with stadium-shaped cross-sections. At unit tube radius,
 limsup_{M→∞} Rop(T(M,M)) / [M(M−1)]^(3/4) < 10.26817.
 ```
 
-Theorem 006 also proves a lower bound above 10.31 for regular circular-shell
-families with the same normalized major radius and filling range as Theorem 005.
-These families can vary shell populations, radial spacing, phases and winding
-speeds. [Theorem 006](proofs/THEOREM_006.md) ·
-[Geometric hypotheses of the obstruction](proofs/CIRCULAR_SHELL_OBSTRUCTION.md).
+In the two circular bundles of major radius $2S$ and minor radius at most $S$,
+the optimal asymptotic coefficient for strands that wind once in each
+direction lies strictly between **10.346 and 10.411**. Both angles may
+reverse locally. The optimum equals an explicit variational minimum.
+At every integer $M\ge2\cdot10^{18}$ the smooth stadium construction
+already gives a finite upper bound of **10.30**.
+[Stadium construction](proofs/THEOREM_006.md) ·
+[Circular optimum](proofs/THEOREM_007.md) · [Finite thresholds](proofs/STADIUM_FINITE.md).
 
 The preceding variable-pitch circular construction has coefficient approximately 10.44450.
 It also gives an explicit finite link below 10.5 in the same normalization.
