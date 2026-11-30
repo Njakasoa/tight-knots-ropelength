@@ -11,9 +11,14 @@ def enclosure(record):
  def endpoint(x):return arb(int(x['numerator']))/arb(int(x['denominator']))
  return endpoint(record['lower']).union(endpoint(record['upper']))
 def main():
- parser=argparse.ArgumentParser();parser.add_argument('--N',type=int,default=512);parser.add_argument('--M',type=int,default=1024);args=parser.parse_args()
+ parser = argparse.ArgumentParser()
+ parser.add_argument('--N', type=int, default=512)
+ parser.add_argument('--M', type=int, default=1024)
+ parser.add_argument('--output-dir', type=Path, help='Fresh output directory')
+ args = parser.parse_args()
  if args.N<1 or args.M<1:raise ValueError('positive cell counts required')
- out=ROOT/'results'/('boundary_certificate_'+datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%SZ'));out.mkdir()
+ out = args.output_dir or ROOT / 'results' / ('boundary_certificate_' + datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%SZ'))
+ out.mkdir(parents=True, exist_ok=False)
  source=ROOT/'results/certificate_shell_N512M1024_noguard/certificate.json';base=json.loads(source.read_text());start=time.monotonic()
  with arb_precision(192):
   pi=arb.pi();dx=arb(1)/args.N;dt=2*pi/args.M

@@ -37,3 +37,20 @@ argument is analytic. Run from the repository root:
 ```sh
 python experiments/certify_multiplicity.py
 ```
+
+## Claim record
+
+| Field | Evidence and scope |
+| --- | --- |
+| Exact statement | $I_n/\sqrt n\to\sqrt{8\pi\sqrt3}$ even with a single other filament carrying all turns. The finite thresholds are listed above. |
+| Knot/link family | One distinguished component in a finite link of arbitrary shape. The corollary applies to $T(pQ,Q)$ at fixed $p$. |
+| Ropelength convention | Whole-link reach at least one. $I_n$ is the infimum of the distinguished component's length at total absolute linking multiplicity $n$. |
+| Proof level | Level 4 analytic theorem with an exact arithmetic check of its finite consequences. |
+| Numerical evidence | [Threshold calculation](../experiments/certify_multiplicity.py) verifies the displayed constants using rational inequalities. |
+| Topology verification | Algebraic intersection with the spanning chain equals linking number, with signed crossings counted per other component. |
+| Thickness verification | Reach controls the volume of normal disks and gives unique nearest-point projection inside the open unit neighborhood. |
+| Counterexample search | The prism argument treats multiple crossings on the same physical strand, opposite signs, overlapping faces and wall errors. |
+| Closest literature | Cantarella–Kusner–Sullivan and Klotz's November preprint, compared in the [novelty log](../NOVELTY_LOG.md). |
+| Independent derivation | The [internal reread](../publication/CONTRIBUTION_REVIEW.md) covers the geometric proof. The separate planar construction in [Theorem 008](../proofs/THEOREM_008.md) gives the matching upper bound. |
+| Novelty status | VERIFIED RESULT for the leading coefficient. The literature comparison leaves publication priority open. |
+| Open objections | The exact finite law $L\ge2\pi+P_n$ remains open in unrestricted geometry. |

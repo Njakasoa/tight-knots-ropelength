@@ -1,0 +1,61 @@
+diff --git a/src/ridgerunner.h b/src/ridgerunner.h
+index 63fb691..e2d4478 100755
+--- a/src/ridgerunner.h
++++ b/src/ridgerunner.h
+@@ -57,0 +58,2 @@
++extern FILE *rr_trajectory_stream;
++void trace_vertices(const plCurve *link, const char *phase, int iteration);
+diff --git a/src/ridgerunner_main.c b/src/ridgerunner_main.c
+index 05fda63..9266926 100755
+--- a/src/ridgerunner_main.c
++++ b/src/ridgerunner_main.c
+@@ -568,0 +569,8 @@ main( int argc, char* argv[] )
++  const char *trace_path = getenv("RIDGERUNNER_TRACE");
++  if (trace_path) {
++    if (gEqIt || gTryNewton || gMangleMode || gAnimationStepper || gSONO ||
++        arg_symmetry->count || !arg_autoscale->count || arg_continue->count)
++      FatalError("unsupported mode for trajectory capture", __FILE__, __LINE__);
++    rr_trajectory_stream = fopen_or_die(trace_path, "wx", __FILE__, __LINE__);
++    trace_vertices(link, "input", -1);
++  }
+@@ -907,0 +916 @@ main( int argc, char* argv[] )
++  trace_vertices(link, "autoscaled", -1);
+@@ -908,0 +918,6 @@ main( int argc, char* argv[] )
++  if (rr_trajectory_stream) {
++    if (fprintf(rr_trajectory_stream, "done %d\n", state.steps) < 0 ||
++        fclose(rr_trajectory_stream) != 0)
++      FatalError("incomplete trajectory", __FILE__, __LINE__);
++    rr_trajectory_stream = NULL;
++  }
+diff --git a/src/stepper.c b/src/stepper.c
+index 765cdc0..5172f46 100755
+--- a/src/stepper.c
++++ b/src/stepper.c
+@@ -25,0 +26,23 @@ Public License along with ridgerunner. If not, see
++/* Optional, lossless observation for the unconstrained steepest-descent replay.
++   %a preserves every stored binary64 coordinate. Phase and iteration are
++   checked independently by the packer. */
++FILE *rr_trajectory_stream;
++
++void trace_vertices(const plCurve *link, const char *phase, int iteration)
++{
++  if (!rr_trajectory_stream) return;
++  if (link->cst != NULL || link->G != NULL || link->nc != 12)
++    FatalError("unexpected traced geometry", __FILE__, __LINE__);
++  fprintf(rr_trajectory_stream, "%s %d\n", phase, iteration);
++  for (int c = 0; c < link->nc; ++c) {
++    if (link->cp[c].open || link->cp[c].nv != 48)
++      FatalError("unexpected traced component", __FILE__, __LINE__);
++    for (int v = 0; v < link->cp[c].nv; ++v) {
++      const double *x = link->cp[c].vt[v].c;
++      fprintf(rr_trajectory_stream, "%a %a %a\n", x[0], x[1], x[2]);
++    }
++  }
++  if (ferror(rr_trajectory_stream))
++    FatalError("cannot write trajectory", __FILE__, __LINE__);
++}
++
+@@ -352,0 +376 @@ bsearch_stepper( plCurve** inLink, search_state* inState )
++    trace_vertices(*inLink, "pre", stepItr);
+@@ -361,0 +386 @@ bsearch_stepper( plCurve** inLink, search_state* inState )
++    trace_vertices(*inLink, "post", stepItr);

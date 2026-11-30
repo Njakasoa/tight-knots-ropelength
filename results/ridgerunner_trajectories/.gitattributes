@@ -1,0 +1,4 @@
+# Preserve the upstream solver's spacing and line endings in these captures.
+*.log -text whitespace=-blank-at-eol
+*.vect -text whitespace=-blank-at-eol
+*.gz binary

@@ -1,0 +1,33 @@
+{
+  "seed": 3141,
+  "upstream_commit": "4ee3199e737dcd3580d8bfc5deb031cd53f5f554",
+  "patch_sha256_lf": "c394a56823a5ca78de2a04a6bf518742996bcfac858b0c48eca1f906a1cb38fe",
+  "executable_sha256": "9d6d5c47e6e0067732209337205164a397555b94d37b00d851d5d1a0cdbdfc84",
+  "solver_arguments": [
+    "seed3141.vect",
+    "-a",
+    "-s",
+    "300",
+    "--StopTime=10",
+    "--NoPNGOutput",
+    "--NoOutputFiles",
+    "--NoLsqrLog"
+  ],
+  "openblas_num_threads": 1,
+  "input_sha256_lf": "87bac12be0bfc7a85d56eb81bf3c9e905bc0881f7a7ace17b257fe37b52f57f4",
+  "raw_trace_sha256": "81b33a0775a98020fe74aab9d07b41f7b2fda96c2cccb76265ed6ac174eb3dd5",
+  "packed_trace_sha256": "49f2eb71f9bc133fa89ce60ee708b6f579dd0d03e069dc00e167863763a3233a",
+  "frames": 602,
+  "vertices": 576,
+  "dtype": "<f8",
+  "phase_order": [
+    "input -1",
+    "autoscaled -1",
+    "pre i, post i for i = 0..299"
+  ],
+  "stopping_step": 300,
+  "final_vect_sha256_lf": "245b621ee02215090507c1d60cd8fb957c079989492c6a1a5100f6263ad275fe",
+  "historical_final_vect_matches": true,
+  "matching_historical_progress_rows": 300,
+  "first_different_historical_row": null
+}

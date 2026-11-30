@@ -5,7 +5,7 @@ of the true minima of different link types. Block sizes are exhaustively varied;
 the script does not encode a preferred size or exponent.
 """
 from pathlib import Path
-import datetime, hashlib, json, platform, subprocess, time
+import argparse, datetime, hashlib, json, platform, subprocess, time
 import numpy as np
 ROOT=Path(__file__).resolve().parents[1]
 def candidate(T,b,nodes,weights):
@@ -22,9 +22,13 @@ def candidate(T,b,nodes,weights):
  total=float(2*(2*np.pi*R+populations@length))
  return {'T':T,'block_size':b,'components':components,'major_radius':float(R),'total_length':total,'coefficient':total/(components*(components-1))**.75,'minimum_floor_margin':float(np.min(np.minimum(capacity-np.floor(capacity),np.ceil(capacity)-capacity)))}
 def main():
+ parser = argparse.ArgumentParser(description=__doc__)
+ parser.add_argument('--output-dir', type=Path, help='Fresh output directory')
+ args = parser.parse_args()
  gate=ROOT/'benchmarks/M1_REVIEW.md'
  if '**PASS for M1:' not in gate.read_text():raise SystemExit('M1 must pass before M2')
- out=ROOT/'results'/('discovery_blocks_'+datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%SZ'));out.mkdir()
+ out = args.output_dir or ROOT / 'results' / ('discovery_blocks_' + datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%SZ'))
+ out.mkdir(parents=True, exist_ok=False)
  x,w=np.polynomial.legendre.leggauss(48);nodes=np.pi*(x+1);weights=np.pi*w
  xx,ww=np.polynomial.legendre.leggauss(96)
  start=time.monotonic();all_rows=[];best=[]

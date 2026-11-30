@@ -38,3 +38,20 @@ construction's matching and rational derivative bounds.
 ~~~bash
 python experiments/certify_planar_double.py
 ~~~
+
+## Claim record
+
+| Field | Evidence and scope |
+| --- | --- |
+| Exact statement | The planar sharp bound, nonplanar hypotheses and slab error are stated above. |
+| Knot/link family | One distinguished component with total absolute linking multiplicity $n$ in a finite link. |
+| Ropelength convention | Whole-link reach at least one. Only the distinguished component's length is minimized. |
+| Proof level | Level 4 analytic bound and sharpness construction. The explicit two-pass witness also has a rational arithmetic check. |
+| Numerical evidence | The two-pass checker verifies the four-stem circuit, linking number two and bounds on twist speed and acceleration. |
+| Topology verification | Oriented intersections count repeated passages. The equality construction joins all $n$ passages into one other component. |
+| Thickness verification | Reach gives unit tubular neighborhoods. The equality proof treats separation and curvature of the explicit return paths. |
+| Counterexample search | Cyclic covers and tube-patch checks isolate the obstruction caused by repeated crossings of the same strand. The slab estimate allows a self-crossing projection. |
+| Closest literature | Cantarella–Kusner–Sullivan's distinct-component packing theorem. See [Theorem 008](../proofs/THEOREM_008.md). |
+| Independent derivation | The [internal reread](../publication/CONTRIBUTION_REVIEW.md) covered the geometric hypotheses. The two-pass checker verifies the special example. |
+| Novelty status | VERIFIED RESULT under the stated geometric hypotheses. Publication priority remains open. |
+| Open objections | The finite law at arbitrary multiplicity and unrestricted nonplanar geometry remains open. |

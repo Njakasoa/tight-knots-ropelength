@@ -45,8 +45,27 @@ Theorem 004. Replay from the repository root with
 
 This is a verified consequence of the lab's staggered-shell construction
 and first-correction expansion. The comparison is between explicit
-uniform-block schedules at equal count. An effective threshold, a matching
-lower bound on the ropelength infimum and the optimal nonuniform schedule
-remain open. Publication priority is unassessed for this extension.
+uniform-block schedules at equal count. A later proof gives a sufficient
+threshold, and Claim 009 determines the best first correction among ordered
+partitions in the same construction. The matching lower bound on the
+unrestricted ropelength infimum remains open.
+[Effective threshold](../proofs/EFFECTIVE_EQUAL_COUNT.md) · [Nonuniform schedules](CLAIM-0009.md) ·
 [Prior shell constructions and related work](../references/FOCUSED_NOVELTY_AUDIT.md) ·
 [Preceding expansion](../proofs/THEOREM_003_CANDIDATE.md)
+
+## Claim record
+
+| Field | Evidence and scope |
+| --- | --- |
+| Exact statement | The positive $M^{-1/4}$ difference displayed above, for all sufficiently large integer $M$. |
+| Knot/link family | Two uniform-block constructions of $T(M,M)$. |
+| Ropelength convention | Total contour length at unit tube radius, divided by $[M(M-1)]^{3/4}$. |
+| Proof level | Level 4 analytic comparison, with exact independent finite checks in the Verification section. |
+| Numerical evidence | Odd and even retained counts 375 and 376 are enclosed separately above. |
+| Topology verification | Deleting strands restricts the full-twist braid to a full twist on the survivors. |
+| Thickness verification | The retained core contact gives radius at most one. Clearance and curvature give radius at least one. |
+| Counterexample search | The drop in population at successive indices falsifies a monotone-count shortcut. First qualifying indices handle this case. |
+| Closest literature | The [boundary audit](../references/BOUNDARY_NOVELTY_AUDIT.md) compares the balancing argument with the Klotz–Thompson construction. |
+| Independent derivation | The independent review and separate rational calculation are described under Verification. |
+| Novelty status | VERIFIED RESULT within the stated construction. Publication priority remains unassessed. |
+| Open objections | The [effective comparison](../proofs/EFFECTIVE_EQUAL_COUNT.md) gives a sufficient $M\ge10^{40}$. The least such threshold remains open. |

@@ -52,8 +52,34 @@ bound and the defining integral enclosure with rational endpoints.
 
 The construction uses the doubled-bundle and variable-pitch antecedents
 documented in Theorem 005. The new comparison concerns the meridional
-shape of a whole bundle. An explicit first finite count, a lower bound
-of this size for unrestricted embeddings, and optimality among noncircular
-cross-sections remain open. Publication priority is unassessed.
+shape of a whole bundle. Later [finite upper bounds](../proofs/STADIUM_FINITE.md)
+give sufficient counts for the 10.30 and 10.28 targets. The first count of
+strict separation from competing finite constructions, a matching unrestricted
+lower bound and the best noncircular cross-section remain open.
 [Preceding result](../proofs/THEOREM_005.md) ·
 [Classical planar packing theorem](https://arxiv.org/abs/1009.4322).
+
+## Claim record
+
+The underfilled stadium construction subsequently lowered the all-integer
+asymptotic upper bound to **10.26463** at the same $h=3/10$ and $a=849/1000$.
+An angular speed that varies around each shell uses the extra transverse
+clearance. The proof covers smoothing, reach and deletion to the prescribed
+number of strands. A $2048$ by $512$ interval computation certifies the
+feasible profile. The internal reread covers this recovery argument.
+[Geometric proof](../proofs/STADIUM_RECOVERY.md) · [Certificate](../results/stadium_recovery.json) · [Review](../publication/CONTRIBUTION_REVIEW.md).
+
+| Field | Evidence and scope |
+| --- | --- |
+| Exact statement | The three inequalities in the opening table separate regular circular shells from an explicit noncircular construction. |
+| Knot/link family | Full-twist links $T(M,M)$, with the geometric restrictions in the circular lower bound. |
+| Ropelength convention | Total contour length at unit tube radius divided by $D(M)$. |
+| Proof level | Level 4 upper and lower arguments, with Level 3 numerical certificates. |
+| Numerical evidence | [Arb endpoints](../results/stadium_006.json) enclose the sheet separation and the saturated stadium coefficient. |
+| Topology verification | Deforming the cross-section to a disk preserves the doubled full twist. |
+| Thickness verification | Short chords, interbundle separation and the retained core contact establish the required tube radius. |
+| Counterexample search | The [separation checks](../tests/test_stadium_separation.py) test sheet distance, the dual interpolation direction and the fixed-ellipse perturbation. |
+| Closest literature | Klotz's doubled bundles, the Atkinson–Santangelo–Grason winding field and classical disk packing. See the [geometric proof](../proofs/THEOREM_006.md). |
+| Independent derivation | The independent review described above covered both geometry arguments and both numerical schemes. The tests replay the archived inequalities. |
+| Novelty status | VERIFIED RESULT in the specified geometry. The prior-art comparisons leave publication priority open. |
+| Open objections | The optimal noncircular section and first finite count beating the circular class remain open. |

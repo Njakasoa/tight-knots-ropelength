@@ -57,3 +57,29 @@ finite-size correction to $C$ remain open.
 [Klotz, original construction](https://arxiv.org/abs/2603.02416) ·
 [Klotz, November 2026, §5.2.3](https://arxiv.org/html/2611.14234v1#S5.SS2.SSS3) ·
 [Earlier staggered-shell construction](../proofs/THEOREM_002.md).
+
+## Claim record
+
+The finite search also supplies three explicit rounded representatives of
+$T(12,12)$ up to mirror. For seeds 1729, 2718 and 3141, rounding the final
+polygons gives tube radius at least $0.497$ and total ropelength below
+706.901, 720.297 and 751.255, respectively. The proof uses an isotopy from
+each endpoint to its fillets. The interval checker covers 162,720 nonlocal
+edge pairs and 4,032 local tangent comparisons per seed. These are Level 3
+finite witnesses with no publication novelty claim.
+[Construction and hypotheses](../proofs/SMOOTH_ENDPOINTS.md) · [Exact endpoints](../results/smooth_endpoints.json).
+
+| Field | Evidence and scope |
+| --- | --- |
+| Exact statement | The two-sided enclosure for the constructive coefficient $C$ and the all-integer upper bound displayed above. |
+| Knot/link family | Variable-pitch circular-shell representatives of $T(M,M)$. |
+| Ropelength convention | Total contour length divided by tube radius and $D(M)$. |
+| Proof level | Level 4 geometric proof with Level 3 interval enclosures. |
+| Numerical evidence | [Arb endpoints](../results/equal_pitch_005.json) bound $C$. The separate moment estimate gives the finite witness quoted above. |
+| Topology verification | One-winding profile interpolation and braid restriction under deletion preserve the full twist up to mirror. |
+| Thickness verification | Short-chord clearance controls distinct strands. Curvature and critical chords control each strand. |
+| Counterexample search | The proof includes unequal neighboring radii, retained contact and odd component counts. The moment estimate tests the tight quadrature independently. |
+| Closest literature | Atkinson–Santangelo–Grason supply the winding field and Klotz supplies the doubled-bundle antecedent. See Relation to earlier work. |
+| Independent derivation | The separate derivative review and the [moment calculation](../tests/test_equal_pitch_finite.py) check complementary parts of the computation. |
+| Novelty status | VERIFIED RESULT for this discrete construction. Priority for the coefficient remains unassessed. |
+| Open objections | Optimality over general shell profiles and the finite-size correction to this construction remain open. |
