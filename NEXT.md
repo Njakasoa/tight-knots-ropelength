@@ -55,8 +55,10 @@ Useful next questions, not conclusions of the present results:
    on the ruled surfaces used to repair the boundary.
    [Theorem 026](proofs/THEOREM_026.md) settles 142 through 144 and 146 by counting
    signed passages on a capped cone disk and bounding the uncovered area.
-   The first uncovered count is 145, where the remaining length gap is
-   below $0.0150$. Extending the count to larger excess area requires
+   [Theorem 027](proofs/THEOREM_027.md) settles 145 and 148 by controlling
+   the losses of overlapping passage disks and the angular excess of the cap.
+   The first uncovered count is 147, where the remaining length gap is
+   below $0.01374$. Extending the count to larger excess area requires
    stronger control of interacting clusters, uncovered rays, or the
    planar comparison perimeter. For counts from 326 onward, Oler's
    inequality rules out certifying the law by this planar perimeter test alone.

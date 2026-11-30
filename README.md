@@ -28,17 +28,17 @@ already gives a finite upper bound of **10.30**.
 [Underfilled stadium construction](proofs/STADIUM_RECOVERY.md) ·
 [Circular optimum](proofs/THEOREM_007.md) · [Finite thresholds](proofs/STADIUM_FINITE.md).
 
-For every multiplicity **1 through 144**, for **146**,
+For every multiplicity **1 through 146**, for **148**,
 and for **every integer $n\ge10^{12}$**, the
 minimum length of one component of arbitrary shape is exactly $2\pi+P_n$.
 A planar component realizes it even when all turns link the same other
 filament. In particular the minima for two and three turns are $4\pi+4$
 and $4\pi+6$. [Finite packing theorem](proofs/THEOREM_014.md) ·
-[Boundary collar](proofs/THEOREM_021.md) · [Exactness at 142–144 and 146](proofs/THEOREM_026.md) · [Large-count proof](proofs/THEOREM_025.md) · [Manuscript supplement](publication/build/component-packing.pdf).
+[Boundary collar](proofs/THEOREM_021.md) · [Exactness at 142–144 and 146](proofs/THEOREM_026.md) · [Exactness at 145 and 148](proofs/THEOREM_027.md) · [Large-count proof](proofs/THEOREM_025.md) · [Manuscript supplement](publication/build/component-packing.pdf).
 For every positive count, allowing a spatial component can save less
 than $46\pi$ in length compared with the planar minimum. [Weighted curvature and area bound](proofs/WEIGHTED_STABLE_CURVATURE.md).
-The first unresolved multiplicity is **145**, where a spatial component
-can save less than **0.0150** in length. At 143 the proof combines the
+The first unresolved multiplicity is **147**, where a spatial component
+can save less than **0.01374** in length. At 143 the proof combines the
 deficit in the linked tubes with a separate area loss on short cone
 generators. [Short-generator estimate](proofs/SHORT_GENERATOR_STABILITY.md).
 A separate all-count
