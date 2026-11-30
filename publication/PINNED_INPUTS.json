@@ -5,5 +5,9 @@
   "results/reviewer003_independent.json": "443f00aaaf24630812d093417e52b91181708db1408d279b91de6d1fa0abda2f",
   "results/equal_pitch_005.json": "68f71f3ea86e2bd4c61ba0d4f4cbcfce08a7ff4b5ef32f2069dd543a87990846",
   "results/stadium_006.json": "515c0c4a5bb1436381639785043cec8c7c480c23711ccc61847711b237a32eda",
-  "results/circular_007.json": "8eaf1483473f0286ad7d63f835963f20e53b062e9b7d5defb4868ab044ffb258"
+  "results/circular_007.json": "8eaf1483473f0286ad7d63f835963f20e53b062e9b7d5defb4868ab044ffb258",
+  "results/reviewer_boundary_20260913.json": "107b538ad17295e8d6fdb6cdea6a0bd012ce3c58db439c7b216bd50b1fdef852",
+  "results/nonuniform_009.json": "8a0043d9e086e45b3a1665fda97d1ce0f200525fcd4b39102c4653a6dcc1ff47",
+  "results/smooth_endpoints.json": "6e069bcbdfe025b083c7c15e430796caa11403fd2b0ba95a273a30e61cfff560",
+  "results/stadium_recovery.json": "cbfe99cdb8b92e731708d8d5342bd4aa75c541687ef39eeb43d0744ec088f959"
 }

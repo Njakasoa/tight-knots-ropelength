@@ -27,8 +27,15 @@ def main():
             ["-m", "pytest", "-q", "tests/test_equal_pitch_finite.py", "tests/test_stadium_separation.py"],
             ["experiments/certify_circular_recovery.py"],
             ["experiments/certify_stadium_finite.py"],
+            ["experiments/certify_stadium_recovery.py", "--output", str(out / "stadium_recovery.json")],
             ["experiments/certify_shell_bound.py", "--N", "512", "--M", "1024", "--output-dir", str(out / "shell_certificate")],
             ["publication/figures/make_figures.py", "--output-dir", str(out / "figures")],
+            ["experiments/certify_nonuniform_correction.py"],
+            ["experiments/certify_equal_count_threshold.py"],
+            ["experiments/certify_planar_double.py"],
+            ["experiments/certify_multiplicity.py"],
+            ["experiments/certify_collective_gap.py"],
+            ["experiments/certify_smooth_endpoints.py", "--output", str(out / "smooth_endpoints.json")],
         ])
     if args.full:
         commands.extend([
@@ -52,7 +59,15 @@ def main():
     if not args.check_only:
         sources.update({"tests/test_equal_pitch_finite.py", "tests/test_stadium_separation.py",
                         "experiments/certify_equal_pitch.py", "experiments/certify_stadium.py",
-                        "experiments/certify_circular_obstruction.py"})
+                        "experiments/certify_circular_obstruction.py",
+                        "experiments/certify_block_boundary.py",
+                        "experiments/certify_block_partitions.py",
+                        "experiments/certify_equal_count_threshold.py",
+                        "experiments/certify_planar_double.py",
+                        "experiments/certify_multiplicity.py",
+                        "experiments/certify_collective_gap.py",
+                        "experiments/certify_stadium_recovery.py",
+                        "experiments/certify_smooth_endpoints.py"})
     record = {
         "commands": records,
         "success": all(step["returncode"] == 0 for step in records),

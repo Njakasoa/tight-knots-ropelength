@@ -368,8 +368,9 @@ File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 ] [2] [3] [4] [5]
 File: figures/block_discovery.pdf Graphic file (type pdf)
 <use figures/block_discovery.pdf>
- [6] [7] [8] [9] (main.aux)
+ [6] [7] [8] [9] [10] [11] [12]
+(main.aux)
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: D84E3C309AE7A3B12E0369B54A87E720;1643.
+(rerunfilecheck)             Checksum: 27796F53E3D506624A3472FAD35D0A36;1918.
  )
-Output written on main.xdv (9 pages, 216116 bytes).
+Output written on main.xdv (12 pages, 295876 bytes).

@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "scope": "Local manuscript and certificate bundle for Theorems 001-007",
+  "scope": "Local manuscript and certificate bundle for Theorems 001-011, rounded endpoints, and equal-count schedules",
   "text_hash_convention": "canonical LF, binary artifacts hashed unchanged",
   "replay": {
     "platform": "Windows",
@@ -26,6 +26,11 @@
         "experiments/certify_stadium_finite.py"
       ],
       [
+        "experiments/certify_stadium_recovery.py",
+        "--output",
+        "<replay-dir>/stadium_recovery.json"
+      ],
+      [
         "experiments/certify_shell_bound.py",
         "--N",
         "512",
@@ -38,9 +43,36 @@
         "publication/figures/make_figures.py",
         "--output-dir",
         "figures"
+      ],
+      [
+        "experiments/certify_nonuniform_correction.py"
+      ],
+      [
+        "experiments/certify_equal_count_threshold.py"
+      ],
+      [
+        "experiments/certify_planar_double.py"
+      ],
+      [
+        "experiments/certify_multiplicity.py"
+      ],
+      [
+        "experiments/certify_collective_gap.py"
+      ],
+      [
+        "experiments/certify_smooth_endpoints.py",
+        "--output",
+        "<replay-dir>/smooth_endpoints.json"
       ]
     ],
     "returncodes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
       0,
       0,
       0,
@@ -52,16 +84,16 @@
   },
   "supersedes_manifest_at_commit": "13b5a3ac6a655d92bffc39d228dbac273ea207b7",
   "sha256": {
-    "publication/main.tex": "a76e75766543899ed819e5ed10284e1ee461a22270c0d2926272a6d9c1e171a2",
-    "publication/reproduce.py": "a981b9aff279c67588e51fbfdf8a50baa6ad37815b0a3c8d564e902a26255128",
-    "publication/checkers/check_endpoints.py": "642b3b0c008d50d1614c3d6c47d3dfd19cbef9c29670de3d1baf0f80c3106dc4",
-    "publication/PINNED_INPUTS.json": "046af60cf4e9548a5137761fde2dda2a1cd396fff40c079a9f1ad02a76a3dbf6",
-    "publication/VALIDATION.md": "ccc1958135c647070d7ceb82588e2bbeb98f0df418760896d9ad90ebae57c834",
-    "publication/CONTRIBUTION_REVIEW.md": "3cfd9d18815aa2bfb7a9103cd111820c7968be04da9bc6ad7370fd93d5af9c84",
-    "publication/BUILD_STATUS.md": "09b55a10110d7c5a3f46c681d706786fb8ed1b8fe680be246dc524d6c3df12ef",
-    "publication/build/latex-compile.json": "2b22b7936ebe797e8fdef9d9b79af75640628d4b256079ee5cca2960788c2fd0",
-    "publication/build/main.pdf": "848fb65a51713fcc093d2312e97b9576f4b3854c57cfab08f92a709f3bd8dfa2",
-    "publication/build/visual/contact-sheet.png": "69951d909f2c35524fe1c308be63bb7a715f985c75138f44da989b50573be5f9",
+    "publication/main.tex": "bcf56424595ade82127108da148d5bbe7b64269cda7a9e629230e704a537d7f9",
+    "publication/reproduce.py": "42bd5ab0c160a2ff8d9acdf77309ca54a0c459a85d297ebe2873e1d742322f5d",
+    "publication/checkers/check_endpoints.py": "8feb6add17b6337a51af7622f3285868b6f86afe9d26da5f238e7bfeabcdd060",
+    "publication/PINNED_INPUTS.json": "9cdd3ee24db32783e55c147f6fd6057be06b0d47c9b290df57dee13a1af508c3",
+    "publication/VALIDATION.md": "a0f7a693c178f217526cd9d5872e7e5e458783c37c9001148e523c49106a25c9",
+    "publication/CONTRIBUTION_REVIEW.md": "a59ba22f0af79797b1339d9221771aefc7dd0c29aa7d25b4f6fb767f80bdd63f",
+    "publication/BUILD_STATUS.md": "d8edbf1379e458de01e7b89be836a22e5427adea678ce46628666390ccefd30a",
+    "publication/build/latex-compile.json": "5e6115bd4e36f08f1ff601f9244fd9042a6c0e1f8efb8b4cec05b17c87dddd88",
+    "publication/build/main.pdf": "938135a4ef5bdd25e1fabe260da6749de6acba6cc3eb32260ead7a342f808432",
+    "publication/build/visual/contact-sheet.png": "0e859ecab404fbef9558c09a9395c75e313f135b1e442d2f8e4995f846eba59b",
     "publication/geometry/construction.json": "6eb945e57b4bdec32ba495314c28f73b84b221690b2e907f1ef52c1c2f872afb",
     "publication/requirements-lock.txt": "fe90e02cdb8614235556ebd8e19bec71be39e1a737c617deb09eb3eda05e83cc",
     "publication/figures/block_discovery.pdf": "68edd278111179a5095c5284b3853aa8f120a79b5543946d99ffce361cf83d87",
@@ -72,6 +104,32 @@
     "results/reviewer003_independent.json": "443f00aaaf24630812d093417e52b91181708db1408d279b91de6d1fa0abda2f",
     "results/equal_pitch_005.json": "68f71f3ea86e2bd4c61ba0d4f4cbcfce08a7ff4b5ef32f2069dd543a87990846",
     "results/stadium_006.json": "515c0c4a5bb1436381639785043cec8c7c480c23711ccc61847711b237a32eda",
-    "results/circular_007.json": "8eaf1483473f0286ad7d63f835963f20e53b062e9b7d5defb4868ab044ffb258"
+    "results/circular_007.json": "8eaf1483473f0286ad7d63f835963f20e53b062e9b7d5defb4868ab044ffb258",
+    "proofs/NONUNIFORM_BLOCKS.md": "74729e0f71a409bd95f43edaaad8fcd7cc46c06983334be06c1f8642911ec3cc",
+    "proofs/NONUNIFORM_EQUAL_COUNT.md": "9ce13ad1676feb3272129526408316ee633e2767188c48e91ee8e24b7c7eb2b0",
+    "proofs/THEOREM_008.md": "caa413e0b367588f8e7e58397ad865455a128e89699b32a8365e8ab1b0eef880",
+    "proofs/LOW_CURVATURE_MULTIPLICITY.md": "e3bd3007eb3fae2ca882c7fcf6f67d1868e5ab8b750faf4ae113c03c1e0a9048",
+    "proofs/BRIDGE_MULTIPLICITY.md": "6891c204d59c878b44d318e1f965689352bfe04fd61a73a5a7ff7de7eeee2a12",
+    "proofs/NEAR_PLANAR_MULTIPLICITY.md": "b4e6cfba92ef561783a9d54051845f246bd57f17f2b1cf4d03e9c7f26a0f2bed",
+    "proofs/THEOREM_010.md": "ac0669cf78a7c6457e36a81b145a35251d26b861ea7a13d758f0d0a7ce35daea",
+    "proofs/THEOREM_011.md": "339dfbe3d2d72142597ba336ceaaf78767b23f51f3b244109e9ca47538983e3b",
+    "proofs/MULTIPLICITY_RIGIDITY.md": "e5a8b2b2cccb9950b3def49d46e578799c5133b47a4ba4d3786e248d0ede25d3",
+    "proofs/STADIUM_RECOVERY.md": "487b91556d75040849e4d881620462af5f862f8f7c709c63e1a680feaa19a618",
+    "proofs/SMOOTH_ENDPOINTS.md": "8e8a5f2d8781a8217c21825258604c0baeaddc9622d0378a0ffc735d3592b60b",
+    "proofs/EFFECTIVE_EQUAL_COUNT.md": "3e35cdcb7d8f31231ff04683920370440b2cab19bc2b62a1d09e483fc877857c",
+    "claims/CLAIM-0008.md": "11aa56082a56763d6523f3d8e6d49ea70d534c74018f63247d360f43a8e7c159",
+    "claims/CLAIM-0009.md": "f583bf457d509c2eb7beb33ea93bc02012c4450f1cc1e8d6ece02c8d16ae6124",
+    "experiments/certify_nonuniform_correction.py": "2bde18e98dfe4cc532f56f6e44dbb4275eb3ce48f71770dd0e7d9c402ad568f8",
+    "experiments/certify_block_partitions.py": "7619885942923dc6d18c41e09f44c20c34cc783c475d83104683dde83c0cb3ff",
+    "experiments/certify_equal_count_threshold.py": "54dbd675c899e7b084818ef77f97659f28bff7bb3b2355dbbb52c2694b5ad6c4",
+    "experiments/certify_planar_double.py": "91eb44574087a2c338b2e29a839c0c0e0c4b2c4321eaa9b16f862a97af920d08",
+    "experiments/certify_multiplicity.py": "728635990e5981047d57fa5688f540e36d148676f9aca9a58051144514b70fd8",
+    "experiments/certify_collective_gap.py": "a191692b553097bbd0383ae0cf10c845171a583b83d3f8eb1e4913143503f520",
+    "experiments/certify_stadium_recovery.py": "967f9a1188e301d9e8f029b20ef42e094c2329593690cf5f71f9eba677c082ce",
+    "experiments/certify_smooth_endpoints.py": "40f4dae71346f84c822dc233e8e139d53821cab57f41bf7f2813d74b31fb732e",
+    "results/reviewer_boundary_20260913.json": "107b538ad17295e8d6fdb6cdea6a0bd012ce3c58db439c7b216bd50b1fdef852",
+    "results/nonuniform_009.json": "8a0043d9e086e45b3a1665fda97d1ce0f200525fcd4b39102c4653a6dcc1ff47",
+    "results/smooth_endpoints.json": "6e069bcbdfe025b083c7c15e430796caa11403fd2b0ba95a273a30e61cfff560",
+    "results/stadium_recovery.json": "cbfe99cdb8b92e731708d8d5342bd4aa75c541687ef39eeb43d0744ec088f959"
   }
 }

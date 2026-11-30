@@ -44,3 +44,21 @@ The M2 phase search rediscovershalfphase staggering and the numerical variable-
 pitch/refinement/contact experiments are not new-theorem claims. The local
 publication candidate states these distinctions and has received internal
 adversarial review, not external peer review.
+
+## Linking multiplicity and total length, 30 November 2026
+
+Cantarella, Kusner and Sullivan distinguish packing bounds that count distinct
+linked components from bounds that count linking with multiplicity. Klotz gives
+a finite packing improvement for `T(Q,Q)` and explicitly identifies two open
+steps in that approach: extending the packing estimate to repeated linking and
+quantifying the excess from minimizing all component lengths together.
+[Cantarella, Kusner and Sullivan, Theorems 10–11](https://arxiv.org/pdf/math/0103224#page=11) ·
+[Klotz, introduction and §5.4](https://arxiv.org/html/2611.14234v1).
+
+[Theorem 010](proofs/THEOREM_010.md) identifies the sharp leading constant for
+one measured component, even when one other filament accounts for all the
+linking. [Theorem 011](proofs/THEOREM_011.md) gives an explicit positive gap
+for the normalized total length at each fixed winding parameter. The optimal
+finite-multiplicity bound for unrestricted shapes and the exact leading total
+length of `T(Q,Q)` remain open. This comparison covers the two cited primary
+sources. Publication priority and external peer review remain unassessed.

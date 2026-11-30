@@ -1,13 +1,29 @@
 # Independent contribution and manuscript review
 
 The review below applies to the September manuscript on Theorems 001–003.
-The November draft includes Theorems 004–007. Its companion proofs,
+The November draft now includes Theorems 004–011, the rounded endpoint
+certificate, and the underfilled-stadium recovery. Its companion proofs,
 numerical checks, historical source attribution and open priority questions
 are listed in [the current validation record](VALIDATION.md). In particular
 the circular-shell winding field has an explicit antecedent in Atkinson,
 Santangelo and Grason. The later claims concern disjoint smooth tubes,
 the asymptotic cost for the specified shell class and the improvement
 available with a noncircular cross-section.
+
+## Supplemental internal reread (30 November 2026)
+
+A delegated independent internal reviewer reread the new Theorems 008--011,
+the nonuniform and equal-count schedule proofs, the underfilled-stadium
+recovery proof and their manuscript links. The reread found the stated
+hypotheses and certificates aligned: Theorem 008 is restricted to the
+planar, bounded-total-curvature, bridge and shadow-slab classes stated;
+Theorem 009 covers the reviewed ordered shell grammar; Theorem 010 gives the
+unrestricted asymptotic multiplicity coefficient; and Theorem 011 gives only
+the strict asymptotic collective gap. The underfilled stadium witness is
+recorded as a certified limiting upper bound below 10.26463, not as an
+optimum or a finite component-count threshold. Scope corrections and direct
+proof/certificate links were applied during this reread. This is internal
+adversarial review, not external peer review or a priority claim.
 
 Date: 13 September 2026. Reviewer: delegated Astra adversarial reviewer.
 Scope: `publication/main.tex`, compared with Theorems 001–003, their passed

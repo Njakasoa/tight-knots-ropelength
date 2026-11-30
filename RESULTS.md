@@ -179,8 +179,9 @@ infimum remain open. [Effective bound](proofs/EFFECTIVE_EQUAL_COUNT.md) · [Proo
 ## Laboratory and discovery validation
 
 M1 and the bounded M2 shell-discovery engine passed independent review.
-The final geometry suite has65 passing tests, including17 focused independent
-M2 tests. Actual Ridgerunner/plCurve controls and upstream builds were run;
+The full Linux suite passed all 77 tests on 30 November 2026, including
+the native plCurve controls. The original M2 review included 17 focused
+independent tests. Actual Ridgerunner/plCurve controls and upstream builds were run;
 this is not a mock optimization environment. The T44 supplied coordinates
 agree with plCurve at77.97687288, while their companion table says77.47;
 that discrepancy remains explicit and is not used by the new proofs.
@@ -200,19 +201,18 @@ search. [Construction](proofs/SMOOTH_ENDPOINTS.md) · [Interval certificates](re
 
 ## Publication and novelty
 
-The local manuscript is publication/main.tex, with the compiled PDF at
-publication/build/main.pdf. CONTRIBUTION_REVIEW.md and VALIDATION.md record
-its scope; BUILD_STATUS.md records the typesetting/visual check. Reproduce from
-the lab root using `.venv/bin/python publication/reproduce.py --full`.
+The [manuscript](publication/build/main.pdf) and its [LaTeX source](publication/main.tex)
+cover Theorems 001–011. The [validation table](publication/VALIDATION.md) links
+each result to its proof and checks. The [build record](publication/BUILD_STATUS.md)
+identifies the typeset version. Reproduce from the lab root with
+`.venv/bin/python publication/reproduce.py --full`.
 
-Mathematical verification and novelty have different statuses: these are
-VERIFIED RESULTS within the stated assumptions, while the proposed publication
-contribution remains POSSIBLY NOVEL after bounded primary-source audits.
-Toroidal helices, hexagonal packing, doubling, equal-population shells and
-reciprocal-linear square-root balancing are prior art. The possible contribution
-is the precise shell-specific/staggered construction and its exact boundary
-correction. No external submission/contact has occurred.
+The possible contributions include the sharp unrestricted component asymptotic,
+the positive gap for total length, and the bounds from the circular and stadium
+constructions. Toroidal helices, hexagonal packing, doubling, equal-population
+shells and reciprocal-linear square-root balancing have published antecedents.
+The proofs have received internal review. Priority and external peer review
+remain open. [Comparison with the primary sources](NOVELTY_LOG.md).
 
-For physical radiusr, a certified construction of unit-thickness lengthL
-scales to total contour lengthrL forM separate closed filaments. It gives
-sufficient length for existence, not a free-energy minimum for a single chain.
+For physical tube radius $r$, a unit-thickness construction of length $L$
+gives an admissible total contour length $rL$ for its separate closed filaments.

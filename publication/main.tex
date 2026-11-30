@@ -16,10 +16,11 @@
 We give explicit unit-thickness representatives of the full-twist links
 $T(M,M)$ at all integer component counts with
 \[
-\limsup_{M\to\infty}\Rop(T(M,M))/[M(M-1)]^{3/4}<10.26817.
+\limsup_{M\to\infty}\Rop(T(M,M))/[M(M-1)]^{3/4}<10.26463.
 \]
-The bound uses two Hopf-linked bundles with noncircular meridians.
-A fixed smooth approximation to a stadium already gives a coefficient below
+The bound uses two Hopf-linked bundles with noncircular meridians and an
+underfilled stadium recovery profile. The saturated stadium construction
+gives a coefficient below $10.26817$, and a fixed smooth approximation below
 $10.26820$. For comparison, we characterize the best limiting coefficient
 on circular shells with normalized major radius two and minor radii at
 most one by a variational formula. It lies between $10.346$ and $10.411$,
@@ -28,15 +29,26 @@ direction. For every $M\ge2\cdot10^{18}$ the stadium construction gives
 a normalized length below $10.30$.
 For staggered circular shells at constant pitch we also derive the first
 block correction, characterize its optimal prefactor and show strict
-improvement at equal component count. The unrestricted optimum remains open.
+improvement at equal component count. We solve the first correction over all
+ordered block partitions in this shell grammar and give a sharp multiplicity
+law for several geometric classes; neither result is an unrestricted
+ropelength lower bound. An additional unrestricted asymptotic multiplicity
+estimate gives the torus-link lower coefficient
+$\sqrt{8\pi\sqrt3}\,p^{-1/4}$ for $T(pQ,Q)$, while exact finite equality
+remains open outside the stated classes. The unrestricted multiplicity
+estimate gives $I_n\sim\sqrt{8\pi\sqrt3}\,\sqrt n$ for one component.
+A separate rigidity and tube-volume
+argument gives a strict total-link gap by the factor
+$1+10^{-14}/p^2$ in the unrestricted liminf.
 \end{abstract}
 
 \section{Conventions, context and scope}
 Thickness is tube radius and the length of a link is the sum of its component
 lengths. For smooth embedded closed curves, thickness is the minimum of the
 curvature radius and half the doubly critical self-distance, including
-intercomponent separation for a union \cite{cks}. Our curves are smooth;
-polygonal computations used for controls are not substituted for their reach.
+intercomponent separation for a union \cite{cks}. Our analytic shell curves
+are smooth where specified; the rounded endpoint witnesses are $C^{1,1}$.
+Polygonal computations used for controls are not substituted for their reach.
 The crossing number of $T(M,M)$ is $M(M-1)$.
 
 Concentric helices, toroidal bending, shell population choices and torus-hole
@@ -54,9 +66,11 @@ novelty \emph{possibly novel}, not established priority.
 Klotz's common-hole construction reports a coefficient near $11.68$
 \cite{klotz26}. The November update proves the cylindrical occupancy
 estimate and identifies a remaining clearance assumption after bending.
-It also strengthens the finite lower bound while preserving the unrestricted
-leading lower coefficient $\sqrt{8\pi\sqrt3}\approx6.598$
-\cite[\S\S5.2.3, 5.4]{klotznov}. The obstruction below concerns a
+It also strengthens the finite lower bound. The unrestricted asymptotic
+multiplicity bound proved below has leading constant
+$\sqrt{8\pi\sqrt3}\approx6.598$. Klotz's November paper is cited for its
+finite-bound and clearance discussion \cite[\S\S5.2.3, 5.4]{klotznov}.
+The obstruction below concerns a
 specified class of circular embeddings.
 
 \section{Finite construction and clearance}
@@ -301,7 +315,8 @@ all-integer limsup. The strict decimal bound is certified below.
 
 The correction theorem above follows the natural count of each complete
 block construction. The equal-count extension below quantifies the cost of
-deletion. Optimizing arbitrary block schedules remains open.
+deletion. The all-partition first correction and its equal-count form are
+stated below; both remain restricted to this explicit shell grammar.
 
 \section{Certificates and computational discovery}
 For $f(x,t)=n(x)\sqrt{(4+2x\cos t)^2+4x^2}$ on
@@ -374,6 +389,11 @@ In particular $K(c_*)<5.744<7.947<K(1)$, so the optimized construction
 is shorter for all sufficiently large equal counts, including odd ones.
 \href{https://github.com/Njakasoa/tight-knots-ropelength/blob/13b5a3ac6a655d92bffc39d228dbac273ea207b7/proofs/THEOREM_004.md}{Full equal-count proof (Theorem 004).}
 
+An intentionally coarse rational finite version proves the same strict
+comparison for every integer $M\ge10^{40}$, including odd counts. This is an
+effective comparison of the two displayed schedules, not a finite minimizer
+among all partitions. \href{https://github.com/Njakasoa/tight-knots-ropelength/blob/master/proofs/EFFECTIVE_EQUAL_COUNT.md}{Effective equal-count certificate}.
+
 \paragraph{Transverse spacing on circles.}
 Fix normalized major radius two and minor radius $0<x\le1$. With meridional
 parameter $t$, cylindrical radius $\rho=2+x\cos t$ and longitude
@@ -389,6 +409,21 @@ $\sqrt{2\pi\sqrt3}/(\int_0^1 k\,dx)^{3/2}\in(10.44417,10.44483)$.
 A separate finite construction with $313\,390\,901\,004$ components has
 normalized length below $10.5$.
 \href{https://github.com/Njakasoa/tight-knots-ropelength/blob/13b5a3ac6a655d92bffc39d228dbac273ea207b7/proofs/THEOREM_005.md}{Full variable-pitch proof (Theorem 005).}
+
+\paragraph{A rounded positive-radius endpoint certificate.}
+The three archived final variable-pitch polygons with seeds $1729$, $2718$
+and $3141$ admit explicit $C^{1,1}$ circular-filleted representatives. The
+fixed fillet radius is $497/1000$, and directed interval checks give tube
+radius at least this value and finite smooth ropelength upper bounds
+
+\[
+  706.901,\qquad 720.297,\qquad 751.255,
+\]
+
+respectively. The topology certificate identifies each endpoint as
+$T(12,12)$ up to a common mirror; the fillet is an explicit positive-radius
+isotopy and does not certify the numerical optimization path or a global
+optimum. \href{https://github.com/Njakasoa/tight-knots-ropelength/blob/master/proofs/SMOOTH_ENDPOINTS.md}{Rounded endpoint proof and certificate}.
 
 \paragraph{Changing the section of a whole bundle.}
 In a meridional plane take parallel curves at distances $0\le y\le a_s$
@@ -412,6 +447,13 @@ The resulting construction coefficient satisfies
 \]
 Here $k(y)$ is evaluated on the stadium. A separate perturbation bound at
 $\epsilon=10^{-8}$ gives a fixed smooth construction below $10.26820$.
+An underfilled recovery profile, which leaves part of the transverse
+capacity unused and changes the angular speed across each stadium shell,
+has an independently certified limiting upper bound
+$C_{\rm uf}<10.26463$ (a $2048\times512$ outward-rounded witness).
+This is a stronger asymptotic construction within the same stadium family;
+no new finite component-count threshold is asserted here.
+\href{https://github.com/Njakasoa/tight-knots-ropelength/blob/master/proofs/STADIUM_RECOVERY.md}{Underfilled recovery proof and certificate}.
 Retaining a touching core--strand pair after deletion gives the same
 tube radius for odd and even component counts.
 \href{https://github.com/Njakasoa/tight-knots-ropelength/blob/13b5a3ac6a655d92bffc39d228dbac273ea207b7/proofs/THEOREM_006.md}{Full construction and certificate (Theorem 006).}
@@ -473,14 +515,172 @@ open. The complete arguments and numerical witnesses accompany
 its \href{https://github.com/Njakasoa/tight-knots-ropelength/blob/master/proofs/CIRCULAR_OBLIQUE_SLICES.md}{oblique-slice proof}
 and the \href{https://github.com/Njakasoa/tight-knots-ropelength/blob/master/proofs/STADIUM_FINITE.md}{finite stadium bound}.
 
+\section{Multiplicity bounds and nonuniform schedules}
+
+\paragraph{A sharp planar multiplicity law (Theorem 008).}
+Assume the whole link has reach at least one. If $K$ is a planar component and
+
+\[
+ n=\sum_{J\ne K}|\operatorname{lk}(K,J)|\ge1,
+\]
+
+then
+\[
+ L(K)\ge2\pi+P_n,
+\]
+where $P_n$ is the least perimeter of a planar convex body containing $n$
+pairwise interior-disjoint unit disks. The bound is sharp even when one
+other filament carries all $n$ turns and its length is unrestricted. For
+$n=2$ an explicit two-pass filament and a stadium component give
+$L(K)=4\pi+4$. The selection of the $n$ centers uses the phase of the
+planar component and nearest-point homotopies; it is not a count of sampled
+crossings. \href{https://github.com/Njakasoa/tight-knots-ropelength/blob/master/proofs/THEOREM_008.md}{Planar multiplicity proof and explicit equality case}.
+
+The same lower bound holds for a nonplanar component of total curvature at
+most $4\pi$, by an embedded Plateau disk, cyclic branched-cover selection
+and CAT(0) majorization. It also holds in bridge position: a regular $C^1$
+component with a linear height having unique extrema and two strictly
+monotone arcs between them admits the same polygonal bridge-disk proof.
+In particular, a one-to-one projection onto a convex Jordan curve suffices
+after choosing a generic in-plane height direction, without any total
+curvature bound. \href{https://github.com/Njakasoa/tight-knots-ropelength/blob/master/proofs/LOW_CURVATURE_MULTIPLICITY.md}{Bounded-total-curvature extension} and
+\href{https://github.com/Njakasoa/tight-knots-ropelength/blob/master/proofs/BRIDGE_MULTIPLICITY.md}{bridge-height proof}.
+
+For a component contained within distance $h<2$ of a plane, its projection
+may self-cross. Put $c=\sqrt{4-h^2}$ and
+$s=\min\{1,c/\sqrt2\}$. The arbitrary-shadow slab estimate is
+\[
+ L(K)\ge sP_n+2\pi(c-s).
+\]
+For $h\le\sqrt2$ this is
+$L(K)\ge P_n+2\pi(\sqrt{4-h^2}-1)$, so the loss from the planar law is at
+most $2\pi(2-\sqrt{4-h^2})$, independent of the linking multiplicity.
+This is a slab statement, not a claim that every nonplanar component has a
+qualifying spanning disk. \href{https://github.com/Njakasoa/tight-knots-ropelength/blob/master/proofs/NEAR_PLANAR_MULTIPLICITY.md}{Shadow-slab proof}.
+
+\paragraph{Unrestricted asymptotic multiplicity (Theorem 010).}
+For an arbitrary component $K$ of length $L$ in any unit-reach finite link,
+with $n=\sum_{J\ne K}|\operatorname{lk}(K,J)|$, a translated polygonal fan
+and prism packing give, for every integer $m\ge3$,
+\[
+ n\le \frac{L^2}{8\pi\sqrt3}+\frac{3L^2}{m}
+       +14(1+4m/3)L+43m.
+\]
+Choosing $m=\lceil\sqrt L\rceil$ and matching it with the triangular-lattice
+one-filament construction proves
+\[
+ \lim_{n\to\infty}\frac{I_n}{\sqrt n}=\sqrt{8\pi\sqrt3},
+ \qquad
+ \liminf_{Q\to\infty}\frac{\operatorname{Rop}(T(pQ,Q))}
+ {[pQ(Q-1)]^{3/4}}
+ \ge\sqrt{8\pi\sqrt3}\,p^{-1/4}.
+\]
+Here $I_n$ minimizes only the component carrying the multiplicity; the
+other filament may be arbitrarily long. This is an asymptotic inequality for
+arbitrary embeddings, not the finite $2\pi+P_n$ law, and the componentwise
+sharpness does not imply sharpness for total torus-link length. No priority
+claim is made. The rational verifier gives the finite thresholds
+$L/\sqrt n>6.5$ for $n\ge10^{16}$, $L/\sqrt n>6.58$ for
+$n\ge10^{20}$, and $L/\sqrt n>6.596$ for $n\ge10^{24}$.
+\href{https://github.com/Njakasoa/tight-knots-ropelength/blob/master/proofs/THEOREM_010.md}{Unrestricted multiplicity proof} and
+\href{https://github.com/Njakasoa/tight-knots-ropelength/blob/master/experiments/certify_multiplicity.py}{rational verifier}.
+
+\paragraph{Strict total-link gap (Theorem 011).}
+For each fixed integer $p\ge1$, near-minimizer rigidity and an angle-and-volume
+argument give the strict asymptotic inequality
+\[
+ \liminf_{Q\to\infty}
+ \frac{\operatorname{Rop}(T(pQ,Q))}{[pQ(Q-1)]^{3/4}}
+ >\sqrt{8\pi\sqrt3}\,p^{-1/4}
+   \left(1+\frac{10^{-14}}{p^2}\right).
+\]
+The mechanism is that simultaneous near-saturation of the individual
+multiplicity law would force almost all components to be round circles, but
+their linked proxy circles cannot fit the required common tube volume. The
+margin is deliberately tiny and no finite component-count threshold is
+claimed. This strict total-link statement is distinct from Theorem 010's
+sharp one-component asymptotic and makes no priority claim.
+\href{https://github.com/Njakasoa/tight-knots-ropelength/blob/master/proofs/THEOREM_011.md}{Rigidity and gap proof} and
+\href{https://github.com/Njakasoa/tight-knots-ropelength/blob/master/proofs/MULTIPLICITY_RIGIDITY.md}{circle-rigidity argument}.
+
+\paragraph{All block partitions (Theorem 009).}
+For an ordered partition of the $T$ shell indices into consecutive blocks
+with lengths $b_{T,k}$ and left endpoints $x_{T,k}$, use the same capacity
+floors, alternating offsets, and doubled Hopf construction as in
+\eqref{grammar}. Let $F_T$ denote the resulting exact total length divided
+by $[M(M-1)]^{3/4}$. Put
+\[
+ H(x)=\frac{3}{2q_0}-\frac{e(x)}{l_0},\qquad
+ W(x)=\frac{n'(x)}2H(x),\qquad
+ V(x)=\frac g\delta n(x)H(x).
+\]
+For every first-order regular schedule
+\[
+ K_T=O(\sqrt T),\qquad \max_k b_{T,k}=o(T),\qquad
+ \sum_k b_{T,k}^3=o(T^{5/2}),
+\]
+the exact floor and incomplete-last-block estimates give
+\[
+ \sqrt T\left(\frac{F_T}{\alpha}-1\right)
+ =\frac1{T^{3/2}}\sum_k b_{T,k}^2W(x_{T,k})
+  +\frac1{\sqrt T}\sum_k V(x_{T,k})+o(1).
+\]
+If $b_{T,k}$ is generated by a continuous (or Riemann-integrable) profile
+$\sqrt T\,\beta(x_{T,k})$ with uniform bounds
+$0<\beta_{\min}\le\beta\le\beta_{\max}<\infty$, greedy integer rounding has a
+uniform $O(1)$ error on every nonterminal block; only the truncated last
+block is exceptional. Thus
+\[
+ \mathcal C[\beta]=\int_0^1\left(W(x)\beta(x)+\frac{V(x)}{\beta(x)}\right)dx,
+ \qquad
+ \beta_*(x)=\sqrt{\frac{2g}{\delta}\frac{n(x)}{n'(x)}}.
+\]
+The endpoint behavior is
+$\beta_*(x)\sim\sqrt{2g/\delta}\,\sqrt{x}$ at zero and
+$\beta_*(x)\sim\sqrt{2g/(3\delta)}(1-x)^{-1/2}$ at one. Hence the optimizer
+is an infimum of bounded clipped profiles, rather than one bounded profile
+attained at both endpoints, and
+\[
+ \mathcal C_* =\sqrt{\frac{2g}{\delta}}
+ \int_0^1H(x)\sqrt{n(x)n'(x)}\,dx.
+\]
+The physical-cell deficit argument, with $U=r_T/\delta$, removes the
+regularity assumption for the finite minimum over all ordered partitions:
+\[
+ F_T^{\min}=\alpha\left(1+\frac{\mathcal C_*}{\sqrt T}
+ +o(T^{-1/2})\right).
+\]
+This lower bound includes actual finite minimizers of the reviewed grammar;
+it is not a lower bound for arbitrary geometric representatives. \href{https://github.com/Njakasoa/tight-knots-ropelength/blob/master/proofs/NONUNIFORM_BLOCKS.md}{Nonuniform schedule proof}.
+
+At equal component count, let $G_M$ be the least normalized length after
+deleting to $M$ strands while retaining the core and a touching first-shell
+strand, and put $A=\sqrt3\,q_0$. The equal-count form is
+\[
+ \lim_{M\to\infty}M^{1/4}\left(\frac{G_M}{\alpha}-1\right)
+ =A^{1/4}\mathcal C_*.
+\]
+The interval certificate encloses $\mathcal C_*$ in
+$(0.31537,0.31698)$ and the best constant-block correction in
+$(0.36554,0.36628)$, a certified relative reduction between $13.288\%$ and
+$13.897\%$. At $T=12$, exhaustive Arb comparison of all $2^{11}=2048$
+ordered partitions has the unique winner
+$(1,1,1,1,1,1,1,2,3)$: its $794$-component quotient is below $11.47385$,
+while every rival is above $11.48963$. These are exact finite certificates
+inside the shell grammar, not claims of global ropelength optimality.
+\href{https://github.com/Njakasoa/tight-knots-ropelength/blob/master/proofs/NONUNIFORM_EQUAL_COUNT.md}{Equal-count proof} and
+\href{https://github.com/Njakasoa/tight-knots-ropelength/blob/master/claims/CLAIM-0009.md}{certificate record}.
+
 \section{Reproducibility, interpretation and unresolved questions}
 The repository records generator formulas, geometry and topology proofs,
 independent adversarial reviews, exact endpoint data, immutable result
 manifests, software versions and unsuccessful controls. The local
 \texttt{publication/reproduce.py} checks bundled rational inequalities,
 replays the certificates for the circular and stadium constructions,
-the two circular bounds, and the equal-count and finite stadium checks,
-and creates the figure.
+the two circular bounds, the nonuniform and effective equal-count checks,
+the planar bridge equality case, the unrestricted multiplicity thresholds,
+the collective strict-gap arithmetic, the underfilled stadium recovery, the
+rounded endpoints and the finite stadium checks, and creates the figure.
 The full test suite, boundary certification and finite block search are additional
 modes. No external service is needed
 for the certificate once the pinned Python dependencies are installed.
@@ -493,8 +693,12 @@ minimum of one DNA molecule or a semiflexible polymer. Bending energy, tension,
 thermal and hydrodynamic effects are additional models.
 
 Outstanding questions include the first component count where optimized
-constant-pitch blocks win, optimal nonuniform schedules at finite scale,
-matching unrestricted lower bounds and certified criticality.
+stadium construction wins a competing finite family, matching unrestricted
+lower bounds and certified criticality. The nonuniform schedule problem is
+now solved at first order within the reviewed shell grammar, but finite
+optimization outside that grammar remains open. Further stadium profiles and
+finite thresholds remain separate questions; the underfilled $10.26463$
+asymptotic witness is the strongest stadium number asserted in this draft.
 The discovery engine currently exposes a narrower certified shell grammar;
 its broader numerical extensions must not inherit the present reach theorem
 without new proofs. The draft is a local publication candidate. Its original

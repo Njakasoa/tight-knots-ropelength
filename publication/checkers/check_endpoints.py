@@ -49,6 +49,25 @@ def check():
     lower = frac(optimum["circular_lower"]["coefficient_lower"]["lower"])
     upper = frac(optimum["circular_upper"]["coefficient_upper"]["upper"])
     assert Fraction("10.346") < lower < upper < Fraction("10.411")
+    nonuniform = archive("nonuniform_009.json")
+    correction = nonuniform["nonuniform"]
+    uniform_correction = nonuniform["best_uniform"]
+    assert Fraction("0.31537") < frac(correction["lower"]) <= frac(correction["upper"]) < Fraction("0.31698")
+    assert Fraction("0.36554") < frac(uniform_correction["lower"]) <= frac(uniform_correction["upper"]) < Fraction("0.36628")
+    finite = nonuniform["finite"]
+    assert finite["partitions"] == 2048
+    assert finite["unique_minimizing_block_sizes"] == [1, 1, 1, 1, 1, 1, 1, 2, 3]
+    assert finite["components"] == 794
+    assert frac(finite["coefficient"]["upper"]) < Fraction("11.47385")
+    assert frac(finite["other_coefficients_lower_bound"]["lower"]) > Fraction("11.48963")
+    smooth = archive("smooth_endpoints.json")
+    assert smooth["status"] == "PASS"
+    assert smooth["construction"]["tube_radius_lower"]["fraction"] == "497/1000"
+    assert [item["seed"] for item in smooth["records"]] == [1729, 2718, 3141]
+    recovery = archive("stadium_recovery.json")
+    assert recovery["status"] == "PASS"
+    assert recovery["radial_cells"] == 2048 and recovery["angular_cells"] == 512
+    assert frac(recovery["coefficient_upper"]["upper"]) < Fraction("10.26463")
     return {
         "pinned_inputs": len(pins),
         "alpha_below_10_614": True,
@@ -58,6 +77,9 @@ def check():
         "stadium_and_fixed_ellipse_endpoints": True,
         "regular_circular_obstruction_above_10_31": True,
         "optimal_circular_coefficient_enclosed": True,
+        "nonuniform_correction_and_finite_partition": True,
+        "rounded_endpoint_certificate": True,
+        "underfilled_stadium_recovery": True,
     }
 
 
