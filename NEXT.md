@@ -11,10 +11,10 @@ Useful next questions, not conclusions of the present results:
 1. Lower the sufficient threshold $10^{40}$ for optimized uniform blocks
    to beat the original at every equal component count. The least such
    threshold is unknown. [Effective comparison](proofs/EFFECTIVE_EQUAL_COUNT.md).
-2. Determine how close each finite minimizing partition must be to the
-   continuous optimal profile, especially near its two endpoints.
-   [Theorem 009](proofs/NONUNIFORM_BLOCKS.md) determines the minimum's
-   first correction over all partitions.
+2. Determine the sizes of the first and last blocks of actual finite
+   minimizing partitions. The [interior convergence theorem](proofs/NONUNIFORM_BLOCKS.md)
+   identifies their bulk profile, and the [equal-count theorem](proofs/NONUNIFORM_EQUAL_COUNT.md)
+   determines the sharp first correction after deletions.
 3. Extend continuous reach certificates to the full variable-pitch search
    path. Its three archived endpoints now have explicit thick rounded
    representatives. [Fillet construction and certified lengths](proofs/SMOOTH_ENDPOINTS.md).

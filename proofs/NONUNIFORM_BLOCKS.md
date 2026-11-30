@@ -169,8 +169,9 @@ For a `C^2` function `f`, left-endpoint block summation gives
  \tag{8}
 \]
 
-The same formula with `f=n'e` is essential for the weighted population-length
-sum; differentiating `ne` would be incorrect.  Expanding around the shell
+In the weighted population-length sum the population factor is frozen at
+the block start while $e$ is evaluated on each actual shell. The lag
+term therefore contains $n'e$. Expanding around the shell
 index and then using the homogeneity identities
 
 \[
@@ -578,7 +579,46 @@ This is an all-partition theorem for the reviewed staggered shell grammar.
 It is not a lower bound for arbitrary geometric representatives of
 `T(M,M)`.
 
-## 6. Numerical value and finite minimizer prediction
+### The profile attained in the interior by actual minimizing partitions
+
+On each active physical cell set $B_T=b_k/\sqrt T$, using the size of
+its block. On the omitted radial gaps set $B_T=1$. Every sequence
+attaining the limit (35), including the actual minimizing partitions,
+satisfies, on every closed interval $J\subset(0,1)$,
+
+$$
+ \int_J\left(|B_T-\beta_*|+
+                  |B_T^{-1}-\beta_*^{-1}|\right)dx\longrightarrow0.
+$$
+
+To see this, choose a fixed interior interval $J'$ whose interior
+contains $J$. All blocks meeting $J$ eventually lie in $J'$ by the
+local lag estimate (32), applied on a slightly larger interval if
+necessary. The integrals of $B_T$ and $1/B_T$ there are bounded:
+on fully included blocks their active contributions are respectively
+$\sum b_k^2/(U\sqrt T)$ and $(\sqrt T/U)\sum 1$, controlled by
+(32) and (30). Gap length on $J'$ tends to zero.
+
+For any smaller $\eta$ with $J'\subset(\eta,1-\eta)$ apply (33) on
+that larger interval. From each block's right side subtract its
+AM--GM lower bound. The remainders are nonnegative. The sum of the
+remainders on blocks meeting $J$ thus has upper limit at most
+$\mathcal C_*-2\int_\eta^{1-\eta}\sqrt{WV}$, by the mesh limit.
+Let $\eta\downarrow0$. The resulting zero surplus also bounds the
+integral on $J$ itself. Replacing endpoint weights by their values on
+the cells costs $o(1)$ by the interior mesh bound, the two bounded
+moments and uniform continuity. The finite-$T$ optimizing speed in
+(33) is $\sqrt{U/T}\,\beta_*$. The two moment bounds and $T/U\to1$
+allow us to replace the factor $T/U$ by one at cost $o(1)$ in the
+integral. The resulting remainder on active cells is
+$W(B_T-\beta_*)^2/B_T$. The contribution of the gaps is $o(1)$.
+Since both $W$ and $\beta_*$ are bounded away from zero on $J$,
+Cauchy--Schwarz with the two bounded moments proves the two asserted
+limits. In particular $K_T(J)/\sqrt T\to\int_J 1/\beta_*$ for the
+number of block starts in $J$; at most two partly included blocks
+change the reciprocal integral by $O(\sqrt T/U)$. Here $U/T\to1$.
+
+## 6. Numerical value and endpoint behavior
 
 Diagnostic quadrature gives
 

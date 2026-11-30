@@ -15,6 +15,13 @@ block-size ratios. Clipping and rounding the optimal continuous profile
 gives the matching upper bound. The improvement is in the correction
 to $\alpha_2$ for this construction. [Proof](../proofs/NONUNIFORM_BLOCKS.md).
 
+On every interior radial interval, minimizing partitions converge in
+mean to the predicted block-size profile after division by $\sqrt T$.
+At a prescribed component count $M$, allowing arbitrary deletions at fixed
+radii that retain a touching pair gives the optimal relative correction
+$(\sqrt3 q_0)^{1/4}\mathcal C_* M^{-1/4}$.
+[Equal-count proof](../proofs/NONUNIFORM_EQUAL_COUNT.md).
+
 The interval certificate gives $0.31537<\mathcal C_*<0.31698$, compared
 with $(0.36554,0.36628)$ for the best uniform-block correction. At
 $T=12$ the unique minimizing ordered partition is $(1,1,1,1,1,1,1,2,3)$.

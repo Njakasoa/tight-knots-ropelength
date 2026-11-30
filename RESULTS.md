@@ -123,6 +123,13 @@ $T=12$, exact floor comparisons and interval lengths give a unique
 winner among 2,048 partitions, with 794 components.
 [Theorem 009](proofs/NONUNIFORM_BLOCKS.md) · [Certificates](claims/CLAIM-0009.md).
 
+Actual minimizing partitions converge in mean to the predicted
+block-size profile on every compact interior radial interval.
+At a fixed component count $M$, optimizing over all these partitions
+and all deletions retaining a touching pair gives the relative correction
+$(\sqrt3 q_0)^{1/4}\mathcal C_* M^{-1/4}+o(M^{-1/4})$.
+[Equal-count theorem](proofs/NONUNIFORM_EQUAL_COUNT.md).
+
 ## Shorter links at equal component count
 
 For every sufficiently large integer $M$, the optimized uniform-block
