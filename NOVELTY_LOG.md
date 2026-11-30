@@ -192,3 +192,13 @@ lengths. Independently, sharp bounds on the lengths of the six corner
 cuts give the exact 142-site triangular-lattice perimeter $44+18\sqrt3$
 and a spatial saving below $0.04095$ at that count.
 [Cut proof](proofs/THEOREM_024.md) · [Single-lattice optimum](proofs/TRIANGULAR_WITNESS_142.md).
+
+### Weighted curvature estimate and signed intersections on repaired arcs
+
+A quadratic radial test in the stability inequality and the classical
+Ricci identity for a minimal immersion give the explicit intrinsic bound
+$d|A|\le20$. Applying it in the lab's collar estimate reduces the area
+loss coefficient from 40 to 21. Using the signed normal-disk form on the
+interpolating surfaces of the boundary repair reduces the sufficient
+threshold for unrestricted equality from $10^{14}$ to $10^{12}$.
+[Ricci identity](https://arxiv.org/abs/1206.1620) · [Derivation of the constant](proofs/WEIGHTED_STABLE_CURVATURE.md) · [Theorem 025](proofs/THEOREM_025.md).

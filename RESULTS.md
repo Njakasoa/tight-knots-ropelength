@@ -31,20 +31,27 @@ by at least 0.00331893. Replacing the midpoint of a boundary row of the
 74.542. A separate packing of 140 rational points clears the same budget
 by at least 0.05885787. [Boundary insertion](proofs/EDGE_INSERTION_CENTERS.md) · [Rational certificate](proofs/FREE_CENTER_COLLAR_WITNESSES.md).
 
-For every integer $n\ge10^{14}$ the unrestricted minimum is exactly
-$I_n=2\pi+P_n$. Theorems 020 and 022 established thresholds of $10^{200}$
-and $10^{25}$. The new signed intersection count gives
-$A_{\min}(K)\ge2\sqrt3 n-40L$ and bounds the possible saving over the
-planar minimum by $84\pi$ at every count. Restoring the original arcs
-above small chord deviations preserves boundary clearance. On the
-remaining chords the insertion of all lost centers costs less than the
-length saved. The remaining unrestricted counts lie in $[142,10^{14})$.
-[Theorem 023](proofs/THEOREM_023.md) · [Signed collar](proofs/SIGNED_PLATEAU_COLLAR.md) · [Cap gluing](proofs/RESTORED_CHORD_PASSAGES.md) · [Arithmetic replay](experiments/certify_signed_collar_packing.py).
+For every integer $n\ge10^{12}$ the unrestricted minimum is exactly
+$I_n=2\pi+P_n$. The previous sufficient threshold was $10^{14}$.
+A weighted stability estimate localizes possible focal obstructions on
+an analytic least-area disk to intrinsic depths between one and
+$10\sqrt2$. It gives $A_{\min}(K)\ge2\sqrt3\,n-21L$, so the possible
+saving over the planar minimum is less than $46\pi$ at every count.
+Counting signed intersections on the ruled surfaces of a chord repair
+reduces the cost of restoring lost centers. The remaining unrestricted
+counts lie in $[142,10^{12})$.
+[Theorem 025](proofs/THEOREM_025.md) · [Curvature estimate](proofs/WEIGHTED_STABLE_CURVATURE.md) · [Signed repair](proofs/SIGNED_REPAIR_FANS.md) · [Arithmetic replay](experiments/certify_weighted_repair.py).
 
 For 142 centers on one spacing-two triangular lattice the exact minimum
 hull perimeter is $44+18\sqrt3$. The collar bound then puts the possible
 spatial saving below $0.04095$ without a lattice restriction on the link
 or on the planar optimum. [Construction and exhaustive lower bound](proofs/TRIANGULAR_WITNESS_142.md).
+
+A strictly shorter analytic component at 142 would leave less than
+$0.48979$ units of area beyond the required tube flux on every visual
+cone of aperture at least $3\pi$. Zero excess forces an open arc of
+the component into a plane, hence the entire analytic component.
+[Area interval and equality argument](proofs/EQUALITY_IN_CONE_FLUX.md).
 
 At 92 turns the least **center-hull** perimeter of 92 sites on one
 triangular lattice of spacing two is $32+16\sqrt3$. Enumeration reduces

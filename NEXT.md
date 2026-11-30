@@ -50,6 +50,9 @@ Useful next questions, not conclusions of the present results:
    length saved and inserting the lost centers in rows.
    [Theorem 023](proofs/THEOREM_023.md) lowers the upper endpoint to $10^{14}$
    with signed collar flux and reattachment of the small-deviation chords.
+   [Theorem 025](proofs/THEOREM_025.md) lowers it to $10^{12}$ by
+   localizing the possible focal obstruction and counting signed intersections
+   on the ruled surfaces used to repair the boundary.
    The first uncovered count is 142. For counts from 326 onward, Oler's
    inequality rules out certifying the law by this planar perimeter test alone.
    The new angular collar overcomes the [former 92-site obstruction](proofs/TRIANGULAR_WITNESS_92.md).
@@ -64,6 +67,15 @@ Useful next questions, not conclusions of the present results:
    graph. [Diagram test](proofs/GAUSS_SAFE_RESOLUTIONS.md).
    At 142 the single-lattice optimum misses the collar budget by about
    $0.04094634$. [Width-by-width proof](proofs/TRIANGULAR_WITNESS_142.md).
+   A fixed developed boundary saturates the scalar collar inequalities
+   across all offset widths. Improving this budget requires additional
+   information about the spatial link or its tube flux.
+   [Sharpness example](proofs/SHARPNESS_DEVELOPED_COLLAR.md).
+   For a strictly shorter analytic component at 142, the limiting cone
+   area left over after subtracting the signed tube flux would have
+   to lie strictly between zero and $0.48979$ at every apex with
+   $V\ge3\pi$. Equality at zero forces a planar component.
+   [Rigidity and the remaining area interval](proofs/EQUALITY_IN_CONE_FLUX.md).
    Global embeddedness would be too strong even for an unknot. Hass,
    Lagarias and Thurston construct smooth unknots whose every embedded
    spanning disk has area greater than $L^2/(4\pi)$. Rescaling to unit
@@ -84,7 +96,8 @@ Useful next questions, not conclusions of the present results:
    [Theorem 017](proofs/THEOREM_017.md) now confines a possible failure
    to a focal value near a filament linking at least twice. On an analytic
    least-area disk its base point must be at intrinsic boundary distance
-   in \((1,200]\). Controlling this region or replacing the disk remains
+   in \((1,10\sqrt2)\) by the [weighted curvature estimate](proofs/WEIGHTED_STABLE_CURVATURE.md).
+   Controlling this region or replacing the disk remains
    open. The finite law also holds for components of total curvature
    at most $4\pi$ and in [one-bridge position](proofs/BRIDGE_MULTIPLICITY.md),
    and for any component in a slab of total width at most $2\sqrt3$.

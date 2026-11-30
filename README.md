@@ -29,14 +29,14 @@ already gives a finite upper bound of **10.30**.
 [Circular optimum](proofs/THEOREM_007.md) · [Finite thresholds](proofs/STADIUM_FINITE.md).
 
 For every multiplicity **1 through 141**,
-and for **every integer $n\ge10^{14}$**, the
+and for **every integer $n\ge10^{12}$**, the
 minimum length of one component of arbitrary shape is exactly $2\pi+P_n$.
 A planar component realizes it even when all turns link the same other
 filament. In particular the minima for two and three turns are $4\pi+4$
 and $4\pi+6$. [Finite packing theorem](proofs/THEOREM_014.md) ·
-[Boundary collar and finite counts](proofs/THEOREM_021.md) · [Large-count proof](proofs/THEOREM_023.md) · [Manuscript supplement](publication/build/component-packing.pdf).
+[Boundary collar and finite counts](proofs/THEOREM_021.md) · [Large-count proof](proofs/THEOREM_025.md) · [Manuscript supplement](publication/build/component-packing.pdf).
 For every positive count, allowing a spatial component can save less
-than $84\pi$ in length compared with the planar minimum. [Area bound](proofs/SIGNED_PLATEAU_COLLAR.md).
+than $46\pi$ in length compared with the planar minimum. [Weighted curvature and area bound](proofs/WEIGHTED_STABLE_CURVATURE.md).
 The first unresolved multiplicity is 142. There the planar value exceeds
 the unrestricted infimum by less than **0.04095**, using the exact
 single-lattice center perimeter $44+18\sqrt3$. A separate all-count
