@@ -11,7 +11,7 @@ $$
                      L(K)\ \ge\ 2\pi+P_n .                 \tag{1}
 $$
 
-For each $n$ the right side is the exact infimum of the **length of the
+For each $n$ the right side is the attained minimum of the **length of the
 planar component** even if there is just one other component, constrained
 to have linking number $n$. Its length is free in this optimization.
 For example the planar-component infimum for linking number two is
@@ -70,20 +70,20 @@ The body $C+B$ encloses $n$ unit disks and proves (1).
 
 ## Recovering the bound with one linked filament
 
-Take any planar set of $n$ two-separated centers $c_i$ approaching the
-optimal enclosing perimeter. Such sets approach $P_n$ through their
-convex parallel hulls $C+B$ by convexification. Expand all center
-positions by a factor $1+\varepsilon$ and let $C'$ be the new hull.
-Use $K=\partial(C'+(2+\varepsilon)B)$. This $C^{1,1}$ convex parallel
-curve has reach at least $2+\varepsilon$: exterior projection is unique
-and inside its collar the unique nearest point on $C'$ determines the
-outward normal ray. Its length tends to that of $C+2B$ as
-$\varepsilon\downarrow0$.
+Take $n$ two-separated centers $c_i$ with $\operatorname{per}(C+B)=P_n$.
+Such a set exists: convexification reduces the packing problem to these
+parallel hulls; fixing the first center at the origin bounds the others
+in any minimizing sequence by half the perimeter. Compactness and
+continuity of convex perimeter yield a minimizer. Use
+$K=\partial(C+2B)$. This $C^{1,1}$ convex parallel curve has reach at
+least two: exterior projection is unique and inside its collar the
+unique nearest point on $C$ determines the outward normal ray. Its
+length is exactly $2\pi+P_n$.
 
-Erect one upward vertical strand through each expanded center and one
+Erect one upward vertical strand through each center and one
 downward strand per center through auxiliary points outside $D$. Choose
 the latter far enough that all $2n$ stems have planar pair distances
-at least $2+\varepsilon$ and all exterior stems clear $K$ by that much.
+at least two and all exterior stems clear $K$ by that much.
 Use vertical stems across $|z|\le4$. Join the tops in pairs (up $i$ to
 down $i$) and the bottoms in the cyclic matching (down $i$ to up $i+1$).
 This makes one closed filament which crosses $D$ exactly $n$ times,
@@ -104,13 +104,20 @@ range over all stems. Translate the two templates to sufficiently
 distant top and bottom planes.
 
 Between each original stem and its corresponding enlarged endpoint use
-graphs $(\lambda(z)q_i,z)$, where $\lambda$ changes smoothly from 1 to
-$B_0$ and is constant on collars of length four at both ends. Extending
-the transition in height makes horizontal speeds less than
-$\min(\varepsilon/4,1/2)$ and horizontal accelerations less than $1/2$.
-For a pair with vertical difference below two, changing the height of
-one graph reduces its horizontal separation from another by less than
-$\varepsilon/2$. Hence distinct graphs keep distance at least two.
+graphs $(\lambda(z)q_i,z)$ with $\lambda(z)=\cosh g(z)$. Change $g$
+smoothly from zero to $\operatorname{arcosh} B_0$, with constant
+collars of length four at both ends. Put $R=B_0\max_i |q_i|+1$.
+Extending the transition in height makes $R|g'|\le1$, horizontal
+speeds below $1/2$ and horizontal accelerations below $1/2$. On the
+convex cylinder $|X|\le R$ the map $(X,z)\mapsto X/\lambda(z)$ is
+1-Lipschitz, since its squared derivative norm is at most
+$$
+ \lambda^{-2}+R^2(\lambda')^2/\lambda^4
+ \le\lambda^{-2}+(\lambda^2-1)/\lambda^4\le1 .
+$$
+This map sends each entire stem to its original center $q_i$.
+Distinct stems therefore retain distance at least two even if their
+starting separation equals two exactly.
 On the same graph the tangent has strictly positive dot product with
 any forward secant because its horizontal speed is below $1/2$.
 Its curvature is below one. A chord shorter than two crossing a join
@@ -118,8 +125,7 @@ lies on the straight collars or in the extension of the same template.
 These checks exclude curvature above one and doubly critical chords
 shorter than two throughout. The top and bottom transitions clear $K$
 by height. This gives unit-radius tubes, while all changes of length
-needed for the connections occur on $J$. Taking the packing and
-smoothing limits proves sharpness for $L(K)$.
+needed for the connections occur on $J$. This attains (1) for $L(K)$.
 
 ## Exact attainment for two turns
 
@@ -200,3 +206,13 @@ is intrinsic separation alone. The flat cone provided by CKS need
 not have its interior disjoint from $K$. Another sufficient condition
 uses separate pieces inside a tube around each linked strand.
 [Tube-patch criterion](MULTIPLICITY_CRITERION.md).
+
+A Plateau disk and metric majorization give the same perimeter law
+whenever $K$ has total curvature at most $4\pi$, including nonplanar
+components. [Total-curvature extension](LOW_CURVATURE_MULTIPLICITY.md).
+
+A different estimate permits arbitrarily large total curvature when
+the orthogonal projection is simple and the component stays within a
+specified height of the plane. Up to height $\sqrt2$ the loss is an
+additive constant independent of linking multiplicity.
+[Near-planar bound](NEAR_PLANAR_MULTIPLICITY.md).

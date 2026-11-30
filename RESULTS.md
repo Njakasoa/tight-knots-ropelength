@@ -5,20 +5,22 @@ mathematical results and a local publication candidate. The fourth result
 compares two constructions at equal component count. The fifth improves
 the leading asymptotic coefficient. The sixth separates circular and
 noncircular meridian geometries. The seventh identifies the exact
-variational problem governing optimal circular shells. The broader research
+variational problem governing optimal circular shells. The eighth gives
+a sharp component-length bound under repeated linking. The broader research
 programme remains a source of follow-up questions; global optimality and
 publication priority have not been established.
 
 ## A sharp length bound for one planar component
 
 When a planar filament $K$ is linked $n$ times in total, counted by
-absolute linking number per other filament, its exact length infimum
+absolute linking number per other filament, its attained minimum length
 at unit tube radius is $2\pi+P_n$. Here $P_n$ is the least perimeter
 enclosing $n$ unit disks with disjoint interiors, and other filament
 lengths are free. An explicit two-component example attains $4\pi+4$
-for double linking. A branched-cover argument and a local tube
-criterion extend the separated-puncture conclusion to certain
-nonplanar spanning disks. [Theorem 008](proofs/THEOREM_008.md) ·
+for double linking. The same bound holds for space curves of total curvature
+at most $4\pi$. In that case an embedded minimal disk allows repeated
+passages of one strand to be counted separately. [Theorem 008](proofs/THEOREM_008.md) ·
+[Total-curvature proof](proofs/LOW_CURVATURE_MULTIPLICITY.md) ·
 [Hypotheses and verification](claims/CLAIM-0008.md).
 
 ## Optimal circular-shell cost and a finite stadium construction

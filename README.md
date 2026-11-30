@@ -28,10 +28,12 @@ already gives a finite upper bound of **10.30**.
 [Circular optimum](proofs/THEOREM_007.md) · [Finite thresholds](proofs/STADIUM_FINITE.md).
 
 For a planar component with total absolute linking multiplicity $n$, the
-least possible component length is $2\pi+P_n$, where $P_n$ is the least
-perimeter enclosing $n$ disjoint unit-disk interiors. An explicit pair
-attains $4\pi+4$ for two turns around the same other component.
-[Planar-component theorem](proofs/THEOREM_008.md).
+minimum component length is $2\pi+P_n$, where $P_n$ is the least
+perimeter enclosing $n$ disjoint unit-disk interiors. The same bound
+holds for nonplanar components of total curvature at most $4\pi$.
+An explicit pair attains $4\pi+4$ for two turns around the same other
+component. [Planar-component theorem](proofs/THEOREM_008.md) ·
+[Total-curvature extension](proofs/LOW_CURVATURE_MULTIPLICITY.md).
 
 The preceding variable-pitch circular construction has coefficient approximately 10.44450.
 It also gives an explicit finite link below 10.5 in the same normalization.

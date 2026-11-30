@@ -2,8 +2,9 @@
 
 M1, the bounded M2 discovery engine and the reviewed geometric results are
 summarized in RESULTS.md. A local publication candidate and reproduction bundle
-are in publication/. Publication novelty remains provisional; nothing has been
-submitted or communicated externally.
+are in publication/. The reviewed milestones are available on the
+repository's master branch. Journal submission and expert assessment
+of priority and authorship remain open.
 
 Useful next questions, not conclusions of the present results:
 
@@ -30,10 +31,13 @@ Useful next questions, not conclusions of the present results:
    and smooth-upper certificates; current blank fields are deliberate unknowns.
 7. Have a human domain expert assess contribution and authorship before any
    external publication or contact. Such external action needs user authorization.
-8. Determine whether the multiplicity bound for a planar component
-   extends to arbitrary embeddings of $T(pQ,Q)$ with $p>1$. The general
-   flat cone can have nonembedded patches inside the other tubes.
-   [Known sufficient conditions](proofs/MULTIPLICITY_CRITERION.md).
+8. Determine whether multiplicity packing holds for arbitrary embeddings
+   of $T(pQ,Q)$ with $p>1$. It holds for components of total curvature
+   at most $4\pi$, with a quantitative variant for components projecting
+   simply into a thin slab. The general flat cone can have nonembedded
+   patches inside the other tubes. [Curvature criterion](proofs/LOW_CURVATURE_MULTIPLICITY.md) ·
+   [Slab bound](proofs/NEAR_PLANAR_MULTIPLICITY.md) ·
+   [Tube-patch criteria](proofs/MULTIPLICITY_CRITERION.md).
 
 The final proof-tool and typeset-output reviews are recorded in the relevant
 review files, with immutable result hashes. Earlier failures remain archived.
