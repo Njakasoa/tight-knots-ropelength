@@ -11,13 +11,18 @@ M2 also passed for the bounded shell-discovery grammar. The expanded suite has
 65 passing tests, with separate independent endpoint-isotopy certificates for
 the three free-vertex refinements. See [reviewed results](RESULTS.md).
 
-A mathematical result has passed separate adversarial proof and implementation
-reviews: the explicit staggered shell family satisfies
+The lab's strongest asymptotic upper bound for full-twist torus links comes
+from varying the winding speed around each shell. At unit tube radius,
 
 ```
-limsup_{M→∞} Rop(T(M,M)) / [M(M−1)]^(3/4) < 10.614.
+limsup_{M→∞} Rop(T(M,M)) / [M(M−1)]^(3/4) < 10.445.
 ```
 
+The new construction has leading coefficient approximately 10.44450.
+It also gives an explicit finite link below 10.5 in the same normalization.
+[Theorem 005](proofs/THEOREM_005.md) · [Verification](claims/CLAIM-0005.md).
+
+The earlier constant-speed family has leading coefficient below 10.614.
 See [Theorem002](proofs/THEOREM_002.md),
 [geometric review](proofs/ADVERSARIAL_REVIEW_002.md), and
 [certificate review](proofs/CERTIFICATE_IMPLEMENTATION_REVIEW.md).

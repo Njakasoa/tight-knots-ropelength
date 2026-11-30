@@ -16,8 +16,10 @@ Useful next questions, not conclusions of the present results:
    smooth isotopy and three endpoint topology certificates do not certify the
    numerical ropelength values.
 4. Seek a sharper family lower bound or an obstruction for the shell grammar.
-   The known leading lower coefficient near6.598 and our upper<10.614 do not
-   match. Keep knots-only and links-inclusive universal constants separate.
+   The gap between the known leading lower coefficient near 6.598 and the
+   variable-pitch upper bound in [Theorem 005](proofs/THEOREM_005.md) remains
+   open. Quantify the finite-size correction for these variable-pitch blocks.
+   Keep knots-only and links-inclusive universal constants separate.
 5. Resolve the supplied2026 T44 coordinate/table discrepancy from a primary
    source version history; do not replace the reproduced77.97687288 by77.47.
 6. Expand the source-labelled small atlas with complete type/contact/symmetry

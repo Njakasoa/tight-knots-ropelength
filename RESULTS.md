@@ -2,11 +2,27 @@
 
 The initial laboratory objective produced three independently reviewed
 mathematical results and a local publication candidate. The fourth result
-below compares two constructions at equal component count. The broader research
+compares two constructions at equal component count. The fifth improves
+the leading asymptotic coefficient. The broader research
 programme remains a source of follow-up questions; global optimality and
 publication priority have not been established.
 
-## Constructive torus-link upper bound
+## A smaller leading coefficient for torus links
+
+Theorem 005 gives unit-thickness representatives of $T(M,M)$ with
+normalized length bounded asymptotically by $C$, where $10.44417<C<10.44483$.
+This improves the constant-speed coefficient $\alpha_2\approx10.61356$. On each block
+of shells the angular speed varies so that the transverse spacing on its
+first shell is constant to first order. A bound integrated along straight
+chords certifies separation of the physical tubes on every shell.
+The limit covers every integer component count by deletion.
+
+A separate algebraic estimate and interval calculation give a finite
+representative with exactly 313,390,901,004 components and total length
+less than $10.5[M(M-1)]^{3/4}$. [Proof](proofs/THEOREM_005.md) ·
+[Certificates and scope](claims/CLAIM-0005.md).
+
+## Earlier constant-speed upper bound
 
 In the convention thickness=rope radius, with total component length,
 
