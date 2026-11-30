@@ -35,7 +35,9 @@ Useful next questions, not conclusions of the present results:
    and smooth-upper certificates; current blank fields are deliberate unknowns.
 7. Have a human domain expert assess contribution and authorship before any
    external publication or contact. Such external action needs user authorization.
-8. Determine whether the exact finite inequality $L\ge2\pi+P_n$ holds
+8. The completion criterion for this research is to establish the exact
+   law \(I_n=2\pi+P_n\) for every positive integer. Determine whether the
+   lower inequality $L\ge2\pi+P_n$ holds
    for the remaining multiplicities of arbitrary components with repeated linking.
    [Theorem 015](proofs/THEOREM_015.md) proves equality of the unrestricted
    minimum to the planar value for every count through 88 and also 90 and 96.
@@ -48,10 +50,17 @@ Useful next questions, not conclusions of the present results:
    [Theorem 016](proofs/THEOREM_016.md) now bounds that error by an absolute
    constant. Its normal-map argument proves the finite law if a spanning
    CAT(0) disk has all principal curvatures of magnitude at most one.
-   Controlling or eliminating the boundary loss for general components
-   remains open. The finite law also holds for components of total curvature
+   [Theorem 017](proofs/THEOREM_017.md) now confines a possible failure
+   to a focal value near a filament linking at least twice. On an analytic
+   least-area disk its base point must be at intrinsic boundary distance
+   in \((1,200]\). Controlling this region or replacing the disk remains
+   open. The finite law also holds for components of total curvature
    at most $4\pi$ and in [one-bridge position](proofs/BRIDGE_MULTIPLICITY.md),
-   with a quantitative variant for any component in a thin slab.
+   and for any component in a slab of total width at most $2\sqrt3$.
+   A possible shorter component must be wider in every direction.
+   For polygons, every generic diagram and every complete splitting of it
+   must use a chord meeting the open unit tube of a repeated filament.
+   [Short crossing chords and exact slab law](proofs/SHORT_CROSSING_DIAGRAMS.md).
    The general flat cone can have nonembedded
    patches inside the other tubes. [Curvature criterion](proofs/LOW_CURVATURE_MULTIPLICITY.md) ·
    [Slab bound](proofs/NEAR_PLANAR_MULTIPLICITY.md) ·

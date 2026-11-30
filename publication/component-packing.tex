@@ -16,9 +16,13 @@ Consider a component linked a total of $n$ times with the rest of a link
 of unit tube radius. Several turns may come from one filament. We give
 a finite criterion under which its shortest length equals the planar
 packing value $2\pi+P_n$. We prove equality for every $1\le n\le88$
-and also for $n=90,96$. For all $n$, the difference between the minimum
+and also for $n=90,96$. If the measured component lies in a slab of
+width $2\sqrt3$, the equality holds for every $n$, even with crossings
+in the projection. For all $n$, the difference between the unrestricted minimum
 length and $\sqrt{8\pi\sqrt3\,n}$ is bounded by an explicit constant
-independent of $n$. The other filaments have free length.
+independent of $n$. We also localize a possible failure of equality
+to focal values near filaments linking more than once. The other
+filaments have free length.
 \end{abstract}
 
 \section{One component and its planar model}
@@ -297,6 +301,88 @@ $I_n\le2\pi(r+2)=\kappa\sqrt n+4\pi$ with a single linked filament.
 The \lab{proofs/THEOREM_016.md}{full proof} also gives $L\ge T_n$
 whenever $K$ spans an immersed CAT(0) disk with $\|S\|_{\mathrm{op}}\le1$.
 
+\section{An obstruction near repeated filaments (Theorem 017)}
+For a smooth immersed CAT(0) spanning disk let $W(z,t)=F(z)+t\nu(z)$.
+Define $r$ as the minimum of $1$ and all the costs
+\[
+ |t|+\operatorname{dist}(W(z,t),J)
+ \quad\bigl(|t|\le1,\ \det(I-tS_z)=0,\ |\lk(K,J)|\ge2\bigr).
+\]
+Then $L\ge4\pi+r(P_n-2\pi)$. In particular $r=1$ suffices for
+$L\ge T_n$ at every count. To see this, use a normal cylinder of
+half-height $s<r$. A small translation keeps every preimage of a
+repeated filament regular. Signed intersections select one point on
+each of at least $|\lk(K,J)|$ distinct cap-to-cap arcs. A singly
+linking filament needs only one intersection. If a disk path of
+length below $2s$ joined two selections on the same filament, each of
+its image points would be at distance $a<s$ from it. Lift the segment
+to its nearest point on that filament. After traveling distance $u$,
+the normal height is at most $u$ in magnitude and the remaining distance
+is $a-u$. The sum stays below $s$ and excludes a focal point. The
+resulting path joins two different inverse arcs, a contradiction.
+In the limit the selected points have separation $2r$ and boundary
+clearance two. Majorization and the parallel-body formula give the bound.
+
+The \lab{proofs/THEOREM_017.md}{full argument} locates a possible
+failure at intrinsic depth in $(1,200]$ on an analytic least-area disk.
+An \lab{proofs/FOCAL_CYLINDER_EXAMPLE.md}{isometrically embedded ellipse}
+with a single twice-linking filament has $r=1/2$, yet its embedded
+spanning disk gives $L\ge T_2$. The converse of the focal test fails.
+
+The points of Theorem 016 also bound the parametrized area of a least
+spanning disk by $A_{\min}\ge2\sqrt3(n-912912L)$. In outline, saturate
+the deep points by additional two-separated sites on the disk. The
+tangent polygon of a deep intrinsic Voronoi cell with $k$ neighbors
+contributes area at least $k\tan(\pi/k)$. The simple neighbor graph
+is planar, and the remaining sites' unit balls pay for their contribution
+to its degree bound. Applying the resulting area bound to the harmonic
+extension of the arclength trace controls the Fourier modes above the first.
+For $L\le I_n+O(1)$, at normalized length $2\pi$ both the uniform position
+error and the root-mean-square tangent error relative to one parametrized
+circle are $O(n^{-1/4})$.
+\lab{proofs/PLATEAU_PACKING_STABILITY.md}{Intrinsic packing and finite Fourier estimate}.
+
+\section{Exactness for every count in a slab (Theorem 018)}
+Suppose $K$ lies between two parallel planes at distance $W\le2\sqrt3$.
+Approximate it by simple polygons in the slab and use a generic projection
+in its normal direction, perturbing vertices horizontally as needed.
+Split a self-crossing into two loops by inserting opposite copies of its
+vertical chord. Repeating this operation on each loop gives simple planar
+shadows with possible vertical edges over their vertices. Each leaf bounds
+an embedded piecewise linear disk. Triangulate its shadow using only
+boundary vertices, lift at outgoing heights and attach a vertical triangle
+on the incoming side of each jump. Each leaf is intrinsically CAT(0) by
+successive gluing of triangles along edges. The disks glue in the reverse
+order of the splits. Each shared chord is a convex intrinsic geodesic
+because it maps to a straight spatial segment of the same length.
+
+For a chord of height $h$ whose two endpoints are at distance at least
+$d$ from $J$, squared distance to $J$ along the chord is at least
+$d^2-h^2/4$. Thus $d=2$ and $h\le2\sqrt3$ ensure unit clearance.
+Count the absolute linking multiplicities on each embedded disk using
+the cyclic cover of its boundary. Contributions from opposite seams
+cancel in the oriented chain. Any path of length below two between
+points on one repeated filament stays in its open unit tube, so cannot
+cross a seam. Within a leaf the nearest-point homotopy separates the
+different lifts as before. Singletons can be selected on the full disk.
+Only the original outer boundary counts in the majorization, and it
+clears each selected point by two. This gives $L\ge T_n$.
+
+For the approximating polygons put
+\[
+ d=2-o(1),\qquad r=\min(1,\sqrt{d^2-W^2/4}).
+\]
+Use separation $2r$ and let the approximation error tend to zero.
+For every $0\le W<4$ this gives
+\[
+ L\ge4\pi+\min(1,\sqrt{4-W^2/4})(P_n-2\pi).
+\]
+A planar component attains the slab-class minimum when $W\le2\sqrt3$.
+An \lab{proofs/SLAB_TREFOIL.md}{explicit unit-reach trefoil} has width
+three. The \lab{proofs/SHORT_CROSSING_DIAGRAMS.md}{full diagram proof}
+also permits taller chords whenever the chosen seams clear the repeated
+filaments. The optimal width threshold is unknown.
+
 \section{An effective large-count estimate (Theorem 013)}
 A dyadic construction yields useful finite thresholds. To apply it,
 majorize $K$ in $\mathbb R^3$ by a contracting map from a convex
@@ -335,6 +421,8 @@ python experiments/certify_whitney_packing.py
 python experiments/certify_visual_packing.py
 python experiments/certify_tangent_packing.py
 python experiments/certify_bounded_packing.py
+python experiments/certify_focal_cylinder.py
+python experiments/certify_short_crossings.py
 \end{verbatim}
 For all $n$ the integral estimate also gives
 $L\ge\min\{T_n,\,2\pi(1+\sqrt n)+4\}$. Conversely, setting

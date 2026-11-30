@@ -35,6 +35,13 @@ filament. In particular the minima for two and three turns are $4\pi+4$
 and $4\pi+6$. [Finite packing theorem](proofs/THEOREM_014.md) ·
 [Tangent clearance and extended range](proofs/THEOREM_015.md) · [Manuscript supplement](publication/build/component-packing.pdf).
 
+**Exact for every number of turns in a slab.** If the measured component
+fits between parallel planes at most $2\sqrt3$ apart, the minimum over
+that class is $2\pi+P_n$ for every $n$. The other filaments are free to
+leave the slab. The lower bound allows knotted components and arbitrary
+crossings in the projection. [Diagram proof](proofs/SHORT_CROSSING_DIAGRAMS.md) ·
+[Unit-reach trefoil of width three](proofs/SLAB_TREFOIL.md).
+
 For a planar component with total absolute linking multiplicity $n$, the
 minimum component length is $2\pi+P_n$, where $P_n$ is the least
 perimeter enclosing $n$ disjoint unit-disk interiors. The same bound
@@ -56,6 +63,14 @@ absolute constant for all $n$. A planar construction is within $4\pi$
 above the leading term. At every $n\ge10^{20}$ the length already exceeds
 $6.5974\sqrt n$. [Theorem 010](proofs/THEOREM_010.md) ·
 [Finite thresholds](proofs/THEOREM_013.md) · [Bounded additive error](proofs/THEOREM_016.md).
+
+For any count, the sharp lower bound also follows when the focal values
+of a spanning disk satisfy a local clearance test at the filaments that
+link it repeatedly. A disk can fail this test even for two turns. For a
+component within a fixed additive error of its minimum, rescaling to
+length \(2\pi\) gives uniform distance \(O(n^{-1/4})\) from a circle.
+[Focal test and its scope](proofs/THEOREM_017.md) ·
+[Plateau area and circle approximation](proofs/PLATEAU_PACKING_STABILITY.md).
 
 These individual minima cannot be approached simultaneously in
 $T(pQ,Q)$. At every fixed $p$ the total normalized liminf is strictly

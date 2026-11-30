@@ -1,5 +1,9 @@
 # Repeated linking in a slab, including self-crossing projections
 
+The later [Theorem 018](SHORT_CROSSING_DIAGRAMS.md) proves the exact law
+up to total width $2\sqrt3$ and gives a stronger bound up to width four.
+The projection argument below is retained as the earlier estimate.
+
 Let the union of the filaments have reach at least one. Suppose one
 component $K$ stays within distance $h<2$ of a plane. Its projection
 may cross itself. Let $n=\sum_{J\ne K}|\operatorname{lk}(K,J)|\ge1$ and

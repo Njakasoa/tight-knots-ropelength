@@ -14,6 +14,15 @@ asymptotic fraction. Global optimality and publication priority remain open.
 
 ## Component length under repeated linking
 
+For every $n\ge1$, the minimum over components in a slab of total width
+at most $2\sqrt3$ equals the planar packing length. The lower bound
+allows a knotted measured component and a single other filament carrying
+every turn. Splitting a projected diagram along crossing chords gives
+embedded disk pieces. Their intrinsic gluing retains the original
+boundary length. A path shorter than two between passages on a repeated
+filament cannot cross a chord of unit clearance. [Theorem 018](proofs/SHORT_CROSSING_DIAGRAMS.md) ·
+[Trefoil and reach verification](proofs/SLAB_TREFOIL.md).
+
 At unit tube radius the exact minimum for any component shape is
 $2\pi+P_n$ for each $1\le n\le88$ and for $n=90,96$. A bound on the
 angular length of the component as seen from each boundary point
@@ -34,6 +43,19 @@ on the interior of a least-area disk. Its uncounted boundary region
 costs at most a constant times $L$ in the count. This gives a uniform
 additive length error. A translated triangular lattice proves the upper
 bound. [Theorem 016](proofs/THEOREM_016.md) · [Explicit constants](claims/CLAIM-0016.md).
+
+At any count, a component shorter than the planar value must have a
+repeatedly linking filament \(J\) and a focal value \(F(z)+t\nu(z)\)
+with \(|t|+\operatorname{dist}(F(z)+t\nu(z),J)<1\) on every smooth
+immersed CAT(0) spanning disk. The example realizes this obstruction on
+one disk of a twice-linked component that still satisfies the sharp bound.
+[Theorem 017](proofs/THEOREM_017.md) · [Example](proofs/FOCAL_CYLINDER_EXAMPLE.md).
+
+The least parametrized spanning disk area is at least
+\(2\sqrt3(n-912912L)\). After scaling to length \(2\pi\), any sequence
+with \(L\le I_n+O(1)\) approaches a parametrized unit circle with
+uniform position and root-mean-square tangent errors \(O(n^{-1/4})\).
+[Intrinsic packing and Fourier proof](proofs/PLATEAU_PACKING_STABILITY.md).
 
 At large multiplicity $n$ the infimum of the length of one component,
 over arbitrary shapes, is asymptotic to $\sqrt{8\pi\sqrt3}\sqrt n$.

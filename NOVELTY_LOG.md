@@ -99,3 +99,26 @@ establishes no priority claim for the wider literature.
 [CKS](https://arxiv.org/pdf/math/0103224#page=12) ·
 [Stable curvature estimate](https://arxiv.org/abs/0902.3572) ·
 [Folkman–Graham](https://doi.org/10.4153/CMB-1969-096-7).
+
+### Focal obstruction and finite-curve stability
+
+[Theorem 017](proofs/THEOREM_017.md) localizes the normal continuation
+of Theorem 016 using the sum of normal height and distance to a repeated
+filament. An [isometric cylinder](proofs/FOCAL_CYLINDER_EXAMPLE.md)
+shows failure of that test on a particular disk at unit link reach.
+The [intrinsic packing estimate](proofs/PLATEAU_PACKING_STABILITY.md)
+counts deep points on the Plateau disk itself. Its area controls the
+Fourier deficit for individual boundary curves, giving a finite-error
+version of the lab's earlier compactness argument. These comparisons
+concern the lab's previous results. Independent peer review remains open.
+
+### The exact law in a positive-width slab
+
+The lab's [earlier slab estimate](proofs/NEAR_PLANAR_MULTIPLICITY.md)
+flattened the measured component, losing boundary clearance. The
+[short-crossing argument](proofs/SHORT_CROSSING_DIAGRAMS.md) retains its
+spatial boundary and resolves a diagram into embedded disk pieces.
+Reassembling the intrinsic disks keeps full clearance at the original
+boundary. Internal chords need only avoid the open unit tubes of the
+repeated filaments. This gives equality up to total width $2\sqrt3$,
+including knotted components. Optimality of the threshold is open.
