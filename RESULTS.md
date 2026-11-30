@@ -149,8 +149,12 @@ isotopy proof is distinct from its numerical thickness objectives. Three
 multistart final polygons also have dedicated exact-input topology certificates:
 rigorous analytic sampling bounds followed by explicit alternative PL isotopies
 cover all165024 nonadjacent edge pairs and576 corners per configuration.
-These certify the endpoint link type, not the actual solver history or a
-ropelength optimum. Full witnesses can be replayed.
+Rounding the three certified endpoints by tangent circular arcs gives
+$C^{1,1}$ representatives with tube radius at least 0.497. Their respective
+ropelength upper bounds are 706.901, 720.297 and 751.255. For each endpoint
+the checker handles 162,720 separated edge pairs and 4,032 local tangent
+comparisons. The three bounds concern the rounded filaments at the end of the
+search. [Construction](proofs/SMOOTH_ENDPOINTS.md) · [Interval certificates](results/smooth_endpoints.json).
 
 ## Publication and novelty
 

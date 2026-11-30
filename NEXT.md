@@ -15,9 +15,9 @@ Useful next questions, not conclusions of the present results:
    continuous optimal profile, especially near its two endpoints.
    [Theorem 009](proofs/NONUNIFORM_BLOCKS.md) determines the minimum's
    first correction over all partitions.
-3. Extend continuous reach certificates to the variable-pitch grammar; its
-   smooth isotopy and three endpoint topology certificates do not certify the
-   numerical ropelength values.
+3. Extend continuous reach certificates to the full variable-pitch search
+   path. Its three archived endpoints now have explicit thick rounded
+   representatives. [Fillet construction and certified lengths](proofs/SMOOTH_ENDPOINTS.md).
 4. Resolve what changes when strands may migrate between shells or when
    the meridional shape itself is optimized. [Theorem 007](proofs/THEOREM_007.md)
    determines the circular variational problem including angular reversals.
