@@ -211,8 +211,12 @@ A Plateau disk and metric majorization give the same perimeter law
 whenever $K$ has total curvature at most $4\pi$, including nonplanar
 components. [Total-curvature extension](LOW_CURVATURE_MULTIPLICITY.md).
 
-A different estimate permits arbitrarily large total curvature when
-the orthogonal projection is simple and the component stays within a
-specified height of the plane. Up to height $\sqrt2$ the loss is an
-additive constant independent of linking multiplicity.
+A component whose height in some direction runs monotonically from its
+minimum to its maximum along each of two arcs satisfies the full packing
+bound. This includes one-to-one convex shadows at arbitrary total
+curvature. [Bridge-position proof](BRIDGE_MULTIPLICITY.md).
+
+For any component within height $\sqrt2$ of a plane the loss is at most
+an additive constant independent of linking multiplicity. Its shadow can
+cross itself. The proof splits a planarized shadow into oriented cycles.
 [Near-planar bound](NEAR_PLANAR_MULTIPLICITY.md).

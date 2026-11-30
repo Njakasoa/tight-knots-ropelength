@@ -23,6 +23,13 @@ passages of one strand to be counted separately. [Theorem 008](proofs/THEOREM_00
 [Total-curvature proof](proofs/LOW_CURVATURE_MULTIPLICITY.md) ·
 [Hypotheses and verification](claims/CLAIM-0008.md).
 
+The exact same packing bound holds when some height has two strictly
+monotone arcs on the component. Examples with convex shadow can then
+have arbitrarily large total curvature. For any component within height
+$h\le\sqrt2$ of a plane the loss is at most $2\pi(2-\sqrt{4-h^2})$,
+even for a self-crossing shadow. [Bridge proof](proofs/BRIDGE_MULTIPLICITY.md) ·
+[Slab proof](proofs/NEAR_PLANAR_MULTIPLICITY.md).
+
 ## Optimal circular-shell cost and a finite stadium construction
 
 The best circular-shell coefficient lies between **10.346 and 10.411**

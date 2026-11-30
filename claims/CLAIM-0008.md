@@ -13,8 +13,13 @@ at most $4\pi$. Its Plateau disk is embedded and intrinsically CAT(0),
 so a convex planar domain of the same perimeter majorizes the disk.
 [Proof and hypotheses](../proofs/LOW_CURVATURE_MULTIPLICITY.md).
 
-If $K$ projects injectively into a plane and stays within height
-$h\le\sqrt2$ of it, the loss in the component bound is at most
+The full bound also holds if a linear height is strictly monotone on
+both arcs of $K$ between its extrema. This includes injective convex
+projections with arbitrarily large total curvature.
+[Bridge argument](../proofs/BRIDGE_MULTIPLICITY.md).
+
+If $K$ stays within height $h\le\sqrt2$ of a plane, even when its
+projection crosses itself, the loss in the component bound is at most
 $2\pi(2-\sqrt{4-h^2})$, independent of the linking multiplicity.
 [Slab estimate for all $h<2$](../proofs/NEAR_PLANAR_MULTIPLICITY.md).
 

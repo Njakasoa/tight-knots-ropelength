@@ -35,8 +35,9 @@ Useful next questions, not conclusions of the present results:
    external publication or contact. Such external action needs user authorization.
 8. Determine whether multiplicity packing holds for arbitrary embeddings
    of $T(pQ,Q)$ with $p>1$. It holds for components of total curvature
-   at most $4\pi$, with a quantitative variant for components projecting
-   simply into a thin slab. The general flat cone can have nonembedded
+   at most $4\pi$ and in [one-bridge position](proofs/BRIDGE_MULTIPLICITY.md),
+   with a quantitative variant for any component in a thin slab.
+   The general flat cone can have nonembedded
    patches inside the other tubes. [Curvature criterion](proofs/LOW_CURVATURE_MULTIPLICITY.md) ·
    [Slab bound](proofs/NEAR_PLANAR_MULTIPLICITY.md) ·
    [Tube-patch criteria](proofs/MULTIPLICITY_CRITERION.md).

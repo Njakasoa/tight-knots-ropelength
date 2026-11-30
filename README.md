@@ -8,8 +8,8 @@ The full programme is [RESEARCH_MISSION.md](RESEARCH_MISSION.md).
 M1 passed the independent [review](benchmarks/M1_REVIEW.md):27 tests, including
 12 independent tests, with actual solver runs and audited proof/certificate paths.
 M2 also passed for the bounded shell-discovery grammar. The expanded suite has
-65 passing tests, with separate independent endpoint-isotopy certificates for
-the three free-vertex refinements. See [reviewed results](RESULTS.md).
+77 passing tests on Linux, with separate endpoint-isotopy and rounded
+tube-radius certificates for the three free-vertex refinements. See [reviewed results](RESULTS.md).
 
 The lab's strongest asymptotic upper bound for full-twist torus links
 uses bundles with stadium-shaped cross-sections. At unit tube radius,
@@ -30,10 +30,13 @@ already gives a finite upper bound of **10.30**.
 For a planar component with total absolute linking multiplicity $n$, the
 minimum component length is $2\pi+P_n$, where $P_n$ is the least
 perimeter enclosing $n$ disjoint unit-disk interiors. The same bound
-holds for nonplanar components of total curvature at most $4\pi$.
+holds for nonplanar components of total curvature at most $4\pi$, and
+for a component with a linear height strictly monotone on each of the
+two arcs between its extrema.
 An explicit pair attains $4\pi+4$ for two turns around the same other
 component. [Planar-component theorem](proofs/THEOREM_008.md) ·
-[Total-curvature extension](proofs/LOW_CURVATURE_MULTIPLICITY.md).
+[Total-curvature extension](proofs/LOW_CURVATURE_MULTIPLICITY.md) ·
+[Bridge-position proof](proofs/BRIDGE_MULTIPLICITY.md).
 
 The preceding variable-pitch circular construction has coefficient approximately 10.44450.
 It also gives an explicit finite link below 10.5 in the same normalization.
