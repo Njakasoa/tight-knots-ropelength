@@ -29,6 +29,11 @@ The [local manuscript PDF](publication/build/main.pdf) and its
 has occurred. The independently reviewed first block correction selects
 c*=sqrt(a/d)≈0.422785 within its specified asymptotic grammar.
 
+[Theorem 004](proofs/THEOREM_004.md) compares two constructions of the same
+link. For every sufficiently large integer $M$, choosing $c_*$ gives a
+strictly shorter unit-thickness representative of $T(M,M)$ than choosing
+$c=1$. The gain in length divided by $[M(M-1)]^{3/4}$ has order $M^{-1/4}$.
+
 The actual maintained Ridgerunner2.3.1 and tsnnls2.5.1 builds passed4/4 and11/11
 upstream tests. Two archived trefoil refinements and a pinned author atlas give
 numerical controls. The independent geometry engine estimates polygonal Rawdon

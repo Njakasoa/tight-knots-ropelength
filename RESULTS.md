@@ -1,7 +1,8 @@
 # Reviewed results
 
-The main laboratory objective has produced three independently reviewed
-mathematical results and a local publication candidate. The broader research
+The initial laboratory objective produced three independently reviewed
+mathematical results and a local publication candidate. The fourth result
+below compares two constructions at equal component count. The broader research
 programme remains a source of follow-up questions; global optimality and
 publication priority have not been established.
 
@@ -32,13 +33,30 @@ For the exact constructed length F(T,b), as b→∞ andb/T→0,
 
 Among fixedc>0 withb=floor(c√T), the first correction is uniquely minimized at
 c*=√(a/d)≈.4227848052. The exact inequalityd>a proves c*<1 and strict
-improvement overc=1 without decimals. This is not an equal-M comparison, an
-exact finite-T argmin or an optimum over arbitrary schedules.
+improvement overc=1 without decimals. Theorem 003 compares complete shell
+families whose component counts can differ.
 
 Exhaustive finite block searches supplied the observed smaller prefactor;
 the analytic expansion explains it. All1024 population floors forT1024,b13
 are independently certified, giving4,976,348 components. Finite searched
 lengths are kept separate from the asymptotic certificate.
+
+## Shorter links at equal component count
+
+For every sufficiently large integer $M$, the optimized uniform-block
+construction of $T(M,M)$ is strictly shorter than the original construction
+with the same $M$ and the same unit tube radius. After dividing by
+$[M(M-1)]^{3/4}$, their respective lengths have the expansion
+$\alpha_2+K(c)M^{-1/4}+O_c(M^{-1/2})$. The calculated coefficients are
+approximately $K(c_*)=5.728$ and $K(1)=7.985$. The positive difference
+also follows analytically. To reach the target count, both constructions
+retain a touching pair of tubes and delete excess components. Deletion
+changes the normalized length by at most order $M^{-1/2}$.
+
+The optimized expansion gives an upper bound for the ropelength infimum.
+The threshold for eventual strict improvement and the sharp value of the
+infimum remain open. [Proof](proofs/THEOREM_004.md) ·
+[Certified finite examples and replay command](claims/CLAIM-0004.md).
 
 ## Laboratory and discovery validation
 

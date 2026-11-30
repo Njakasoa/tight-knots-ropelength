@@ -7,8 +7,9 @@ submitted or communicated externally.
 
 Useful next questions, not conclusions of the present results:
 
-1. Compare constructions at equal component countM, including deletion costs,
-   before claiming a finite-size or all-M subleading improvement.
+1. Find an explicit threshold above which the optimized blocks win at every
+   component count. [Theorem 004](proofs/THEOREM_004.md) proves eventual
+   strict improvement at equal count and bounds the cost of deleting components.
 2. Optimize nonuniform block schedules and determine whether a true finite-T
    block minimizer has the predicted scale, beyond the fixed-c correction theorem.
 3. Extend continuous reach certificates to the variable-pitch grammar; its
