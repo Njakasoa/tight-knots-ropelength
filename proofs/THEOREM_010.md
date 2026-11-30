@@ -183,3 +183,8 @@ closes all passages with one other filament of linking number $n$
 at unit tube radius. This proves (2) at every sequence of integer
 multiplicities. The exact finite inequality $L\ge2\pi+P_n$ for
 arbitrary nonplanar components remains open.
+
+The [rigidity theorem](MULTIPLICITY_RIGIDITY.md) identifies the
+rescaled shape of every asymptotically shortest component. Applying
+it to many linked components at once gives a [strictly higher
+total-length lower bound](THEOREM_011.md).

@@ -15,7 +15,7 @@ The lab's strongest asymptotic upper bound for full-twist torus links
 uses bundles with stadium-shaped cross-sections. At unit tube radius,
 
 ```
-limsup_{M→∞} Rop(T(M,M)) / [M(M−1)]^(3/4) < 10.26817.
+limsup_{M→∞} Rop(T(M,M)) / [M(M−1)]^(3/4) < 10.26463.
 ```
 
 In the two circular bundles of major radius $2S$ and minor radius at most $S$,
@@ -24,7 +24,7 @@ direction lies strictly between **10.346 and 10.411**. Both angles may
 reverse locally. The optimum equals an explicit variational minimum.
 At every integer $M\ge2\cdot10^{18}$ the smooth stadium construction
 already gives a finite upper bound of **10.30**.
-[Stadium construction](proofs/THEOREM_006.md) ·
+[Underfilled stadium construction](proofs/STADIUM_RECOVERY.md) ·
 [Circular optimum](proofs/THEOREM_007.md) · [Finite thresholds](proofs/STADIUM_FINITE.md).
 
 For a planar component with total absolute linking multiplicity $n$, the
@@ -44,6 +44,11 @@ $n\to\infty$, even when all turns link a single other filament. Thus
 the lower coefficient for $T(pQ,Q)$ is at least
 $\sqrt{8\pi\sqrt3}\,p^{-1/4}$ without a shape assumption.
 [Theorem 010](proofs/THEOREM_010.md) · [Finite thresholds](claims/CLAIM-0010.md).
+
+These individual minima cannot be approached simultaneously in
+$T(pQ,Q)$. At every fixed $p$ the total normalized liminf is strictly
+above $\sqrt{8\pi\sqrt3}\,p^{-1/4}(1+10^{-14}/p^2)$, including the
+full-twist family $p=1$. [Theorem 011](proofs/THEOREM_011.md).
 
 The preceding variable-pitch circular construction has coefficient approximately 10.44450.
 It also gives an explicit finite link below 10.5 in the same normalization.

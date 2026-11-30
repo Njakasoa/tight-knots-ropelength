@@ -6,9 +6,11 @@ compares two constructions at equal component count. The fifth improves
 the leading asymptotic coefficient. The sixth separates circular and
 noncircular meridian geometries. The seventh identifies the exact
 variational problem governing optimal circular shells. The eighth gives
-a sharp component-length bound under repeated linking. The broader research
-programme remains a source of follow-up questions; global optimality and
-publication priority have not been established.
+a sharp planar component-length bound under repeated linking and the ninth
+optimizes nonuniform blocks. The tenth gives the sharp leading cost for one
+arbitrary component. The eleventh proves that the total length of a torus
+link must exceed the sum of these individual leading minima by a positive
+asymptotic fraction. Global optimality and publication priority remain open.
 
 ## Component length under repeated linking
 
@@ -21,6 +23,14 @@ counts signed passages through prisms on the triangular faces of a
 spanning chain. The boundary error is of lower order than the disk
 packing term. At $n\ge10^{16}$ it already proves $L>6.5\sqrt n$.
 [Theorem 010](proofs/THEOREM_010.md) · [Finite checks](claims/CLAIM-0010.md).
+
+For total link length the coefficient is strictly higher. An
+asymptotically shortest single component approaches a circle at fixed
+rescaled length. If most components were this short, their mutual
+linking would exceed the volume available to their tubes. The total
+normalized liminf strictly exceeds
+$\sqrt{8\pi\sqrt3}\,p^{-1/4}(1+10^{-14}/p^2)$ for every fixed $p\ge1$.
+[Shape theorem](proofs/MULTIPLICITY_RIGIDITY.md) · [Collective bound](claims/CLAIM-0011.md).
 
 ### Exact finite result for a planar component
 
@@ -43,6 +53,12 @@ even for a self-crossing shadow. [Bridge proof](proofs/BRIDGE_MULTIPLICITY.md) �
 [Slab proof](proofs/NEAR_PLANAR_MULTIPLICITY.md).
 
 ## Optimal circular-shell cost and a finite stadium construction
+
+Underfilling the outer stadium shells allows a strand to make more
+of its longitudinal turn on the inner side. An all-integer construction
+gives a normalized limsup below **10.26463**. This is strictly below
+the saturated stadium coefficient, certified above 10.26485.
+[Recovery proof](proofs/STADIUM_RECOVERY.md) · [Rational bounds](results/stadium_recovery.json).
 
 The best circular-shell coefficient lies between **10.346 and 10.411**
 in the Hopf placement with major radius $2S$ and minor radii at most $S$.

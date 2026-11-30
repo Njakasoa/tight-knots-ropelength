@@ -87,7 +87,7 @@ Call a sequence of partitions **first-order regular** if
 
 The last condition is the explicit remainder condition needed when the block
 left endpoint is used in a Taylor expansion.  It is compatible with the
-singular profile in §5 (its largest terminal block is of order `T^(2/3)`),
+outer transition scale $T^{2/3}$ suggested by the singular profile in §6,
 while excluding a macroscopic block.  Formula (4) is not asserted for
 schedules outside (2); §5 treats their possible role in the global minimum
 by a separate deficit argument.
