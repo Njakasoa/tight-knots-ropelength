@@ -37,7 +37,9 @@ Useful next questions, not conclusions of the present results:
    external publication or contact. Such external action needs user authorization.
 8. Determine whether the exact finite inequality $L\ge2\pi+P_n$ holds
    for arbitrary components with repeated linking. The leading coefficient
-   is settled by [Theorem 010](proofs/THEOREM_010.md). The finite law holds for components of total curvature
+   is settled by [Theorem 010](proofs/THEOREM_010.md). [Theorem 013](proofs/THEOREM_013.md)
+   reduces the additive error to \(O(\log(2+n))\) for arbitrary shapes.
+   A uniform constant error would close the remaining order gap. The finite law holds for components of total curvature
    at most $4\pi$ and in [one-bridge position](proofs/BRIDGE_MULTIPLICITY.md),
    with a quantitative variant for any component in a thin slab.
    The general flat cone can have nonembedded

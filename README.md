@@ -44,7 +44,10 @@ multiplicity $n$ is asymptotic to $\sqrt{8\pi\sqrt3}\,\sqrt n$ as
 $n\to\infty$, even when all turns link a single other filament. Thus
 the lower coefficient for $T(pQ,Q)$ is at least
 $\sqrt{8\pi\sqrt3}\,p^{-1/4}$ without a shape assumption.
-[Theorem 010](proofs/THEOREM_010.md) · [Finite thresholds](claims/CLAIM-0010.md).
+The additive error in this single-component asymptotic is at most
+logarithmic. At every \(n\ge10^{20}\) the length already exceeds
+\(6.5974\sqrt n\). [Theorem 010](proofs/THEOREM_010.md) ·
+[Logarithmic estimate and finite thresholds](proofs/THEOREM_013.md).
 
 These individual minima cannot be approached simultaneously in
 $T(pQ,Q)$. At every fixed $p$ the total normalized liminf is strictly

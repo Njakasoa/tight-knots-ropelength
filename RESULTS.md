@@ -24,6 +24,14 @@ spanning chain. The boundary error is of lower order than the disk
 packing term. At $n\ge10^{16}$ it already proves $L>6.5\sqrt n$.
 [Theorem 010](proofs/THEOREM_010.md) · [Finite checks](claims/CLAIM-0010.md).
 
+Theorem 013 reduces the additive lower error in component length from
+\(O(n^{1/4})\) to \(O(\log(2+n))\). The upper construction stays within
+\(8\pi\) of the leading term. A convex planar filling is subdivided
+more finely near its boundary, so the total perimeter charged by the
+prism estimate grows only as \(O(L\log L)\). At every \(n\ge10^{20}\)
+this gives \(L>6.5974\sqrt n\).
+[Proof and thresholds](proofs/THEOREM_013.md) · [Verification](claims/CLAIM-0013.md).
+
 For total link length the coefficient is strictly higher. An
 asymptotically shortest single component approaches a circle at fixed
 rescaled length. If most components were this short, their mutual
